@@ -7,6 +7,17 @@
 <meta name="description" content="2027 고성교육 5대 기본방향 포스터가 왜 고성의 바위와 해돋이, 호수와 파도, 마을을 그렸는지 적어 둔 해설 페이지입니다.">
 <meta name="theme-color" content="#f5f8fc">
 <link rel="icon" href="assets/symbol.png">
+<link rel="canonical" href="https://ngryun.github.io/goseong-2027-poster/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:url" content="https://ngryun.github.io/goseong-2027-poster/">
+<meta property="og:title" content="다섯 풍경, 다섯 약속 — 2027 고성교육 5대 기본방향 포스터 이야기">
+<meta property="og:description" content="포스터가 왜 고성의 바위와 해돋이, 호수와 파도, 마을을 그렸는지 적어 둔 해설 페이지입니다. 포스터 파일도 내려받을 수 있습니다.">
+<meta property="og:image" content="https://ngryun.github.io/goseong-2027-poster/about/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="2027 고성교육 5대 기본방향 포스터">
+<meta name="twitter:card" content="summary_large_image">
 <style>
 @font-face{font-family:"Pretendard";font-weight:400;font-display:swap;src:url("about/fonts/Pretendard-Regular.woff2") format("woff2")}
 @font-face{font-family:"Pretendard";font-weight:700;font-display:swap;src:url("about/fonts/Pretendard-Bold.woff2") format("woff2")}
@@ -50,6 +61,9 @@ sup.r a:hover{color:var(--c1)}
 .nav__links{display:flex;gap:22px;margin-left:auto;font-size:14.5px}
 .nav__links a{padding:6px 0;border-bottom:1.5px solid transparent;color:var(--ink2);text-decoration:none;white-space:nowrap}
 .nav__links a:hover{border-bottom-color:var(--ink);color:var(--ink)}
+.nav__share{display:inline-flex;align-items:center;gap:6px;height:36px;margin-left:-6px;padding:0 14px 0 12px;border:var(--b);border-radius:99px;background:var(--white);color:var(--ink);font:700 14px/1 var(--sans);white-space:nowrap;cursor:pointer;transition:background-color .15s,color .15s}
+.nav__share:hover{background:var(--ink);color:#fff}
+.nav__share svg,.btn svg{flex:none;width:17px;height:17px}
 .nav__bar{position:absolute;left:0;bottom:-3px;height:3px;width:100%;transform-origin:left;transform:scaleX(var(--p,0));background:linear-gradient(90deg,var(--c1) 0 20%,var(--c2) 20% 40%,var(--c3) 40% 60%,var(--c4) 60% 80%,var(--c5) 80%)}
 
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;min-height:54px;padding:0 26px;border:var(--b);border-radius:var(--r);background:var(--white);color:var(--ink);font-size:16.5px;font-weight:700;line-height:1;text-decoration:none;white-space:nowrap;transition:transform .15s,box-shadow .15s,background-color .15s,color .15s}
@@ -301,9 +315,23 @@ h2{font:700 clamp(28px,4.2vw,52px)/1.3 var(--serif);letter-spacing:-.04em}
 .final__in{position:relative;display:grid;justify-items:start;gap:22px}
 .final h2{font-size:clamp(30px,5.2vw,68px);line-height:1.25}
 .final p{max-width:34em;font-size:clamp(16.5px,1.6vw,19px);color:#dbe6ff}
-.final__btns{display:flex;flex-wrap:wrap;gap:14px;margin-top:8px}
 .final .btn{box-shadow:5px 5px 0 var(--ink)}
 .final .btn:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 var(--ink)}
+.dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:22px;align-items:center;width:min(100%,560px);margin-top:12px;padding:18px 18px 14px;border:var(--b);border-radius:var(--r);background:var(--white);color:var(--ink);box-shadow:5px 5px 0 var(--ink)}
+.dl__thumb{width:112px;border:1px solid var(--rule);border-radius:3px;box-shadow:0 8px 16px rgba(16,37,77,.18)}
+.dl__title{margin-bottom:4px;font:700 19px/1.3 var(--sans);letter-spacing:-.02em}
+.dl__item{display:flex;align-items:center;gap:12px;padding:10px 6px;border-top:1px solid var(--rule);color:var(--ink);text-decoration:none;transition:background-color .15s}
+.dl__item:hover{background:var(--band)}
+.dl__name{flex:1;min-width:0;font-size:16px;font-weight:700;line-height:1.35}
+.dl__name small{display:block;margin-top:2px;font-size:13.5px;font-weight:400;color:var(--muted)}
+.dl__size{font-size:13px;color:var(--muted);white-space:nowrap}
+.dl__ico{flex:none;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--band);color:var(--c1);transition:background-color .15s,color .15s}
+.dl__ico svg{width:17px;height:17px}
+.dl__item:hover .dl__ico{background:var(--c1);color:#fff}
+.final .btn--ghost{min-height:48px;padding:0 22px;border-color:rgba(255,255,255,.8);background:transparent;color:#fff;font-size:15.5px;box-shadow:none}
+.final .btn--ghost:hover{background:#fff;color:var(--ink);transform:none;box-shadow:none}
+.toast{position:fixed;left:50%;bottom:calc(28px + env(safe-area-inset-bottom));z-index:90;max-width:calc(100% - 40px);padding:12px 20px;border-radius:99px;background:var(--ink);color:#fff;font-size:14.5px;font-weight:700;line-height:1.4;text-align:center;opacity:0;transform:translate(-50%,10px);pointer-events:none;transition:opacity .25s,transform .25s}
+.toast.is-on{opacity:1;transform:translate(-50%,0);pointer-events:auto;user-select:all}
 .final__nodes{position:absolute;right:2%;top:50%;display:flex;translate:0 -50%;opacity:.95}
 .final__nodes img{width:clamp(70px,9vw,120px);margin-left:-22px;filter:drop-shadow(0 10px 18px rgba(0,0,0,.3))}
 .foot{padding:34px 0 40px;border-top:var(--b);background:var(--white);color:var(--muted);font-size:13.5px;line-height:1.7}
@@ -313,6 +341,7 @@ h2{font:700 clamp(28px,4.2vw,52px)/1.3 var(--serif);letter-spacing:-.04em}
 
 @media (max-width:1080px){
   .nav__links{display:none}
+  .nav__share{margin-left:auto}
   .why{grid-template-columns:minmax(0,1fr)}
   .card__art{height:130px}
   .old,.peace,.read{grid-template-columns:minmax(0,1fr)}
@@ -353,6 +382,12 @@ h2{font:700 clamp(28px,4.2vw,52px)/1.3 var(--serif);letter-spacing:-.04em}
   .src__box ol{columns:1}
 }
 @media (max-width:640px){
+  .dl{grid-template-columns:52px minmax(0,1fr);gap:0 14px;padding:16px 14px 8px}
+  .dl__body{display:contents}
+  .dl__thumb{width:52px}
+  .dl__title{align-self:center;margin:0;font-size:18px}
+  .dl__item{grid-column:1/-1;padding:11px 2px}
+  .dl__item:first-of-type{margin-top:14px}
   body{font-size:16px}
   .vision th{width:64px;letter-spacing:0;text-indent:0;font-size:13px}
   .vision td{padding:16px 16px}
@@ -372,6 +407,7 @@ h2{font:700 clamp(28px,4.2vw,52px)/1.3 var(--serif);letter-spacing:-.04em}
 @media print{
   .nav,.rail,.poster__hint{display:none}
   .js [data-reveal]{opacity:1;transform:none}
+  .btn--ghost,.toast{display:none}
   .stage__head *,.stage__img img{opacity:1!important;transform:none!important}
 }
 </style>
@@ -391,6 +427,7 @@ h2{font:700 clamp(28px,4.2vw,52px)/1.3 var(--serif);letter-spacing:-.04em}
       <a href="#peace">평화</a>
       <a href="#sources">자료</a>
     </nav>
+    <button class="nav__share" type="button" data-share aria-label="이 페이지 공유하기"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3"/><path d="m7 8 5-5 5 5"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg>공유</button>
   </div>
   <div class="nav__bar" id="bar" aria-hidden="true"></div>
 </header>
@@ -912,11 +949,16 @@ h2{font:700 clamp(28px,4.2vw,52px)/1.3 var(--serif);letter-spacing:-.04em}
   <div class="wrap final__in" data-reveal>
     <h2>아이들이 이 풍경 앞에<br>다시 설 때,</h2>
     <p>바위에서 학력을, 해돋이에서 꿈을, 호수에서 품을, 파도에서 내일을, 마을에서 우리를 떠올리기를 바랍니다. 다섯 약속은 그 아이들에게 하는 약속입니다.</p>
-    <div class="final__btns">
-      <a class="btn" href="2027_고성교육_5대기본방향_포스터_v13_위글자아래풍경_A3.pdf">A3 PDF 내려받기</a>
-      <a class="btn" href="2027_고성교육_5대기본방향_포스터_v13_위글자아래풍경_A3_인쇄용_도련3mm.pdf">인쇄용 PDF</a>
-      <a class="btn" href="2027_고성교육_5대기본방향_포스터_v13_위글자아래풍경.png">그림 파일(PNG)</a>
+    <div class="dl">
+      <img class="dl__thumb" src="about/img/v13.jpg" width="420" height="593" alt="2027 고성교육 5대 기본방향 포스터" loading="lazy">
+      <div class="dl__body">
+        <h3 class="dl__title">포스터 내려받기</h3>
+        <a class="dl__item" href="2027_고성교육_5대기본방향_포스터_v13_위글자아래풍경_A3.pdf" download="2027_고성교육_5대기본방향_포스터_A3.pdf"><span class="dl__name">A3 PDF<small>사무실 프린터로 뽑을 때</small></span><span class="dl__size">0.4MB</span><span class="dl__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12"/><path d="m7 11 5 5 5-5"/><path d="M5 20h14"/></svg></span></a>
+        <a class="dl__item" href="2027_고성교육_5대기본방향_포스터_v13_위글자아래풍경_A3_인쇄용_도련3mm.pdf" download="2027_고성교육_5대기본방향_포스터_A3_인쇄용_도련3mm.pdf"><span class="dl__name">인쇄소용 PDF<small>인쇄소에 맡길 때 (사방 3mm 여유)</small></span><span class="dl__size">0.4MB</span><span class="dl__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12"/><path d="m7 11 5 5 5-5"/><path d="M5 20h14"/></svg></span></a>
+        <a class="dl__item" href="2027_고성교육_5대기본방향_포스터_v13_위글자아래풍경.png" download="2027_고성교육_5대기본방향_포스터.png"><span class="dl__name">그림 파일 PNG<small>화면, 게시글, 발표 자료에 넣을 때</small></span><span class="dl__size">1.1MB</span><span class="dl__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12"/><path d="m7 11 5 5 5-5"/><path d="M5 20h14"/></svg></span></a>
+      </div>
     </div>
+    <button class="btn btn--ghost" type="button" data-share><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3"/><path d="m7 8 5-5 5 5"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg>이 페이지 공유하기</button>
     <div class="final__nodes" aria-hidden="true"><img src="about/img/node1.png" alt=""><img src="about/img/node2.png" alt=""><img src="about/img/node3.png" alt=""><img src="about/img/node4.png" alt=""><img src="about/img/node5.png" alt=""></div>
   </div>
 </section>
@@ -928,6 +970,7 @@ h2{font:700 clamp(28px,4.2vw,52px)/1.3 var(--serif);letter-spacing:-.04em}
     <img src="assets/slogan.png" alt="변화하는 학교 희망주는 고성교육">
   </div>
 </footer>
+<p class="toast" id="toast" role="status" aria-live="polite"></p>
 
 <script>
 (function(){
@@ -953,6 +996,22 @@ h2{font:700 clamp(28px,4.2vw,52px)/1.3 var(--serif);letter-spacing:-.04em}
     li.addEventListener('mouseenter',function(){on(true)});li.addEventListener('mouseleave',function(){on(false)});
     li.addEventListener('click',function(){on(true);setTimeout(function(){on(false)},1600)});
   });
+  /* 공유: 휴대폰은 공유 창, PC는 주소 복사 */
+  var toast=document.getElementById('toast'),tt;
+  function say(m,ms){toast.textContent=m;toast.classList.add('is-on');clearTimeout(tt);tt=setTimeout(function(){toast.classList.remove('is-on')},ms||2400)}
+  var canon=document.querySelector('link[rel="canonical"]'),shareUrl=canon?canon.href:location.href.split('#')[0];
+  function oldCopy(t){var a=document.createElement('textarea'),r=false;a.value=t;a.setAttribute('readonly','');a.style.cssText='position:fixed;top:0;opacity:0';document.body.appendChild(a);a.select();try{r=document.execCommand('copy')}catch(e){}document.body.removeChild(a);return r}
+  function copy(t){
+    if(navigator.clipboard&&window.isSecureContext)return navigator.clipboard.writeText(t).catch(function(){if(!oldCopy(t))throw new Error('copy')});
+    return oldCopy(t)?Promise.resolve():Promise.reject(new Error('copy'));
+  }
+  function copyLink(){copy(shareUrl).then(function(){say('주소를 복사했습니다. 메신저에 붙여 넣어 보내세요.')},function(){say('이 주소를 보내 주세요. '+shareUrl,7000)})}
+  var touch=window.matchMedia&&matchMedia('(pointer:coarse)').matches;
+  [].forEach.call(document.querySelectorAll('[data-share]'),function(b){b.addEventListener('click',function(){
+    if(navigator.share&&touch){navigator.share({title:document.title,text:'2027 고성교육 5대 기본방향 포스터를 풀어 쓴 페이지입니다.',url:shareUrl}).catch(function(e){if(!e||e.name!=='AbortError')copyLink()});return}
+    copyLink();
+  })});
+
   /* 옛 그림 마디: 화면에 들어오면 제목이 떠오르고, 위로 지나가면 사라진다 */
   var stage=document.querySelector('.stage'),sh=stage&&stage.querySelector('.stage__head');
   if(stage&&sh){
