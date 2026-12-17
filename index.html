@@ -211,9 +211,10 @@ h2{font:700 clamp(28px,4.2vw,52px)/1.3 var(--serif);letter-spacing:-.04em}
 #old{padding-top:0}
 .stage__paper{position:relative;background:#f2cf9d;overflow:hidden}
 .stage__paper img{display:block;width:100%}
-.stage__head{position:absolute;z-index:1;top:clamp(28px,4vw,64px);left:27%;right:4%}
+.stage__sheet{position:relative;container-type:inline-size;width:min(100%,max(880px,min(1600px,(100vh - 64px)*1.4222)));margin-inline:auto}
+.stage__head{position:absolute;z-index:2;top:clamp(28px,4vw,64px);top:clamp(28px,4.4cqi,72px);left:27%;right:4%}
 .stage__head .sec__tag{margin-bottom:14px;color:var(--ink)}
-.stage__head h2{font-size:clamp(26px,3.3vw,56px);line-height:1.28;color:var(--ink)}
+.stage__head h2{font-size:clamp(26px,3.3vw,56px);font-size:clamp(26px,3.5cqi,58px);line-height:1.28;color:var(--ink)}
 .stage figcaption{width:min(100% - clamp(40px,8vw,88px),1160px);margin:14px auto 0;font-size:13px;line-height:1.65;color:var(--muted)}
 .stage figcaption b{color:var(--ink2)}
 .stage__img{position:relative;overflow:hidden}
@@ -318,7 +319,12 @@ h2{font:700 clamp(28px,4.2vw,52px)/1.3 var(--serif);letter-spacing:-.04em}
   .rail{display:none}
   .final__nodes{position:static;translate:none;margin:8px 0 0 22px}
 }
+@media (min-width:981px){
+  .stage__paper{background:linear-gradient(#eecb9b,#efcda1 25%,#ecd1af 45%,#e5caad 65%,#e7cbb1 85%,#f0d6b5)}
+  .stage__img{-webkit-mask-image:linear-gradient(90deg,#0000,#000 6%,#000 94%,#0000);mask-image:linear-gradient(90deg,#0000,#000 6%,#000 94%,#0000)}
+}
 @media (max-width:980px){
+  .stage__sheet{width:auto;container-type:normal}
   .stage__head{position:static;padding:clamp(52px,9vw,80px) calc((100% - min(100% - clamp(40px,8vw,88px),1160px))/2) clamp(10px,2vw,16px)}
   .stage__head h2{font-size:clamp(26px,4.5vw,38px)}
   .stage__img::before{content:"";position:absolute;z-index:1;inset:0 0 auto;height:7%;background:linear-gradient(#f2cf9d,rgba(242,207,157,0));pointer-events:none}
@@ -736,13 +742,13 @@ h2{font:700 clamp(28px,4.2vw,52px)/1.3 var(--serif);letter-spacing:-.04em}
 <!-- ───────────── 5 옛 글과 그림 ───────────── -->
 <section class="sec sec--band" id="old">
   <figure class="stage">
-    <div class="stage__paper">
+    <div class="stage__paper"><div class="stage__sheet">
       <header class="stage__head">
         <p class="sec__tag"><b>5</b>옛 글과 그림 속의 고성</p>
         <h2>아름다운 고성은<br>예부터 그려 두고 싶은 풍경이었습니다.</h2>
       </header>
       <div class="stage__img"><img src="about/img/ph_kimhongdo.jpg" width="1600" height="1125" alt="조선 후기 화첩 속 청간정 그림. 바닷가 바위 봉우리 곁에 누각과 기와집이 있고 그 앞으로 물결이 넓게 펼쳐진다." loading="lazy"></div>
-    </div>
+    </div></div>
     <figcaption><b>《금강사군첩》 가운데 〈청간정〉.</b> 김홍도의 그림으로 전합니다. 지금 전하는 화첩은 뒷사람이 옮겨 그린 것으로 보는 견해도 있습니다.<sup class="r"><a href="#s17">17</a></sup> 퍼블릭 도메인, 위키미디어 공용.</figcaption>
   </figure>
   <div class="wrap">
