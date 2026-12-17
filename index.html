@@ -1,0 +1,923 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>다섯 풍경, 다섯 약속 — 2027 고성교육 5대 기본방향 포스터 이야기</title>
+<meta name="description" content="2027 고성교육 5대 기본방향 포스터가 왜 고성의 바위와 해돋이, 호수와 파도, 마을을 그렸는지 적어 둔 해설 페이지입니다.">
+<meta name="theme-color" content="#f5f8fc">
+<link rel="icon" href="assets/symbol.png">
+<style>
+@font-face{font-family:"Pretendard";font-weight:400;font-display:swap;src:url("about/fonts/Pretendard-Regular.woff2") format("woff2")}
+@font-face{font-family:"Pretendard";font-weight:700;font-display:swap;src:url("about/fonts/Pretendard-Bold.woff2") format("woff2")}
+@font-face{font-family:"Noto Serif KR";font-weight:700;font-display:swap;src:url("about/fonts/NotoSerifKR-Bold.woff2") format("woff2")}
+@font-face{font-family:"GwPower";font-weight:400;font-display:swap;src:local("GangwonEduPower"),url("assets/fonts/power.ttf") format("truetype")}
+:root{
+  --bg:#f5f8fc; --band:#e9f0f9; --white:#fff; --ink:#10254d; --ink2:#33455f; --muted:#62738c; --rule:#c7d5e6; --night:#0b1c3d;
+  --c1:#2c55b8; --c2:#e8850f; --c3:#e0504f; --c4:#0b97bb; --c5:#5c9a33;
+  --serif:"Noto Serif KR","Nanum Myeongjo","Batang",serif;
+  --sans:"Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;
+  --b:1.5px solid var(--ink); --r:8px; color-scheme:light;
+}
+.c1{--c:#2c55b8;--cd:#204899;--ct:#eaf1ff;--ci:#244fa4}
+.c2{--c:#e8850f;--cd:#c15b05;--ct:#fff3e2;--ci:#a94b02}
+.c3{--c:#e0504f;--cd:#c53a44;--ct:#fff0ee;--ci:#b93444}
+.c4{--c:#0b97bb;--cd:#00779e;--ct:#e4f6fb;--ci:#006c94}
+.c5{--c:#5c9a33;--cd:#3b7d28;--ct:#eff7e5;--ci:#3a7623}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.8 var(--sans);word-break:keep-all;overflow-wrap:anywhere;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+h1,h2,h3,h4,p,ol,ul,dl,dd,figure,blockquote{margin:0}
+ol,ul{padding:0;list-style:none}
+a{color:inherit}
+img{display:block;max-width:100%;height:auto}
+::selection{background:#ffe27a;color:var(--ink)}
+:focus-visible{outline:2.5px solid var(--c1);outline-offset:3px}
+.wrap{width:min(100% - clamp(40px,8vw,88px),1160px);margin-inline:auto}
+sup.r{font:700 .68em/1 var(--sans);color:var(--muted);margin-left:1px}
+sup.r a{text-decoration:none}
+sup.r a:hover{color:var(--c1)}
+
+.js [data-reveal]{opacity:0;transform:translateY(22px);transition:opacity .7s ease var(--d,0s),transform .8s cubic-bezier(.2,.7,.2,1) var(--d,0s)}
+.js [data-reveal].is-in{opacity:1;transform:none}
+
+/* 맨 위 줄 */
+.nav{position:sticky;top:0;z-index:50;background:rgba(245,248,252,.88);-webkit-backdrop-filter:blur(10px) saturate(1.4);backdrop-filter:blur(10px) saturate(1.4);border-bottom:1.5px solid transparent;transition:border-color .2s}
+.nav.is-scrolled{border-bottom-color:var(--rule)}
+.nav__in{display:flex;align-items:center;gap:28px;height:64px}
+.nav__brand{display:flex;align-items:center;gap:12px;font-weight:700;font-size:16px;text-decoration:none;white-space:nowrap}
+.nav__brand img{height:26px;width:auto}
+.nav__links{display:flex;gap:22px;margin-left:auto;font-size:14.5px}
+.nav__links a{padding:6px 0;border-bottom:1.5px solid transparent;color:var(--ink2);text-decoration:none;white-space:nowrap}
+.nav__links a:hover{border-bottom-color:var(--ink);color:var(--ink)}
+.nav__bar{position:absolute;left:0;bottom:-3px;height:3px;width:100%;transform-origin:left;transform:scaleX(var(--p,0));background:linear-gradient(90deg,var(--c1) 0 20%,var(--c2) 20% 40%,var(--c3) 40% 60%,var(--c4) 60% 80%,var(--c5) 80%)}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;min-height:54px;padding:0 26px;border:var(--b);border-radius:var(--r);background:var(--white);color:var(--ink);font-size:16.5px;font-weight:700;line-height:1;text-decoration:none;white-space:nowrap;transition:transform .15s,box-shadow .15s,background-color .15s,color .15s}
+.btn--primary{background:var(--c1);color:#fff;box-shadow:4px 4px 0 var(--ink)}
+.btn--primary:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ink)}
+.btn--line:hover{background:var(--ink);color:#fff}
+.btn--sm{min-height:40px;padding:0 16px;font-size:14.5px}
+
+/* 머리 */
+.hero{position:relative;padding:clamp(36px,5vw,72px) 0 clamp(56px,7vw,96px);overflow:clip}
+.hero::before{content:"";position:absolute;inset:auto 0 0;height:46%;background:
+  radial-gradient(120% 90% at 50% 120%,#cfe2f6 0,rgba(207,226,246,0) 60%);pointer-events:none}
+.hero__grid{position:relative;display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:clamp(28px,5vw,72px);align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:12px;font-size:14px;font-weight:700;letter-spacing:.04em;color:var(--ink2)}
+.eyebrow b{padding:4px 12px;border-radius:99px;background:var(--ink);color:#fff;letter-spacing:.06em}
+.hero h1{margin-top:20px;font:700 clamp(36px,5.3vw,70px)/1.2 var(--serif);letter-spacing:-.045em}
+.hero h1 em{font-style:normal;background:linear-gradient(transparent 62%,#ffe27a 62%,#ffe27a 92%,transparent 92%) no-repeat 0 0/0% 100%;animation:marker .9s .7s cubic-bezier(.3,.7,.2,1) forwards}
+@keyframes marker{to{background-size:100% 100%}}
+.hero__sub{max-width:31em;margin-top:26px;font-size:clamp(16.5px,1.5vw,19px);line-height:1.85;color:var(--ink2)}
+.hero__sub b{color:var(--ink)}
+.hero__cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
+.hero__five{display:flex;flex-wrap:wrap;gap:8px;margin-top:30px}
+.hero__five a{display:inline-flex;align-items:center;gap:8px;padding:6px 14px 6px 8px;border:1.5px solid var(--c);border-radius:99px;background:var(--white);color:var(--ci);font-size:14px;font-weight:700;text-decoration:none;transition:background-color .15s,color .15s}
+.hero__five a i{display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--c);color:#fff;font:700 11.5px/1 var(--sans);font-style:normal}
+.hero__five a:hover{background:var(--c);color:#fff}
+.hero__five a:hover i{background:#fff;color:var(--ci)}
+.poster{position:relative;justify-self:center;width:min(100%,460px);border:var(--b);border-radius:6px;background:#fff;box-shadow:12px 12px 0 var(--ink);transform:rotate(1.6deg);transition:transform .5s cubic-bezier(.2,.7,.2,1),box-shadow .5s}
+.poster:hover{transform:none;box-shadow:8px 8px 0 var(--ink)}
+.poster img{border-radius:4px}
+.poster a.hot{position:absolute;width:19.5%;aspect-ratio:1;border-radius:50%;translate:-50% -50%;outline:0 solid var(--c);transition:outline-width .2s,background-color .2s}
+.poster a.hot:hover,.poster a.hot:focus-visible{outline:4px solid var(--c);outline-offset:3px;background:rgba(255,255,255,.14)}
+.poster__hint{position:absolute;right:-14px;bottom:26px;padding:7px 14px;border:var(--b);border-radius:99px;background:#ffe27a;font-size:13px;font-weight:700;transform:rotate(-3deg)}
+
+/* 비전·지표 표 */
+.vision{margin-top:clamp(40px,6vw,72px);width:100%;border:var(--b);border-collapse:collapse;background:var(--white)}
+.vision th{width:120px;border-right:var(--b);background:var(--band);font-size:14px;font-weight:700;letter-spacing:.3em;text-indent:.3em}
+.vision tr+tr th,.vision tr+tr td{border-top:var(--b)}
+.vision td{padding:20px 28px;font:700 clamp(19px,2.4vw,28px)/1.4 var(--serif);letter-spacing:-.03em}
+.vision td small{display:block;margin-top:4px;font:400 14.5px/1.6 var(--sans);letter-spacing:0;color:var(--muted)}
+.vision em{font-style:normal}
+.vision em:nth-of-type(1){color:#d64945}.vision em:nth-of-type(2){color:#5e9124}.vision em:nth-of-type(3){color:#113377}
+
+/* 마디 공통 */
+.sec{padding:clamp(72px,10vw,132px) 0}
+.sec--band{border-block:1.5px solid var(--rule);background:var(--band)}
+.sec__head{max-width:820px;margin-bottom:clamp(36px,5vw,60px)}
+.sec__tag{display:inline-flex;align-items:center;gap:12px;margin-bottom:20px;font-size:14px;font-weight:700;letter-spacing:.08em;color:var(--ink2)}
+.sec__tag b{display:inline-grid;place-items:center;width:28px;height:28px;border:var(--b);border-radius:50%;background:var(--white);letter-spacing:0}
+h2{font:700 clamp(28px,4.2vw,52px)/1.3 var(--serif);letter-spacing:-.04em}
+.sec__lead{max-width:36em;margin-top:22px;font-size:clamp(16.5px,1.5vw,19.5px);line-height:1.85;color:var(--ink2)}
+.sec__lead b{color:var(--ink)}
+
+/* 1 왜 풍경인가 */
+.why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.card{display:flex;flex-direction:column;gap:12px;padding:28px;border:var(--b);border-radius:var(--r);background:var(--white)}
+.card h3{font:700 21px/1.45 var(--sans);letter-spacing:-.02em}
+.card p{font-size:15.5px;line-height:1.8;color:var(--ink2)}
+.card p b{color:var(--ink)}
+.card__no{font:700 13px/1 var(--sans);letter-spacing:.1em;color:var(--muted)}
+.card__art{display:grid;place-items:center;height:150px;margin:-4px -4px 4px;border-radius:6px;background:var(--band)}
+.card__art img{max-height:86px}
+.card__art--stack{grid-auto-flow:column;gap:0}
+.card__art--stack img{width:78px;max-height:none;margin-inline:-9px;filter:drop-shadow(0 6px 10px rgba(16,37,77,.22))}
+.courses{margin-top:28px;border:var(--b);border-radius:var(--r);background:var(--white);overflow:hidden}
+.courses__cap{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;padding:14px 22px;background:var(--ink);color:#fff}
+.courses__cap b{font-size:16px}
+.courses__cap span{font-size:13px;color:#b9c6dc}
+.courses ol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.courses li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;align-items:center;padding:18px 22px;border-top:1px solid var(--rule);border-left:1px solid var(--rule)}
+.courses li:nth-child(3n+1){border-left:0}
+.courses li>b{grid-row:span 2;display:grid;place-items:center;width:44px;height:44px;border:var(--b);border-radius:50%;font:700 17px/1 var(--serif)}
+.courses li>span{font-weight:700;line-height:1.45}
+.dots{display:flex;gap:6px}
+.dot{font-style:normal;display:inline-flex;align-items:center;gap:5px;padding:2px 9px 2px 3px;border-radius:99px;background:var(--ct);color:var(--ci);font-size:12.5px;font-weight:700}
+.dot::before{content:attr(data-n);display:grid;place-items:center;width:18px;height:18px;border-radius:50%;background:var(--c);color:#fff;font-size:10px}
+
+/* 2 다섯 풍경 */
+.ch{position:relative;padding:clamp(64px,8vw,112px) 0;border-top:6px solid var(--c);background:var(--white)}
+.ch:nth-of-type(even){background:var(--bg)}
+.ch__grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.04fr);grid-template-areas:"head fig" "body facts" "foot foot";gap:clamp(28px,3.6vw,52px) clamp(32px,5vw,72px);align-items:start}
+.ch:nth-of-type(even) .ch__grid{grid-template-columns:minmax(0,1.04fr) minmax(0,1fr);grid-template-areas:"fig head" "facts body" "foot foot"}
+.ch__head{grid-area:head;align-self:center}
+.ch__no{font:700 clamp(72px,10vw,132px)/.82 var(--serif);letter-spacing:-.06em;color:var(--c);opacity:.9}
+.ch__place{display:inline-block;margin-top:22px;padding:5px 14px;border-radius:99px;background:var(--ct);color:var(--ci);font-size:14.5px;font-weight:700}
+.ch h3{margin-top:14px;font:700 clamp(30px,4vw,50px)/1.24 var(--serif);letter-spacing:-.045em}
+.ch h3 span{display:block;font:700 clamp(17px,1.7vw,21px)/1.5 var(--sans);letter-spacing:-.02em;color:var(--ink2)}
+.ch__like{margin-top:12px;font:700 clamp(18px,1.9vw,23px)/1.5 var(--serif);letter-spacing:-.03em;color:var(--ci)}
+.ch__like::before{content:"“";margin-right:2px}.ch__like::after{content:"”"}
+.ch__official{position:relative;margin-top:26px;padding:20px 22px 20px 24px;border:var(--b);border-left:6px solid var(--c);border-radius:var(--r);background:var(--white);font-size:16.5px;line-height:1.85;box-shadow:5px 5px 0 var(--ct)}
+.ch__official b{display:block;margin-bottom:6px;font-size:12.5px;letter-spacing:.14em;color:var(--ci)}
+.ch__fig{grid-area:fig;display:grid}
+.ch__photo{grid-area:1/1}
+.ch__photo{position:relative;border:var(--b);border-radius:var(--r);background:var(--ct);box-shadow:10px 10px 0 var(--c);overflow:hidden}
+.ch__photo img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.ch__photo--art{display:grid;place-items:center;aspect-ratio:4/3;background:
+  radial-gradient(90% 70% at 50% 110%,rgba(255,255,255,.9),rgba(255,255,255,0) 70%),var(--ct)}
+.ch__photo--art img{width:62%;aspect-ratio:1;object-fit:contain;filter:drop-shadow(0 16px 24px rgba(16,37,77,.25))}
+.ch__node{position:relative;grid-area:1/1;align-self:end;justify-self:end;margin:0 -18px -16px 0;width:clamp(96px,13vw,150px);filter:drop-shadow(0 10px 16px rgba(16,37,77,.3));transition:transform .5s cubic-bezier(.2,1.2,.3,1)}
+.ch:nth-of-type(even) .ch__node,.ch .ch__node--left{justify-self:start;margin:0 0 -16px -18px}
+.ch__fig:hover .ch__node{transform:scale(1.08) rotate(-3deg)}
+.ch__fig figcaption{margin-top:26px;font-size:13px;line-height:1.6;color:var(--muted)}
+.ch__fig figcaption b{color:var(--ink2)}
+.ch__body{grid-area:body}
+.ch__body h4,.ch__facts h4{margin-bottom:14px;font:700 13.5px/1 var(--sans);letter-spacing:.14em;color:var(--ci)}
+.ch__body p{font-size:17px;line-height:1.9;color:var(--ink2)}
+.ch__body p+p{margin-top:16px}
+.ch__body p b{color:var(--ink)}
+.ch__body mark{padding:0 .1em;background:linear-gradient(transparent 62%,var(--ct) 62%);color:var(--ink);font-weight:700}
+.ch__facts{grid-area:facts}
+.ch__facts ul{border:var(--b);border-radius:var(--r);background:var(--white)}
+.ch__facts li{padding:18px 22px;font-size:15.5px;line-height:1.75;color:var(--ink2)}
+.ch__facts li+li{border-top:1px solid var(--rule)}
+.ch__facts li b{display:block;margin-bottom:2px;font-size:16.5px;color:var(--ink)}
+.ch__foot{grid-area:foot;display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 28px;align-items:center;padding-top:26px;border-top:1px dashed var(--rule);font-size:15px;color:var(--ink2)}
+.ch__foot dt{font-size:12.5px;font-weight:700;letter-spacing:.14em;color:var(--muted);white-space:nowrap}
+.chip{display:inline-block;margin:2px 6px 2px 0;padding:4px 12px;border:1px solid var(--c);border-radius:99px;background:var(--white);color:var(--ci);font-size:13.5px;font-weight:700}
+
+/* 옆 길잡이 */
+.rail{position:fixed;right:18px;top:50%;z-index:40;display:grid;gap:10px;translate:0 -50%;opacity:0;pointer-events:none;transition:opacity .3s}
+.rail.is-on{opacity:1;pointer-events:auto}
+.rail a{display:grid;place-items:center;width:30px;height:30px;border:1.5px solid var(--c);border-radius:50%;background:var(--white);color:var(--ci);font:700 11px/1 var(--sans);text-decoration:none;transition:background-color .2s,color .2s,transform .2s}
+.rail a.is-now{background:var(--c);color:#fff;transform:scale(1.18)}
+
+/* 3 한 폭으로 */
+.chain{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;margin-bottom:34px}
+.chain li{position:relative;display:grid;justify-items:center;gap:10px;padding:0 6px;text-align:center}
+.chain img{width:min(100%,150px);filter:drop-shadow(0 10px 16px rgba(16,37,77,.22))}
+.chain b{font:700 17px/1.4 var(--serif);letter-spacing:-.02em}
+.chain span{font-size:13.5px;line-height:1.6;color:var(--ink2)}
+.chain li+li::before{content:attr(data-verb);position:absolute;left:0;top:clamp(34px,5.6vw,66px);translate:-50% 0;padding:3px 10px;border:var(--b);border-radius:99px;background:#ffe27a;font-size:12.5px;font-weight:700;white-space:nowrap;z-index:1}
+.wide{margin-bottom:22px;border:var(--b);border-radius:var(--r);background:var(--white);overflow:hidden}
+.wide img{width:100%;aspect-ratio:1600/620;object-fit:cover}
+.wide figcaption{padding:14px 22px;border-top:var(--b);font-size:13.5px;line-height:1.65;color:var(--muted)}
+.wide figcaption b{color:var(--ink2)}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+
+/* 4 읽는 법 */
+.read{display:grid;grid-template-columns:minmax(0,.86fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:start}
+.read__poster{position:sticky;top:96px;border:var(--b);border-radius:6px;background:#fff;box-shadow:10px 10px 0 var(--ink)}
+.pin{position:absolute;display:grid;place-items:center;width:30px;height:30px;border:2px solid #fff;border-radius:50%;background:var(--ink);color:#fff;font:700 13px/1 var(--sans);translate:-50% -50%;box-shadow:0 4px 10px rgba(16,37,77,.4);transition:transform .2s,background-color .2s}
+.pin.is-on{background:#e0504f;transform:scale(1.35)}
+.notes>li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:18px;padding:22px 0;border-top:var(--b);cursor:default}
+.notes>li:last-child{border-bottom:var(--b)}
+.notes>li>b{display:grid;place-items:center;width:44px;height:44px;border:var(--b);border-radius:50%;background:var(--white);font:700 18px/1 var(--serif);transition:background-color .2s,color .2s}
+.notes>li.is-on>b{background:var(--ink);color:#fff}
+.notes h3{font:700 19.5px/1.45 var(--sans);letter-spacing:-.02em}
+.notes p{margin-top:6px;font-size:15.5px;line-height:1.8;color:var(--ink2)}
+.swatches{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.swatches span{display:inline-flex;align-items:center;gap:7px;padding:4px 12px 4px 5px;border:1px solid var(--rule);border-radius:99px;background:var(--white);font-size:13px;color:var(--ink2)}
+.swatches span::before{content:"";width:18px;height:18px;border-radius:50%;background:var(--c)}
+.twin{display:flex;align-items:center;gap:14px;margin-top:14px;padding:12px 16px;border:1px solid var(--rule);border-radius:var(--r);background:var(--white);font-size:13.5px;color:var(--ink2)}
+.twin img{width:74px}
+.twin i{font-style:normal;font-size:20px;color:var(--muted)}
+.twin .mini{flex:none;width:92px;height:auto;border-radius:6px;border:1px solid var(--rule)}
+.notes p.titlefont{margin-top:14px;color:var(--ink);font:400 34px/1.2 "GwPower",var(--sans);letter-spacing:-.015em}
+.titlefont span{color:#2153bf}
+
+/* 5 옛 글과 그림 */
+.old{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(32px,5vw,72px);align-items:center}
+.old figure{border:var(--b);border-radius:var(--r);background:#efe6d2;box-shadow:10px 10px 0 var(--ink);overflow:hidden}
+.old figure img{width:100%}
+.old figcaption{padding:14px 18px;border-top:var(--b);background:var(--white);font-size:13px;line-height:1.65;color:var(--muted)}
+.old figcaption b{color:var(--ink2)}
+.verses{margin-top:clamp(52px,6vw,80px);padding-top:clamp(40px,5vw,56px);border-top:var(--b)}
+.verses__head{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(20px,4vw,56px);align-items:end;margin-bottom:clamp(28px,3.6vw,44px)}
+.verses__head h3{font:700 clamp(24px,3vw,36px)/1.35 var(--serif);letter-spacing:-.035em}
+.verses__head p{font-size:16.5px;line-height:1.85;color:var(--ink2)}
+.verses ol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.verse{display:flex;flex-direction:column;gap:12px;padding:24px 26px 24px;border:var(--b);border-radius:var(--r);background:#fffdf7;box-shadow:6px 6px 0 var(--rule)}
+.verse__marks{display:flex;align-items:center;gap:10px;font-size:13px;font-weight:700;color:var(--ink2)}
+.verse__marks span{display:flex}
+.verse__marks img{width:52px;margin-right:-10px;filter:drop-shadow(0 4px 8px rgba(16,37,77,.22))}
+.verse__src{font-size:13.5px;font-weight:700;line-height:1.6;color:var(--muted)}
+.verse__src b{margin-right:8px;font:700 16px/1 var(--serif);color:var(--ink)}
+.verse__han{font:400 15px/1.9 "Nanum Myeongjo","Batang","AppleMyungjo",serif;letter-spacing:.08em;color:var(--muted)}
+.verse__ko{font:700 18px/1.75 var(--serif);letter-spacing:-.02em;color:var(--ink)}
+.verse__note{margin-top:auto;padding-top:12px;border-top:1px dashed var(--rule);font-size:14px;line-height:1.7;color:var(--ink2)}
+.old__close{max-width:40em;margin-top:clamp(40px,5vw,60px);font:700 clamp(18px,2vw,22px)/1.8 var(--serif);letter-spacing:-.02em;color:var(--ink)}
+.eight{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.eight span{padding:5px 13px;border:1px solid var(--ink);border-radius:99px;background:var(--white);font-size:14px}
+.eight span.is-here{background:var(--c2);border-color:var(--c2);color:#fff;font-weight:700}
+.eight span.is-north{border-style:dashed;color:var(--muted)}
+.eight__key{margin-top:10px;font-size:13px;color:var(--muted)}
+.plain p{font-size:16.5px;line-height:1.9;color:var(--ink2)}
+.plain p+p{margin-top:16px}
+.plain p b{color:var(--ink)}
+
+/* 6 평화 */
+.sec--night{position:relative;background:var(--night);color:#eef3fb;overflow:hidden}
+.sec--night::before{content:"";position:absolute;inset:0;background:radial-gradient(70% 60% at 85% 0,rgba(44,85,184,.5),transparent 70%),radial-gradient(60% 50% at 0 100%,rgba(11,151,187,.28),transparent 70%);pointer-events:none}
+.sec--night .wrap{position:relative}
+.sec--night .sec__tag{color:#b9c6dc}
+.sec--night .sec__tag b{border-color:#eef3fb;background:transparent}
+.sec--night .sec__lead{color:#b9c6dc}
+.sec--night .sec__lead b{color:#fff}
+.peace{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,4vw,56px);align-items:start}
+.peace figure{border:1.5px solid #eef3fb;border-radius:var(--r);overflow:hidden}
+.peace figure img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.peace figcaption{padding:12px 16px;background:#132a57;font-size:13px;line-height:1.6;color:#b9c6dc}
+.years{border-top:1.5px solid #eef3fb}
+.years li{display:grid;grid-template-columns:88px minmax(0,1fr);gap:16px;padding:16px 0;border-bottom:1px solid #2c4170;font-size:15.5px;line-height:1.7;color:#cfd9ea}
+.years b{color:#ffe27a;font:700 22px/1.3 var(--serif)}
+.figures{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:clamp(32px,4vw,52px);border:1.5px solid #eef3fb}
+.figures>div{display:grid;align-content:start;gap:10px;padding:26px}
+.figures>div+div{border-left:1.5px solid #eef3fb}
+.figures b{color:#fff;font:700 clamp(44px,6vw,80px)/1 var(--serif);letter-spacing:-.04em}
+.figures b small{margin-left:4px;font-size:.36em;letter-spacing:0;color:#ffe27a}
+.figures span{font-size:15px;line-height:1.6;color:#b9c6dc}
+.night-note{max-width:46em;margin-top:22px;font-size:15px;color:#b9c6dc}
+
+
+/* 7 묻고 답하기 · 8 자료 */
+.src{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.src__box{padding:26px 28px;border:var(--b);border-radius:var(--r);background:var(--white)}
+.src__box--wide{grid-column:1/-1}
+.src__box h3{margin-bottom:14px;font:700 19px/1.4 var(--sans)}
+.src__box ol{counter-reset:n;columns:2;column-gap:36px}
+.src__box ol li{counter-increment:n;position:relative;break-inside:avoid;padding:5px 0 5px 34px;font-size:14px;line-height:1.65;color:var(--ink2)}
+.src__box ol li::before{content:counter(n);position:absolute;left:0;top:7px;display:grid;place-items:center;width:22px;height:22px;border:1px solid var(--ink);border-radius:50%;font-size:11px;font-weight:700;color:var(--ink)}
+.src__box ul li{padding:6px 0;border-top:1px solid var(--rule);font-size:14px;line-height:1.65;color:var(--ink2)}
+.src__box ul li:first-child{border-top:0}
+.src__box ul li b{color:var(--ink)}
+.src__box a{text-decoration-color:var(--rule);text-underline-offset:3px}
+.src__box a:hover{color:var(--c1);text-decoration-color:var(--c1)}
+.src__note{margin-top:12px;font-size:13px;color:var(--muted)}
+
+/* 맺음 */
+.final{position:relative;padding:clamp(80px,11vw,150px) 0;border-top:var(--b);background:var(--c1);color:#fff;overflow:hidden}
+.final::before{content:"";position:absolute;inset:auto 0 0;height:60%;background:
+  radial-gradient(60% 100% at 20% 100%,rgba(255,255,255,.16),transparent 70%),radial-gradient(60% 100% at 80% 110%,rgba(255,255,255,.12),transparent 70%)}
+.final__in{position:relative;display:grid;justify-items:start;gap:22px}
+.final h2{font-size:clamp(30px,5.2vw,68px);line-height:1.25}
+.final p{max-width:34em;font-size:clamp(16.5px,1.6vw,19px);color:#dbe6ff}
+.final__btns{display:flex;flex-wrap:wrap;gap:14px;margin-top:8px}
+.final .btn{box-shadow:5px 5px 0 var(--ink)}
+.final .btn:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 var(--ink)}
+.final__nodes{position:absolute;right:2%;top:50%;display:flex;translate:0 -50%;opacity:.95}
+.final__nodes img{width:clamp(70px,9vw,120px);margin-left:-22px;filter:drop-shadow(0 10px 18px rgba(0,0,0,.3))}
+.foot{padding:34px 0 40px;border-top:var(--b);background:var(--white);color:var(--muted);font-size:13.5px;line-height:1.7}
+.foot__in{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px 24px}
+.foot b{color:var(--ink)}
+.foot img{height:50px;width:auto}
+
+@media (max-width:1080px){
+  .nav__links{display:none}
+  .why{grid-template-columns:minmax(0,1fr)}
+  .card__art{height:130px}
+  .old,.peace,.read{grid-template-columns:minmax(0,1fr)}
+  .verses ol{grid-template-columns:minmax(0,1fr);max-width:620px}
+  .read__poster{position:relative;top:0;max-width:460px;justify-self:center}
+  .rail{display:none}
+  .final__nodes{position:static;translate:none;margin:8px 0 0 22px}
+}
+@media (max-width:900px){
+  .hero__grid{grid-template-columns:minmax(0,1fr)}
+  .poster{margin-top:12px;width:min(100%,400px)}
+  .ch__grid,.ch:nth-of-type(even) .ch__grid{grid-template-columns:minmax(0,1fr);grid-template-areas:"head" "fig" "body" "facts" "foot"}
+  .ch__node,.ch:nth-of-type(even) .ch__node{justify-self:end;margin:0 -10px -16px 0}
+  .courses ol{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .courses li:nth-child(3n+1){border-left:1px solid var(--rule)}
+  .courses li:nth-child(2n+1){border-left:0}
+  .chain{grid-template-columns:minmax(0,1fr);gap:0;max-width:460px}
+  .chain li{grid-template-columns:104px minmax(0,1fr);justify-items:start;align-content:center;column-gap:18px;row-gap:2px;padding:0;text-align:left}
+  .chain li+li{padding-top:34px}
+  .chain img{grid-row:1/3;width:104px}
+  .chain b{align-self:end}
+  .chain span{align-self:start}
+  .chain span br{display:none}
+  .chain li+li::before{left:52px;top:4px;translate:-50% 0}
+  .duo,.src{grid-template-columns:minmax(0,1fr)}
+  .verses__head{grid-template-columns:minmax(0,1fr)}
+  .src__box ol{columns:1}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .vision th{width:64px;letter-spacing:0;text-indent:0;font-size:13px}
+  .vision td{padding:16px 16px}
+  .courses ol{grid-template-columns:minmax(0,1fr)}
+  .courses li{border-left:0!important}
+  .ch__foot{grid-template-columns:minmax(0,1fr)}
+  .figures{grid-template-columns:minmax(0,1fr)}
+  .figures>div+div{border-left:0;border-top:1.5px solid #eef3fb}
+  .years li{grid-template-columns:64px minmax(0,1fr)}
+  .poster{box-shadow:7px 7px 0 var(--ink)}
+  .poster__hint{right:6px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.001s!important;animation-delay:0s!important;transition-duration:.001s!important;transition-delay:0s!important}
+}
+@media print{
+  .nav,.rail,.poster__hint{display:none}
+  .js [data-reveal]{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<script>document.documentElement.classList.add('js')</script>
+
+<header class="nav" id="nav">
+  <div class="wrap nav__in">
+    <a class="nav__brand" href="#top" aria-label="맨 위로"><img src="assets/symbol.png" alt="고성교육 상징 아이">다섯 풍경, 다섯 약속</a>
+    <nav class="nav__links" aria-label="이 페이지의 차례">
+      <a href="#why">왜 풍경인가</a>
+      <a href="#five">다섯 풍경</a>
+      <a href="#one">한 폭으로</a>
+      <a href="#read">읽는 법</a>
+      <a href="#old">옛 글과 그림</a>
+      <a href="#peace">평화</a>
+      <a href="#sources">자료</a>
+    </nav>
+  </div>
+  <div class="nav__bar" id="bar" aria-hidden="true"></div>
+</header>
+
+<nav class="rail" id="rail" aria-label="다섯 풍경 바로 가기">
+  <a class="c1" href="#ch1" aria-label="01 학력">01</a>
+  <a class="c2" href="#ch2" aria-label="02 진로교육">02</a>
+  <a class="c3" href="#ch3" aria-label="03 포용교육">03</a>
+  <a class="c4" href="#ch4" aria-label="04 미래교육">04</a>
+  <a class="c5" href="#ch5" aria-label="05 교육공동체">05</a>
+</nav>
+
+<main id="top">
+
+<!-- ───────────── 머리 ───────────── -->
+<section class="hero">
+  <div class="wrap">
+    <div class="hero__grid">
+      <div>
+        <p class="eyebrow"><b>2027</b>고성교육 5대 기본방향 · 포스터 이야기</p>
+        <h1>다섯 가지 약속을<br>고성의 <em>다섯 풍경</em>에<br>담았습니다.</h1>
+        <p class="hero__sub">학력, 진로, 포용, 미래, 공동체. 고성교육이 2027년에 지키려는 다섯 방향을 <b>아이들이 직접 걸어 본</b> 바위와 정자, 호수와 파도, 마을에 하나씩 얹었습니다. 이 페이지는 왜 그 풍경이어야 했는지를 적어 둔 기록입니다.</p>
+        <div class="hero__cta">
+          <a class="btn btn--primary" href="#five">다섯 풍경 보기 <span aria-hidden="true">↓</span></a>
+          <a class="btn btn--line" href="#read">포스터 읽는 법</a>
+        </div>
+        <div class="hero__five" aria-label="다섯 방향 바로 가기">
+          <a class="c1" href="#ch1"><i>01</i>학력</a>
+          <a class="c2" href="#ch2"><i>02</i>진로교육</a>
+          <a class="c3" href="#ch3"><i>03</i>포용교육</a>
+          <a class="c4" href="#ch4"><i>04</i>미래교육</a>
+          <a class="c5" href="#ch5"><i>05</i>교육공동체</a>
+        </div>
+      </div>
+      <div class="poster">
+        <img src="about/img/poster.jpg" width="1400" height="1980" alt="2027 고성교육 5대 기본방향 포스터. 가운데 고성교육 상징 ‘아이’를 다섯 개의 원이 둘러싸고, 원마다 고성의 풍경이 그려져 있다.">
+        <a class="hot c1" href="#ch1" style="left:50%;top:28.5%" aria-label="01 학력, 서낭바위 이야기로"></a>
+        <a class="hot c2" href="#ch2" style="left:71.2%;top:39.4%" aria-label="02 진로교육, 청간정 이야기로"></a>
+        <a class="hot c3" href="#ch3" style="left:63.1%;top:57%" aria-label="03 포용교육, 화진포 이야기로"></a>
+        <a class="hot c4" href="#ch4" style="left:36.9%;top:57%" aria-label="04 미래교육, 파도 이야기로"></a>
+        <a class="hot c5" href="#ch5" style="left:28.8%;top:39.4%" aria-label="05 교육공동체, 왕곡마을 이야기로"></a>
+        <span class="poster__hint" aria-hidden="true">원을 눌러 보세요</span>
+      </div>
+    </div>
+
+    <table class="vision" data-reveal>
+      <tbody>
+        <tr><th scope="row">비전</th><td>평화로 여는 미래교육</td></tr>
+        <tr><th scope="row">지표</th><td><em>변화</em>하는 학교 <em>희망</em>주는 <em>고성</em>교육<small>포스터의 부제는 “고성의 아이들과 지역을 위한 다섯 가지 약속”입니다.</small></td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ───────────── 1 왜 풍경인가 ───────────── -->
+<section class="sec sec--band" id="why">
+  <div class="wrap">
+    <header class="sec__head" data-reveal>
+      <p class="sec__tag"><b>1</b>왜 풍경인가</p>
+      <h2>방향은 문장으로 적지만,<br>기억은 풍경으로 남습니다.</h2>
+      <p class="sec__lead">5대 기본방향은 다섯 줄의 문장입니다. 문장만 걸어 두면 금세 벽의 일부가 됩니다. 그래서 문장마다 <b>고성 사람이라면 누구나 아는 풍경</b>을 하나씩 짝지었습니다. 바위를 보면 학력이, 해돋이를 보면 진로가 함께 떠오르도록.</p>
+    </header>
+
+    <div class="why">
+      <article class="card" data-reveal>
+        <div class="card__art"><img src="assets/symbol.png" alt="붓글씨로 쓴 ‘아이’와 ‘고성교육’"></div>
+        <p class="card__no">첫째</p>
+        <h3>한가운데에는 「아이」가 있습니다</h3>
+        <p>포스터 가운데 글자는 고성교육지원청의 상징 <b>「아이」</b>입니다. 지원청은 이 상징을 고성교육 안에서 자라는 아이들의 생동하는 눈빛을 담은 것이라고 설명합니다.<sup class="r"><a href="#s1">1</a></sup> 다섯 방향이 모두 아이를 향하도록 다섯 원을 그 둘레에 놓았습니다.</p>
+      </article>
+      <article class="card" data-reveal style="--d:.08s">
+        <div class="card__art card__art--stack"><img src="about/img/node1.png" alt=""><img src="about/img/node2.png" alt=""><img src="about/img/node3.png" alt=""><img src="about/img/node4.png" alt=""><img src="about/img/node5.png" alt=""></div>
+        <p class="card__no">둘째</p>
+        <h3>아이들이 이미 걸어 본 길입니다</h3>
+        <p>고성의 학교들은 <b>「두근두근 고성여행 · 사제동행 고성여행」</b>으로 선생님과 함께 여섯 코스를 걷습니다.<sup class="r"><a href="#s19">19</a></sup> 포스터의 풍경은 그 여섯 코스에서 골랐습니다. 처음 보는 그림이 아니라 다녀온 곳의 그림입니다.</p>
+      </article>
+      <article class="card" data-reveal style="--d:.16s">
+        <div class="card__art"><img src="about/img/v13.jpg" alt="" style="max-height:120px;border:1.5px solid #10254d;border-radius:3px"></div>
+        <p class="card__no">셋째</p>
+        <h3>지어낸 상징이 아니라 있는 곳입니다</h3>
+        <p>국가지질공원의 지질명소, 관동팔경의 정자, 동해안에서 가장 큰 석호, 국가민속문화유산 마을. 다섯 풍경은 모두 <b>기록과 지정으로 확인되는 실제 장소</b>입니다. 비유가 헐거워지지 않도록 사실부터 확인하고 연결했습니다.</p>
+      </article>
+    </div>
+
+    <div class="courses" data-reveal>
+      <p class="courses__cap"><b>사제동행 고성여행 여섯 코스</b><span>코스마다 포스터의 어느 풍경과 이어지는지 표시했습니다.</span></p>
+      <ol>
+        <li><b>1</b><span>서낭바위 · 능파대</span><div class="dots"><i class="dot c1" data-n="01">학력</i></div></li>
+        <li><b>2</b><span>응봉 · 화진포</span><div class="dots"><i class="dot c3" data-n="03">포용</i><i class="dot c5" data-n="05">공동체</i></div></li>
+        <li><b>3</b><span>거진 해맞이봉</span><div class="dots"><i class="dot c2" data-n="02">진로</i></div></li>
+        <li><b>4</b><span>운봉산 주상절리</span><div class="dots"><i class="dot c1" data-n="01">학력</i></div></li>
+        <li><b>5</b><span>송지호 둘레길 · 왕곡마을</span><div class="dots"><i class="dot c3" data-n="03">포용</i><i class="dot c5" data-n="05">공동체</i></div></li>
+        <li><b>6</b><span>천학정 · 청간정</span><div class="dots"><i class="dot c2" data-n="02">진로</i></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ───────────── 2 다섯 풍경 ───────────── -->
+<section id="five" aria-label="다섯 풍경, 다섯 약속">
+
+<article class="ch c1" id="ch1">
+  <div class="wrap ch__grid">
+    <header class="ch__head" data-reveal>
+      <p class="ch__no" aria-hidden="true">01</p>
+      <p class="ch__place">서낭바위 · 주상절리</p>
+      <h3><span>배움이 단단한</span>학력</h3>
+      <p class="ch__like">오랜 시간 다져진 바위처럼</p>
+      <blockquote class="ch__official"><b>기본방향</b>기초·기본학력을 튼튼히 다지고 배움의 즐거움을 키워, 스스로 학습하며 삶을 가꾸어 갈 수 있는 힘을 기릅니다.</blockquote>
+    </header>
+    <figure class="ch__fig" data-reveal style="--d:.1s">
+      <!--PHOTO1-->
+      <div class="ch__photo"><img src="about/img/ph_seonang.jpg" alt="서낭바위 일대의 부채바위. 허리가 잘록한 바위 꼭대기에 작은 소나무 한 그루가 자라고, 뒤로 동해가 보인다."></div>
+      <img class="ch__node ch__node--left" src="about/img/node1.png" alt="포스터 속 서낭바위 그림" loading="lazy">
+      <!--/PHOTO1-->
+      <figcaption><!--CAP1--><b>서낭바위 일대의 부채바위.</b> 잘록한 바위 꼭대기에 소나무 한 그루가 자랍니다. 사진 손명권, ⓒ한국관광콘텐츠랩, 공공누리 제1유형.<!--/CAP1--></figcaption>
+    </figure>
+    <div class="ch__body" data-reveal>
+      <h4>왜 이 풍경인가</h4>
+      <p>서낭바위는 송지호해변 남쪽 끝의 화강암 바닷가입니다. 중생대에 땅속 깊은 곳에서 천천히 굳은 화강암 틈으로 다른 마그마가 파고들어 띠처럼 굳었고, 긴 세월 뒤 땅 위로 드러난 바위를 파도와 바람이 깎았습니다. 지금 보는 모양은 그 시간 전체의 결과입니다.<sup class="r"><a href="#s3">3</a></sup></p>
+      <p>토성면 운봉산에는 마그마가 식으며 기둥 모양으로 갈라진 현무암, 주상절리가 있습니다.<sup class="r"><a href="#s5">5</a></sup> 두 바위는 생김도 나이도 다르지만 같은 것을 보여 줍니다. <mark>단단한 것은 빨리 만들어지지 않습니다.</mark> 기초·기본학력도 한 번의 시험으로 생기지 않고, 날마다 읽고 쓰고 셈한 것이 겹겹이 쌓여 다져집니다. 그래서 ‘배움이 단단한 학력’에 바위를 얹었습니다.</p>
+    </div>
+    <div class="ch__facts" data-reveal style="--d:.1s">
+      <h4>확인한 사실</h4>
+      <ul>
+        <li><b>나라가 인증한 지질명소</b>서낭바위(송지호 해안), 능파대, 운봉산 일대의 현무암은 모두 강원평화지역 국가지질공원의 지질명소입니다.<sup class="r"><a href="#s3">3</a> <a href="#s4">4</a> <a href="#s5">5</a></sup></li>
+        <li><b>세 겹으로 된 부채바위</b>화강암 사이에 규장암이 끼어 있습니다. 무른 쪽이 먼저 깎여 허리가 잘록한 버섯 모양이 됐습니다.<sup class="r"><a href="#s3">3</a></sup></li>
+        <li><b>교실 밖의 교실</b>한 학술지 논문은 이 일대를 초·중등학생이 화강암과 풍화 과정을 직접 보고 배우기 좋은 야외 학습장으로 평가했습니다.<sup class="r"><a href="#s16">16</a></sup></li>
+        <li><b>가족과 함께 걷는 지질공원</b>고성교육지원청은 2022년 가족 지질공원 탐사 코스에 운봉산 주상절리, 능파대, 서낭바위를 함께 담았습니다.<sup class="r"><a href="#s22">22</a></sup></li>
+      </ul>
+    </div>
+    <dl class="ch__foot" data-reveal>
+      <dt>걸어 본 길</dt><dd><span class="chip">1코스 서낭바위 · 능파대</span><span class="chip">4코스 운봉산 주상절리</span></dd>
+      <dt>포스터에서는</dt><dd>허리가 잘록한 바위와 그 꼭대기의 작은 소나무, 뒤편 너럭바위를 비스듬히 가르는 띠. 서낭바위를 찾는 사람들이 가장 먼저 알아보는 모습을 그대로 옮겼습니다.</dd>
+      <dt>교가 속에서</dt><dd>오호초등학교 교가는 설악산과 운봉산이 학교 서쪽에 있다고 노래합니다. 첫 원에 함께 담긴 주상절리를 찾아가려면 노래 속 운봉산으로 눈을 돌리면 됩니다.<sup class="r"><a href="#s21">21</a></sup></dd>
+    </dl>
+  </div>
+</article>
+
+<article class="ch c2" id="ch2">
+  <div class="wrap ch__grid">
+    <header class="ch__head" data-reveal>
+      <p class="ch__no" aria-hidden="true">02</p>
+      <p class="ch__place">청간정 · 해맞이봉</p>
+      <h3><span>꿈이 빛나는</span>진로교육</h3>
+      <p class="ch__like">동해 위로 떠오르는 해처럼</p>
+      <blockquote class="ch__official"><b>기본방향</b>모든 학생이 자신의 꿈과 소질을 발견하고, 지역과 연계한 진로체험으로 저마다의 빛나는 길을 열어 갑니다.</blockquote>
+    </header>
+    <figure class="ch__fig" data-reveal style="--d:.1s">
+      <div class="ch__photo"><img src="about/img/ph_cheonggan.jpg" alt="소나무 사이로 올려다본 청간정. 돌기둥 위에 올린 붉은 누각에 ‘淸澗亭’ 현판이 걸려 있다." loading="lazy"></div>
+      <img class="ch__node" src="about/img/node2.png" alt="포스터 속 청간정과 해돋이 그림" loading="lazy">
+      <figcaption><b>청간정.</b> 사진 강원특별자치도·한국문화정보원, 공공누리 제1유형.</figcaption>
+    </figure>
+    <div class="ch__body" data-reveal>
+      <h4>왜 이 풍경인가</h4>
+      <p>청간정은 설악산에서 내려온 청간천이 동해와 만나는 언덕 위의 정자로, 관동팔경 가운데 하나입니다.<sup class="r"><a href="#s7">7</a></sup> 동쪽이 바다로 트여 있어 난간에 서면 수평선이 눈높이에 옵니다. 거진항 위의 해맞이봉은 이름부터 ‘해를 맞는 봉우리’입니다.</p>
+      <p>해는 누구에게나 뜨지만, 보려면 그 자리에 올라서야 합니다. 진로교육을 그런 일로 읽었습니다. <mark>아이가 자기 꿈과 소질을 알아볼 수 있는 자리까지 함께 올라가 주는 일.</mark> 해가 뜨면 물 위에 긴 빛의 길이 놓입니다. 포스터의 수평선 아래 가로선들은 ‘저마다의 빛나는 길’을 그린 것입니다.</p>
+    </div>
+    <div class="ch__facts" data-reveal style="--d:.1s">
+      <h4>확인한 사실</h4>
+      <ul>
+        <li><b>지역이 다시 세운 정자</b>처음 지은 때는 알 수 없고 1520년에 고쳐 지은 기록이 가장 이릅니다. 1884년에 불타 없어진 것을 1928년 토성면장의 발의로 다시 세웠습니다.<sup class="r"><a href="#s7">7</a></sup></li>
+        <li><b>오백 년 가까이 글과 그림의 자리</b>정철은 「관동별곡」(1580)에서 청간정의 이름을 불렀고, 18세기에는 정선, 김홍도, 강세황 같은 화가들이 이곳을 그렸습니다.<sup class="r"><a href="#s8">8</a> <a href="#s17">17</a></sup></li>
+        <li><b>지금도 배움터</b>2026년 6코스에 나선 아이들은 청간정의 역사와 현판 이야기를 듣고, 청간해변 모래에서 광물을 찾아보았습니다.<sup class="r"><a href="#s19">19</a></sup></li>
+      </ul>
+    </div>
+    <dl class="ch__foot" data-reveal>
+      <dt>걸어 본 길</dt><dd><span class="chip">6코스 천학정 · 청간정</span><span class="chip">3코스 거진 해맞이봉</span></dd>
+      <dt>포스터에서는</dt><dd>처마 끝이 가볍게 들린 정자와 수평선 위로 절반쯤 올라온 해, 짧은 햇살 세 줄. 카드의 작은 그림도 같은 정자와 같은 해입니다.</dd>
+      <dt>교가 속에서</dt><dd>송정초등학교 교가는 동해에서 떠오르는 해에 어린이들의 기상을 담았습니다. 포스터의 해도 저마다 다른 꿈을 찾아가는 아이들 곁에 떠 있습니다.<sup class="r"><a href="#s21">21</a></sup></dd>
+    </dl>
+  </div>
+</article>
+
+<article class="ch c3" id="ch3">
+  <div class="wrap ch__grid">
+    <header class="ch__head" data-reveal>
+      <p class="ch__no" aria-hidden="true">03</p>
+      <p class="ch__place">화진포 · 송지호</p>
+      <h3><span>모두를 보듬는</span>포용교육</h3>
+      <p class="ch__like">바다와 민물을 품은 호수처럼</p>
+      <blockquote class="ch__official"><b>기본방향</b>학습·정서·복지·다문화 등 학생 누구나 존중받으며 함께 어우러지도록 세심하게 살피고 따뜻하게 지원합니다.</blockquote>
+    </header>
+    <figure class="ch__fig" data-reveal style="--d:.1s">
+      <div class="ch__photo"><img src="about/img/ph_hwajinpo.jpg" alt="높은 곳에서 내려다본 화진포. 솔숲 언덕 사이로 넓은 호수가 펼쳐지고, 멀리 긴 모래톱이 호수와 동해를 가른다." loading="lazy"></div>
+      <img class="ch__node" src="about/img/node3.png" alt="포스터 속 호수 그림" loading="lazy">
+      <figcaption><b>화진포.</b> 호수와 바다 사이를 긴 모래톱이 가르고 있습니다. 사진 강원특별자치도·한국문화정보원, 공공누리 제1유형.</figcaption>
+    </figure>
+    <div class="ch__body" data-reveal>
+      <h4>왜 이 풍경인가</h4>
+      <p>화진포와 송지호는 석호입니다. 먼 옛날 바다였던 만의 입구를 모래톱이 막으면서 생긴 호수입니다. 둘레 16km의 화진포는 동해안 호수 가운데 가장 큽니다.<sup class="r"><a href="#s9">9</a></sup></p>
+      <p>석호의 물은 한 가지가 아닙니다. 산에서 내려온 민물과 바다에서 건너온 짠물이 오가며 섞이고, 그래서 <mark>바다 생물과 민물 생물이 한 호수에서 함께 삽니다.</mark><sup class="r"><a href="#s6">6</a></sup> 겨울이면 고니와 청둥오리가 먼 길을 날아와 쉬어 갑니다. 학습, 정서, 복지, 다문화. 아이들도 저마다 다른 물길로 학교에 옵니다. 어느 물도 밀어내지 않는 호수를 ‘모두를 보듬는 포용교육’에 얹었습니다.</p>
+    </div>
+    <div class="ch__facts" data-reveal style="--d:.1s">
+      <h4>확인한 사실</h4>
+      <ul>
+        <li><b>해당화의 호수</b>화진포라는 이름은 호숫가에 해당화가 많이 핀 데서 왔습니다. 해당화는 고성군의 꽃이기도 합니다.<sup class="r"><a href="#s6">6</a> <a href="#s9">9</a></sup></li>
+        <li><b>해마다 돌아오는 새</b>1970년대부터 겨울이면 천연기념물인 고니와 청둥오리 같은 철새가 화진포를 찾습니다.<sup class="r"><a href="#s6">6</a></sup></li>
+        <li><b>아이들이 한 바퀴 돈 호수</b>송지호는 죽왕면 세 마을에 걸친 둘레 약 6km의 석호입니다. 5코스가 이 호숫가를 걷습니다.<sup class="r"><a href="#s10">10</a> <a href="#s19">19</a></sup></li>
+        <li><b>함께 살피는 위원회</b>2026년 3월 고성의 지역학생맞춤통합지원위원회는 학교 안팎에서 어려움을 겪는 학생을 일찍 찾아 여러 기관이 함께 도울 방법을 논의했습니다.<sup class="r"><a href="#s23">23</a></sup></li>
+      </ul>
+    </div>
+    <dl class="ch__foot" data-reveal>
+      <dt>걸어 본 길</dt><dd><span class="chip">2코스 응봉 · 화진포</span><span class="chip">5코스 송지호 둘레길</span></dd>
+      <dt>포스터에서는</dt><dd>양쪽에서 감싸 안은 산자락과 그 안의 잔잔한 수면, 물 위에서 쉬어 가는 고니 세 마리. 감싸는 모양 자체가 ‘보듬는다’는 말의 그림입니다.</dd>
+      <dt>교가 속에서</dt><dd>대진초등학교 교가에는 화진포의 맑은 물과 마음을 가다듬는 일이 함께 나옵니다. 내 마음을 비춰 보던 호수가 포스터에서는 먼 길을 날아온 새들에게 자리를 내어 줍니다.<sup class="r"><a href="#s21">21</a></sup></dd>
+    </dl>
+  </div>
+</article>
+
+<article class="ch c4" id="ch4">
+  <div class="wrap ch__grid">
+    <header class="ch__head" data-reveal>
+      <p class="ch__no" aria-hidden="true">04</p>
+      <p class="ch__place">동해의 파도</p>
+      <h3><span>변화를 이끄는</span>미래교육</h3>
+      <p class="ch__like">해안을 새로 빚어 가는 파도처럼</p>
+      <blockquote class="ch__official"><b>기본방향</b>AI·디지털 역량과 바른 인성을 고루 갖추어, 변화 속에서도 주도적으로 미래를 열어 가는 인재를 키웁니다.</blockquote>
+    </header>
+    <figure class="ch__fig" data-reveal style="--d:.1s">
+      <div class="ch__photo"><img src="about/img/ph_wave.jpg" alt="송지호 해안의 부채바위. 작은 소나무를 이고 선 바위 둘레로 흰 파도가 밀려들어 바위틈으로 흘러내린다." loading="lazy"></div>
+      <img class="ch__node" src="about/img/node4.png" alt="포스터 속 파도 그림" loading="lazy">
+      <figcaption><b>송지호 해안의 부채바위.</b> 밀려든 파도가 바위 사이로 흘러내립니다. 파도는 지금도 이 바위를 깎고 있습니다. 사진 고성군 제공, 강원특별자치도 보도자료, 공공누리 제1유형.</figcaption>
+    </figure>
+    <div class="ch__body" data-reveal>
+      <h4>왜 이 풍경인가</h4>
+      <p>다섯 가운데 이것만 장소가 아닙니다. 고성 바닷가 어디에나 있는 힘입니다. 그리고 앞의 풍경들을 만든 것이 바로 이 힘입니다. 파도는 서낭바위를 깎았고, 모래를 날라 해변을 쌓았습니다. 그 모래톱이 자라 만의 입구를 막으면서 화진포와 송지호가 생겼습니다. 국가지질공원은 화진포를 “파도가 사로잡은 호수”라고 소개합니다.<sup class="r"><a href="#s6">6</a></sup></p>
+      <p>해안선은 멈춘 적이 없습니다. 지금과 비슷한 해안선이 자리 잡은 것이 약 3천 년 전이고, 석호는 지금도 조금씩 모습을 바꾸고 있습니다.<sup class="r"><a href="#s6">6</a> <a href="#s11">11</a></sup> <mark>변화는 부수는 일이 아니라 빚는 일</mark>이라는 것을 이 해안이 보여 줍니다. AI와 디지털이 세상을 바꾸는 때에 아이들이 물결에 떠밀리지 않고 스스로 물결이 되기를 바라는 마음을 ‘변화를 이끄는 미래교육’에 담았습니다.</p>
+    </div>
+    <div class="ch__facts" data-reveal style="--d:.1s">
+      <h4>확인한 사실</h4>
+      <ul>
+        <li><b>파도가 만든 호수</b>파랑과 연안류가 만 입구에 새부리 모양의 모래톱(사취)을 길렀고, 그 모래톱이 바다와 호수를 갈랐습니다.<sup class="r"><a href="#s6">6</a> <a href="#s11">11</a></sup></li>
+        <li><b>섬이 뭍이 된 능파대</b>능파대는 본디 바다 가운데 돌섬이었습니다. 모래가 쌓여 뭍과 이어졌고, 이름은 바위를 때리는 파도에서 왔습니다.<sup class="r"><a href="#s4">4</a></sup></li>
+        <li><b>현장에서 배운 것</b>6코스를 다녀온 한 학교는 “파도와 해류로 만들어진” 동해안 해안 지형을 알게 된 점을 좋았던 일로 적었습니다.<sup class="r"><a href="#s19">19</a></sup></li>
+        <li><b>생활 속 문제를 데이터로</b>고성교육지원청 부설 영재교육원은 2026년 초등 수학·과학 통합반에서 인공지능과 코딩, 빅데이터로 생활 속 문제를 탐구하는 계획을 소개했습니다.<sup class="r"><a href="#s24">24</a></sup></li>
+      </ul>
+    </div>
+    <dl class="ch__foot" data-reveal>
+      <dt>걸어 본 길</dt><dd><span class="chip">여섯 코스 모두의 바다</span></dd>
+      <dt>포스터에서는</dt><dd>말려 오르는 큰 물마루 하나와 튀어 오르는 물방울 세 개. 다섯 그림 가운데 유일하게 움직이는 순간을 그렸습니다.</dd>
+      <dt>교가 속에서</dt><dd>옛 초계국민학교 교가를 읽으면 동해의 파도가 밀려옵니다. 노래는 물결의 움직임을 남겼고, 같은 바다를 여러 해에 걸쳐 찍은 사진은 그 뒤의 해안선을 남깁니다.<sup class="r"><a href="#s21">21</a></sup></dd>
+    </dl>
+  </div>
+</article>
+
+<article class="ch c5" id="ch5">
+  <div class="wrap ch__grid">
+    <header class="ch__head" data-reveal>
+      <p class="ch__no" aria-hidden="true">05</p>
+      <p class="ch__place">왕곡마을 · 금강소나무</p>
+      <h3><span>협력하며 소통하는</span>교육공동체</h3>
+      <p class="ch__like">함께 살아온 마을, 함께 선 숲처럼</p>
+      <blockquote class="ch__official"><b>기본방향</b>학생·교직원·학부모·지역사회가 서로 협력하며 소통하고, 함께 책임지고 함께 키우는 고성교육을 실현합니다.</blockquote>
+    </header>
+    <figure class="ch__fig" data-reveal style="--d:.1s">
+      <!--PHOTO5-->
+      <div class="ch__photo"><img src="about/img/ph_wanggok.jpg" alt="가을 왕곡마을. 누렇게 익은 논 너머 산자락에 기와집과 초가가 모여 있다." loading="lazy"></div>
+      <img class="ch__node" src="about/img/node5.png" alt="포스터 속 왕곡마을 그림" loading="lazy">
+      <!--/PHOTO5-->
+      <figcaption><!--CAP5--><b>왕곡마을.</b> 익은 논 너머 산자락에 기와집과 초가가 모여 있습니다. 사진 국가유산청 국가유산포털, 공공누리 제1유형.<!--/CAP5--></figcaption>
+    </figure>
+    <div class="ch__body" data-reveal>
+      <h4>왜 이 풍경인가</h4>
+      <p>왕곡마을은 송지호 안쪽, 다섯 봉우리에 둘러싸인 골짜기에 있습니다. 고려 말에 이 고장으로 내려온 집안의 후손이 터를 잡은 뒤 대를 이어 살아왔고, 임진왜란으로 폐허가 됐다가 다시 일어선 마을입니다. 이 마을 집에는 <mark>대문이 없고 앞담도 없습니다.</mark> 눈 많은 겨울에 집집이 고립되지 않도록 앞마당을 마을 길과 바로 이어 지었기 때문입니다.<sup class="r"><a href="#s12">12</a></sup></p>
+      <p>마을을 둘러싼 숲도 혼자 선 나무가 없습니다. 1996년과 2000년에 큰 산불이 지나간 죽왕면의 산에는 사람이 심은 소나무 숲과 스스로 돌아온 활엽수 숲이 길 하나를 사이에 두고 나란히 자라고 있습니다.<sup class="r"><a href="#s18">18</a></sup> 학생, 교직원, 학부모, 지역사회. 담을 낮추고 마당을 이어야 아이가 큽니다. 그래서 ‘협력하며 소통하는 교육공동체’에 마을과 숲을 얹었습니다.</p>
+    </div>
+    <div class="ch__facts" data-reveal style="--d:.1s">
+      <h4>확인한 사실</h4>
+      <ul>
+        <li><b>국가민속문화유산</b>고성 왕곡마을은 2000년 1월 7일 국가민속문화유산으로 지정됐습니다.<sup class="r"><a href="#s12">12</a></sup></li>
+        <li><b>한 지붕 아래</b>안방, 사랑방, 마루, 부엌이 한 채에 들어 있고 부엌에 외양간이 붙습니다. 추운 북쪽 지방의 집 짜임새입니다.<sup class="r"><a href="#s12">12</a></sup></li>
+        <li><b>강원의 소나무</b>우리나라 소나무 가운데 강원도 일대에 자라는 것을 금강형이라 부릅니다. 2코스 아이들은 응봉 숲길에서 이 나무를 배웠습니다.<sup class="r"><a href="#s13">13</a> <a href="#s19">19</a></sup></li>
+        <li><b>함께 여는 체험한마당</b>2025년 고성 미래톡톡체험한마당에는 학생과 지도교사, 학부모 동아리, 독서교육협의체가 함께 준비한 체험 프로그램이 담겼습니다.<sup class="r"><a href="#s25">25</a></sup></li>
+      </ul>
+    </div>
+    <dl class="ch__foot" data-reveal>
+      <dt>걸어 본 길</dt><dd><span class="chip">5코스 왕곡마을</span><span class="chip">2코스 응봉 금강소나무 숲길</span></dd>
+      <dt>포스터에서는</dt><dd>굴뚝 연기가 오르는 집과 그 곁에 기댄 이웃집, 우산처럼 가지를 편 금강소나무 한 그루. 집을 혼자 두지 않았습니다.</dd>
+      <dt>마을의 기억</dt><dd>왕곡마을이 있는 오봉리에는 학교를 도운 주민의 기록이 남아 있습니다. 1955년 신문 보도에 따르면, 전쟁 뒤 구성분교 건물을 고치는 데 보태려고 주민 함혁이 논 1,400여 평을 내놓았습니다. ‘함께 키운다’는 말에 한 사람의 이름과 땅의 넓이가 생깁니다.<sup class="r"><a href="#s21">21</a></sup></dd>
+    </dl>
+  </div>
+</article>
+</section>
+
+<!-- ───────────── 3 한 폭으로 ───────────── -->
+<section class="sec sec--band" id="one">
+  <div class="wrap">
+    <header class="sec__head" data-reveal>
+      <p class="sec__tag"><b>3</b>한 폭으로 읽기</p>
+      <h2>다섯 풍경은<br>한 해안선 위에 있습니다.</h2>
+      <p class="sec__lead">따로 고른 다섯이 아닙니다. 바다에서 뭍 쪽으로 걸어 들어가면 차례로 만나는 풍경이고, <b>하나가 다른 하나를 만든</b> 사이입니다.</p>
+    </header>
+    <ol class="chain" data-reveal>
+      <li><img src="about/img/node2.png" alt="" loading="lazy"><b>해</b><span>동쪽 수평선에서 <br>하루가 시작됩니다</span></li>
+      <li data-verb="비추고"><img src="about/img/node4.png" alt="" loading="lazy"><b>파도</b><span>그 바다에서 <br>파도가 밀려와</span></li>
+      <li data-verb="깎고"><img src="about/img/node1.png" alt="" loading="lazy"><b>바위</b><span>바닷가 바위를 <br>지금 모양으로 다듬고</span></li>
+      <li data-verb="쌓아서"><img src="about/img/node3.png" alt="" loading="lazy"><b>호수</b><span>모래톱을 길러 <br>호수를 가두었습니다</span></li>
+      <li data-verb="곁에 깃든"><img src="about/img/node5.png" alt="" loading="lazy"><b>마을</b><span>그 호숫가 안쪽에 <br>사람이 모여 삽니다</span></li>
+    </ol>
+    <figure class="wide" data-reveal>
+      <img src="about/img/ph_songji_wide.jpg" width="1600" height="620" alt="높은 곳에서 내려다본 송지호. 앞쪽 솔숲 너머로 잔잔한 호수가 펼쳐지고, 호숫가의 푸른 논과 산자락이 호수를 둘러싼다." loading="lazy">
+      <figcaption><b>송지호.</b> 솔숲과 논, 산자락이 호수를 둘러싸고 있습니다. 서낭바위는 이 호수 앞 해변의 끝에, 왕곡마을은 호수에서 가까운 골짜기에 있습니다. 사진 한국관광공사, 공공누리 제1유형.</figcaption>
+    </figure>
+    <div class="duo">
+      <article class="card" data-reveal>
+        <h3>실제로 한 걸음 거리입니다</h3>
+        <p>서낭바위는 송지호해변의 남쪽 끝이고, 왕곡마을은 송지호에서 가까운 골짜기, 바다에서 약 1.5km 안쪽입니다.<sup class="r"><a href="#s3">3</a> <a href="#s12">12</a></sup> 01과 03과 05는 죽왕면에서 이웃해 있고, 5코스가 호수와 마을을 한 번에 걷습니다.</p>
+      </article>
+      <article class="card" data-reveal style="--d:.08s">
+        <h3>다섯 방향도 그렇게 읽습니다</h3>
+        <p>학력만 따로 자라지 않고, 진로만 따로 열리지 않습니다. 꿈이 방향을 주고, 변화가 배움의 모양을 다듬고, 그 모든 것이 서로를 품는 학교와 마을 안에서 일어납니다. 그래서 다섯 원을 줄 세우지 않고 둥글게 놓았습니다.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ───────────── 4 읽는 법 ───────────── -->
+<section class="sec" id="read">
+  <div class="wrap">
+    <header class="sec__head" data-reveal>
+      <p class="sec__tag"><b>4</b>포스터 읽는 법</p>
+      <h2>위에서 아래로,<br>여덟 군데를 짚어 봅니다.</h2>
+      <p class="sec__lead">설명의 번호는 포스터 위에 찍은 번호와 같습니다. 설명에 마우스를 올리면 그 자리가 커집니다.</p>
+    </header>
+    <div class="read">
+      <div class="read__poster" data-reveal>
+        <img src="about/img/poster.jpg" width="1400" height="1980" alt="번호 표시가 붙은 포스터" loading="lazy">
+        <span class="pin" data-pin="1" style="left:17%;top:8.3%">1</span>
+        <span class="pin" data-pin="2" style="left:6.5%;top:16.8%">2</span>
+        <span class="pin" data-pin="3" style="left:59.5%;top:39.6%">3</span>
+        <span class="pin" data-pin="4" style="left:20%;top:32%">4</span>
+        <span class="pin" data-pin="5" style="left:60.5%;top:27.6%">5</span>
+        <span class="pin" data-pin="6" style="left:79%;top:46%">6</span>
+        <span class="pin" data-pin="7" style="left:3.6%;top:84.6%">7</span>
+        <span class="pin" data-pin="8" style="left:84%;top:90.5%">8</span>
+      </div>
+      <ol class="notes">
+        <li data-note="1" data-reveal><b>1</b><div><h3>제목은 강원교육의 글씨로</h3><p>제목 한 줄만 강원특별자치도교육청이 만든 서체 가운데 획이 가장 굵고 단단한 ‘튼튼’으로 썼습니다. 나머지 글은 읽기 편한 본문 서체입니다.</p><p class="titlefont" aria-hidden="true">고성교육 <span>5대 기본방향</span></p></div></li>
+        <li data-note="2" data-reveal><b>2</b><div><h3>비전과 지표가 먼저</h3><p>다섯 방향은 “평화로 여는 미래교육”이라는 비전과 “변화하는 학교 희망주는 고성교육”이라는 지표 아래에 있습니다. 그래서 제목 바로 밑, 다섯 원보다 위에 두었습니다. 맨 아래 슬로건의 ‘희망’ 밑에는 웃는 입이 있습니다. 학생과 교육 가족의 행복을 나타낸 것입니다.<sup class="r"><a href="#s1">1</a></sup></p></div></li>
+        <li data-note="3" data-reveal><b>3</b><div><h3>한가운데의 「아이」</h3><p>고성교육지원청의 상징입니다. 둘레의 고리는 다섯 색으로 나뉘어 각 원과 같은 색끼리 마주 봅니다. 다섯 방향이 모두 아이에게서 나와 아이에게 돌아간다는 뜻으로 놓았습니다.</p></div></li>
+        <li data-note="4" data-reveal><b>4</b><div><h3>번호는 있어도 위아래는 없습니다</h3><p>다섯 원은 같은 크기로, 가운데에서 같은 거리에 있습니다. 01부터 05까지 읽는 순서는 있지만 무엇이 더 중요한지는 정하지 않았습니다. 하나가 빠지면 원이 닫히지 않습니다.</p></div></li>
+        <li data-note="5" data-reveal><b>5</b><div><h3>위는 이름, 아래는 풍경</h3><p>원의 위쪽에는 방향의 이름을 크게 쓰고, 아래쪽에는 고성의 풍경을 그렸습니다. 글자와 그림이 겹치지 않아 멀리서는 이름이, 가까이서는 풍경이 또렷하게 읽힙니다.</p></div></li>
+        <li data-note="6" data-reveal><b>6</b><div><h3>다섯 색에도 고성이 있습니다</h3><p>색은 다섯 방향을 가르는 표지이면서 풍경의 빛깔입니다.</p><div class="swatches"><span class="c1">깊은 바다와 바위 그늘의 파랑</span><span class="c2">해돋이의 주황</span><span class="c3">해당화에 가까운 다홍</span><span class="c4">동해의 청록</span><span class="c5">솔숲의 초록</span></div></div></li>
+        <li data-note="7" data-reveal><b>7</b><div><h3>카드의 작은 그림은 원 안 그림의 줄임말</h3><p>아래 카드의 장소 이름 옆 그림은 따로 그리지 않았습니다. 원 안 풍경에서 뼈대만 남겨 줄인 것입니다. 위에서 본 그림을 아래에서 다시 알아보게 됩니다.</p><div class="twin"><img src="about/img/node1.png" alt="원 안의 서낭바위 그림"><i aria-hidden="true">→</i><img class="mini" src="about/img/mini1.png" alt="카드의 작은 서낭바위 그림"><span>같은 바위, 같은 소나무</span></div></div></li>
+        <li data-note="8" data-reveal><b>8</b><div><h3>배경은 고성의 해안선</h3><p>원 뒤로 겹쳐진 낮은 산과 맨 아래의 물결은 설악에서 동해로 내려가는 고성의 땅 모양입니다. 맨 아래 다섯 색 띠가 다섯 방향을 한 번 더 묶습니다.</p></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ───────────── 5 옛 글과 그림 ───────────── -->
+<section class="sec sec--band" id="old">
+  <div class="wrap">
+    <header class="sec__head" data-reveal>
+      <p class="sec__tag"><b>5</b>옛 글과 그림 속의 고성</p>
+      <h2>아름다운 고성은<br>예전부터 그림이 되었습니다.</h2>
+      <p class="sec__lead">고성의 바다와 바위는 오래전부터 지나는 이의 발길을 붙잡았습니다. 먼 길을 온 화가들은 이 풍경 앞에서 붓을 들었고, 그 바다는 지금도 <b>그때 모습 그대로</b> 아이들 곁에 있습니다.</p>
+    </header>
+    <div class="old">
+      <figure data-reveal>
+        <img src="about/img/ph_kimhongdo.jpg" width="1600" height="1125" alt="조선 후기 화첩 속 청간정 그림. 바닷가 바위 봉우리 곁에 누각과 기와집이 있고 그 앞으로 물결이 넓게 펼쳐진다." loading="lazy">
+        <figcaption><b>《금강사군첩》 가운데 〈청간정〉.</b> 김홍도의 그림으로 전합니다. 지금 전하는 화첩은 뒷사람이 옮겨 그린 것으로 보는 견해도 있습니다.<sup class="r"><a href="#s17">17</a></sup> 퍼블릭 도메인, 위키미디어 공용.</figcaption>
+      </figure>
+      <div class="plain" data-reveal style="--d:.1s">
+        <p>예부터 대관령 동쪽 바닷가에서 가장 이름난 여덟 경치를 <b>관동팔경</b>이라 불렀습니다. 간성의 청간정이 그 가운데 하나입니다.<sup class="r"><a href="#s8">8</a></sup> 1580년 강원도 관찰사로 온 정철은 「관동별곡」에서 청간정과 만경대를 노래했고, 18세기에는 금강산 가는 길의 화가들이 이 정자를 화첩에 담았습니다.</p>
+        <p>1788년 김홍도가 그린 청간정의 구도는 19세기까지 다른 그림들의 본이 되었다고 합니다.<sup class="r"><a href="#s17">17</a></sup> 그만큼 많은 사람이 이 바다를 그려 두고 싶어 했습니다. 그림 속 물결과 바위와 정자는 지금 아이들이 6코스에서 보는 풍경과 다르지 않습니다.</p>
+        <div class="eight" aria-label="관동팔경">
+          <span class="is-north">통천 총석정</span><span class="is-north">고성 삼일포</span><span class="is-here">간성 청간정</span><span>양양 낙산사</span><span>강릉 경포대</span><span>삼척 죽서루</span><span>울진 망양정</span><span>평해 월송정</span>
+        </div>
+        <p class="eight__key">점선은 지금 군사분계선 북쪽에 있는 곳입니다. 옛 ‘고성’의 삼일포가 거기에 있습니다.<sup class="r"><a href="#s8">8</a></sup></p>
+      </div>
+    </div>
+
+    <div class="verses">
+      <header class="verses__head" data-reveal>
+        <h3>그림으로 남지 않은 풍경은<br>글로 남았습니다.</h3>
+        <p>옛 지리지는 고성의 바닷가를 그림처럼 적어 두었습니다. 수백 년 전 문장이 포스터의 원을 풀어 쓴 것처럼 읽힙니다.</p>
+      </header>
+      <ol>
+        <li class="verse" data-reveal>
+          <p class="verse__marks"><span><img src="about/img/node1.png" alt="포스터 01 바위 그림" loading="lazy"><img src="about/img/node4.png" alt="포스터 04 파도 그림" loading="lazy"></span>01 바위 · 04 파도</p>
+          <p class="verse__src"><b>1530</b>『신증동국여지승람』 간성군 「만경루」<sup class="r"><a href="#s26">26</a></sup></p>
+          <p class="verse__han" lang="zh-Hant">有石峯突起 層層如臺 … 上有虯松數株 … 風來則驚濤亂撲石上 飛雪四散 眞奇觀也</p>
+          <p class="verse__ko">돌봉우리가 우뚝 솟아 층층이 대를 이루고, 그 위에 굽은 소나무 몇 그루가 섰다. 바람이 불면 놀란 물결이 바위를 어지러이 치고 흰 눈처럼 흩어진다. 참으로 놀라운 경치다.</p>
+          <p class="verse__note">층층이 쌓인 바위와 꼭대기의 소나무, 바위에 부서지는 파도. 포스터의 01과 04가 한 문장 안에 있습니다. 만경루는 청간역에서 동쪽으로 몇 리 떨어진 바닷가에 있었습니다.</p>
+        </li>
+        <li class="verse" data-reveal style="--d:.08s">
+          <p class="verse__marks"><span><img src="about/img/node1.png" alt="포스터 01 바위 그림" loading="lazy"></span>01 바위</p>
+          <p class="verse__src"><b>1890년대</b>『여재촬요』 간성군 「능파대」<sup class="r"><a href="#s28">28</a></sup></p>
+          <p class="verse__han" lang="zh-Hant">有石岡迤入海中如列階</p>
+          <p class="verse__ko">돌 언덕이 계단을 늘어놓은 듯 바다 속으로 뻗어 들어간다.</p>
+          <p class="verse__note">지금은 국가지질공원의 지질명소가 된 능파대입니다.<sup class="r"><a href="#s4">4</a></sup> 아이들은 1코스에서 이 바위 위를 걷습니다.</p>
+        </li>
+        <li class="verse" data-reveal style="--d:.16s">
+          <p class="verse__marks"><span><img src="about/img/node3.png" alt="포스터 03 호수 그림" loading="lazy"></span>03 호수</p>
+          <p class="verse__src"><b>1760년 무렵</b>『여지도서』 간성군 「송지포」<sup class="r"><a href="#s27">27</a></sup></p>
+          <p class="verse__han" lang="zh-Hant">松池浦 在郡南二十里 周回五六里 水流入湖 溢則直破海口</p>
+          <p class="verse__ko">송지포는 고을 남쪽 이십 리에 있고 둘레가 오륙 리다. 물이 흘러들어 호수를 이루고, 넘치면 곧장 바다 어귀를 터뜨린다.</p>
+          <p class="verse__note">지금의 송지호입니다. 같은 책은 화진호에도 “넘치면 곧장 바다 어귀를 터뜨린다”고 적었습니다. 모래톱 하나를 사이에 두고 바다와 오가는 석호의 모습을 그때도 그대로 보았습니다.</p>
+        </li>
+      </ol>
+    </div>
+
+    <p class="old__close" data-reveal>포스터의 다섯 원도 그 마음을 이어 그렸습니다. 옛사람의 붓과 글이 오늘은 포스터가 되었을 뿐, 이 바다 앞에서 걸음을 멈추는 마음은 그대로입니다. 아이들이 오늘 본 고성의 풍경도 언젠가 또 누군가 그려 두고 싶은 풍경이 되기를 바랍니다.</p>
+  </div>
+</section>
+
+<!-- ───────────── 6 평화 ───────────── -->
+<section class="sec sec--night" id="peace">
+  <div class="wrap">
+    <header class="sec__head" data-reveal>
+      <p class="sec__tag"><b>6</b>비전 다시 읽기</p>
+      <h2>“평화로 여는 미래교육”은<br>고성이 가장 깊이 새겨 온 바람입니다.</h2>
+      <p class="sec__lead">고성은 1945년 광복 때 38선 북쪽이었고, 전쟁이 끝난 뒤인 <b>1954년에야</b> 지금의 행정구역으로 돌아왔습니다. 옛 고성읍은 지금도 군사분계선 너머에 있습니다.<sup class="r"><a href="#s14">14</a></sup> 고성에서 평화는 구호이기 전에 오래 품어 온 마음입니다.</p>
+    </header>
+    <div class="peace">
+      <figure data-reveal>
+        <img src="about/img/ph_donghae.jpg" alt="통일전망대에서 북쪽으로 바라본 해안. 왼쪽 산자락을 따라 철길과 도로가 이어지고, 긴 백사장 너머로 바위산과 바다 위 섬들이 보인다." loading="lazy">
+        <figcaption>통일전망대에서 북쪽으로 바라본 해안. 왼쪽 산자락을 따라 동해선 철길과 도로가 이어지고, 백사장 너머로 북녘의 바위산과 섬들이 보입니다. 사진 한국관광공사, 공공누리 제1유형.</figcaption>
+      </figure>
+      <ol class="years" data-reveal style="--d:.1s">
+        <li><b>1954</b><span>수복지구임시행정조치법이 시행되어 간성, 거진, 현내 등이 다시 고성군이 됐습니다.<sup class="r"><a href="#s14">14</a></sup></span></li>
+        <li><b>1984</b><span>현내면에 통일전망대가 문을 열었습니다.<sup class="r"><a href="#s14">14</a></sup></span></li>
+        <li><b>2007</b><span>동해선 철길로 금강산역에서 제진역까지 열차가 군사분계선을 넘어 시험 운행했습니다.<sup class="r"><a href="#s20">20</a></sup></span></li>
+        <li><b>2019</b><span>통일전망대에서 해안 철책을 따라 금강산전망대에 이르는 길이 민간에 열렸습니다.<sup class="r"><a href="#s15">15</a></sup></span></li>
+      </ol>
+    </div>
+    <div class="figures" data-reveal>
+      <div><b>30<small>곳</small></b><span>고성의 유치원과 초·중·고등학교</span></div>
+      <div><b>1,721<small>명</small></b><span>그 학교에 다니는 아이들</span></div>
+      <div><b>5<small>가지</small></b><span>이 아이들에게 하는 약속</span></div>
+    </div>
+    <p class="night-note" data-reveal>학교와 학생 수는 2026년 3월 1일 기준입니다.<sup class="r"><a href="#s2">2</a></sup> 다섯 풍경 앞에 아이들이 걸어가 설 수 있다는 것, 이 포스터는 평화를 그렇게 읽었습니다. 비전에 대한 지원청의 공식 풀이가 아니라 포스터를 만들며 붙인 해석입니다.</p>
+  </div>
+</section>
+
+<!-- ───────────── 7 자료 ───────────── -->
+<section class="sec" id="sources">
+  <div class="wrap">
+    <header class="sec__head" data-reveal>
+      <p class="sec__tag"><b>7</b>자료와 출처</p>
+      <h2>확인한 곳과<br>더 읽을 책.</h2>
+    </header>
+    <div class="src">
+      <div class="src__box src__box--wide" data-reveal>
+        <h3>본문에 붙인 번호의 출처</h3>
+        <ol>
+          <li id="s1"><a href="https://gwgsed.gwe.go.kr/sub/info.do?m=371981&s=kwksed">강원특별자치도고성교육지원청 누리집, 「상징」</a></li>
+          <li id="s2"><a href="https://gwgsed.gwe.go.kr/sub/info.do?m=070601&s=kwksed">같은 누리집, 「관내 교육기관 전체현황」</a> (2026. 3. 1. 기준)</li>
+          <li id="s3"><a href="https://koreadmz.kr/geopark/place/gs/sj">강원평화지역 국가지질공원, 「송지호 해안(서낭바위)」</a></li>
+          <li id="s4"><a href="https://koreadmz.kr/geopark/place/gs/np">같은 곳, 「능파대」</a></li>
+          <li id="s5"><a href="https://koreadmz.kr/geopark/place/gs/hm">같은 곳, 「고성 신진기 현무암」</a></li>
+          <li id="s6"><a href="https://koreadmz.kr/geopark/place/gs">같은 곳, 「화진포」</a></li>
+          <li id="s7"><a href="https://encykorea.aks.ac.kr/Article/E0056226">한국민족문화대백과사전, 「청간정」</a></li>
+          <li id="s8"><a href="https://encykorea.aks.ac.kr/Article/E0004792">같은 사전, 「관동팔경」</a></li>
+          <li id="s9"><a href="https://encykorea.aks.ac.kr/Article/E0064880">같은 사전, 「화진포」</a></li>
+          <li id="s10"><a href="https://encykorea.aks.ac.kr/Article/E0031067">같은 사전, 「송지호」</a></li>
+          <li id="s11"><a href="https://encykorea.aks.ac.kr/Article/E0028577">같은 사전, 「석호」</a>와 <a href="https://encykorea.aks.ac.kr/Article/E0066916">「해안지형」</a></li>
+          <li id="s12"><a href="https://encykorea.aks.ac.kr/Article/E0069056">같은 사전, 「고성 왕곡마을」</a>, <a href="https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1483202350000">국가유산포털, 「고성 왕곡마을」</a></li>
+          <li id="s13"><a href="https://encykorea.aks.ac.kr/Article/E0029956">한국민족문화대백과사전, 「소나무」</a></li>
+          <li id="s14"><a href="https://encykorea.aks.ac.kr/Article/E0003701">같은 사전, 「고성군」</a></li>
+          <li id="s15"><a href="https://www.mcst.go.kr/site/s_notice/press/pressView.jsp?pSeq=17194">문화체육관광부 보도자료, 「비무장지대(DMZ)를 국민에게, 평화안보 체험길 최초 개방」</a> (2019)</li>
+          <li id="s16"><a href="https://koreascience.kr/article/JAKO201814446221763.page?lang=ko">「야외지질학습장으로써 서낭바위 일대의 지질학적 가치」, 『한국지구과학회지』 39권 2호</a> (2018)</li>
+          <li id="s17"><a href="https://scholar.kyobobook.co.kr/article/detail/4010027566175">박효은, 청간정 그림에 관한 논문, 『한국고지도연구』 11권 2호</a> (2019), <a href="https://encykorea.aks.ac.kr/Article/E0007525">한국민족문화대백과사전, 「금강사군첩」</a></li>
+          <li id="s18"><a href="https://www.khan.co.kr/article/202204040600011">경향신문, 「산불이 휩쓸고 간 숲, 어떻게 자라나고 있을까」</a> (2022. 4. 4.)</li>
+          <li id="s19">강원특별자치도고성교육지원청, 「2026 두근두근 고성여행 [사제동행 고성여행] 운영 결과 보고서」 (학교별 보고서 취합본)</li>
+          <li id="s20"><a href="https://encykorea.aks.ac.kr/Article/E0070231">한국민족문화대백과사전, 「경의·동해선 철도 연결」</a></li>
+          <li id="s21"><a href="https://goseongcul.or.kr/wp-content/uploads/2025/05/배움의기억과전통.pdf">이성식, 『배움의 기억과 전통: 고성의 교육 이야기』, 고성문화원 부설 고성학연구소</a> (2024). 교가 384·386·387·390쪽, 구성분교 345쪽</li>
+          <li id="s22"><a href="https://www.gwe.go.kr/main/bbs/view.do?bbsSn=2356&amp;key=m2307210574707">고성교육지원청, 「가족과 함께하는 국가지질공원 탐사」</a> (2022. 5. 11.)</li>
+          <li id="s23"><a href="https://www.gwe.go.kr/promotion/bbs/view.do?bbsSn=50580&amp;key=m2611029338660">고성교육지원청, 「지역 연계 강화로 학생맞춤형통합지원 확대」</a> (2026. 3. 30.)</li>
+          <li id="s24"><a href="https://www.gwe.go.kr/promotion/bbs/view.do?bbsSn=50415&amp;key=m2611029338660">고성교육지원청, 「고성교육지원청 부설 영재교육원 개강식」</a> (2026. 3. 24.)</li>
+          <li id="s25"><a href="https://www.gwe.go.kr/promotion/bbs/view.do?bbsSn=45244&amp;key=m2611029338660">고성교육지원청, 「고성 미래톡톡체험한마당 및 학생 드론축구대회」</a> (2025. 10. 17.)</li>
+          <li id="s26"><a href="https://db.itkc.or.kr/dir/node?dataId=ITKC_KP_B001A_0460_010_0020">『신증동국여지승람』 권45 강원도 간성군 「만경루」</a> (1530), 한국고전종합DB 원문</li>
+          <li id="s27"><a href="https://db.itkc.or.kr/dir/node?dataId=ITKC_KP_B003A_0050_000_0470">『여지도서』 강원도 간성군 「송지포」·「화진호」</a> (1757~1765), 한국고전종합DB 원문</li>
+          <li id="s28"><a href="https://db.itkc.or.kr/dir/node?dataId=ITKC_KP_B007A_0110_010_0490">오횡묵, 『여재촬요』 권8 강원도 간성군 「능파대」</a> (19세기 말), 한국고전종합DB 원문</li>
+        </ol>
+      </div>
+      <div class="src__box" data-reveal>
+        <h3>더 읽을 책</h3>
+        <ul>
+          <li><b>『고성 청간정』</b> 국립춘천박물관, 2019. 관동팔경 특별전 도록.</li>
+          <li><b>『고성군지』</b> 고성군지편찬위원회, 고성군, 2020.</li>
+          <li><b>『한옥마을 우수경관 사례 연구 1』</b> 심경미·김꽃송이, 건축도시공간연구소, 2014. 고성 왕곡마을을 다룹니다.</li>
+          <li><b>『DMZ 접경지역 기행 1: 고성』</b> 건국대학교 통일인문학연구단 DMZ연구팀, 경인문화사, 2022.</li>
+          <li><b>『길에서 금강산을 만나다』</b> 이선국, 푸름출판사, 2015. 고성군 탐방 길잡이.</li>
+          <li><b>『18C–19C 그림 속의 관동팔경』</b> 조상현, 한서대학교출판부, 2006.</li>
+          <li><b>『완역 정본 택리지』</b> 이중환 지음, 안대회·이승용 외 옮김, 휴머니스트, 2018.</li>
+        </ul>
+        <p class="src__note">서지(지은이, 펴낸 곳, 해)만 확인했고 본문을 인용하지는 않았습니다.</p>
+      </div>
+      <div class="src__box" data-reveal style="--d:.08s">
+        <h3>사진과 그림</h3>
+        <ul id="credits">
+          <li><b>청간정</b> 강원특별자치도·한국문화정보원, <a href="https://www.kogl.or.kr/recommend/recommendDivView.do?division=img&amp;recommendIdx=8771">「유형문화재 제32호 청간정」</a>, 2018, 공공누리 제1유형</li>
+          <li><b>화진포</b> 강원특별자치도·한국문화정보원, <a href="https://www.kogl.or.kr/recommend/recommendDivView.do?division=img&amp;recommendIdx=8201">「기념물 제10호 화진포」</a>, 2018, 공공누리 제1유형</li>
+          <li><b>부채바위의 파도</b> 고성군 환경과·고성군 문화관광 제공, 강원특별자치도 자연생태과 <a href="https://state.gwd.go.kr/portal/briefing/pressRelease?seq=7052">보도자료 「12월 지질·생태명소」</a>(2025.11.28) 붙임 사진, 공공누리 제1유형</li>
+          <li><b>통일전망대에서 본 북녘</b> 한국관광공사 테마상품팀 IR 스튜디오, <a href="https://conlab.visitkorea.or.kr/TAP/#/hubTourSearchPhotoDetail?langDiv=KOR&amp;contentId=ADzpYa">한국관광공사 한국관광콘텐츠랩</a>, 2019, 공공누리 제1유형</li>
+          <li><b>〈청간정〉</b> 《금강사군첩》, <a href="https://commons.wikimedia.org/wiki/File:%EA%B9%80%ED%99%8D%EB%8F%84_%EA%B8%88%EA%B0%95%EC%82%AC%EA%B5%B0%EC%B2%A9_-_%EC%B2%AD%EA%B0%84%EC%A0%95.jpg">위키미디어 공용</a>, 퍼블릭 도메인</li>
+          <li><b>송지호</b> 한국관광공사, <a href="https://www.kogl.or.kr/recommend/recommendDivView.do?recommendIdx=2397&amp;division=img">「송지호」</a>, 2016, 공공누리 제1유형</li>
+          <li><b>서낭바위</b> 손명권, <a href="https://conlab.visitkorea.or.kr/TAP/#/hubTourSearchPhotoDetail?langDiv=KOR&amp;contentId=bs2VEi">한국관광공사 한국관광콘텐츠랩</a>, 2025, 공공누리 제1유형</li>
+          <li><b>왕곡마을</b> 국가유산청 <a href="https://www.heritage.go.kr/heri/cul/imgHeritage.do?ccimId=7201803&amp;ccbaKdcd=18&amp;ccbaAsno=0002350000000&amp;ccbaCtcd=32">국가유산포털</a>(www.heritage.go.kr), 2023, 공공누리 제1유형</li>
+          <!--CREDITS-->
+        </ul>
+        <p class="src__note">사진은 크기를 줄이고 가장자리를 잘라 실었습니다. 상징 「아이」와 슬로건은 고성교육지원청의 것입니다.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ───────────── 맺음 ───────────── -->
+<section class="final">
+  <div class="wrap final__in" data-reveal>
+    <h2>아이들이 이 풍경 앞에<br>다시 설 때,</h2>
+    <p>바위에서 학력을, 해돋이에서 꿈을, 호수에서 품을, 파도에서 내일을, 마을에서 우리를 떠올리기를 바랍니다. 다섯 약속은 그 아이들에게 하는 약속입니다.</p>
+    <div class="final__btns">
+      <a class="btn" href="2027_고성교육_5대기본방향_포스터_v13_위글자아래풍경_A3.pdf">A3 PDF 내려받기</a>
+      <a class="btn" href="2027_고성교육_5대기본방향_포스터_v13_위글자아래풍경_A3_인쇄용_도련3mm.pdf">인쇄용 PDF</a>
+      <a class="btn" href="2027_고성교육_5대기본방향_포스터_v13_위글자아래풍경.png">그림 파일(PNG)</a>
+    </div>
+    <div class="final__nodes" aria-hidden="true"><img src="about/img/node1.png" alt=""><img src="about/img/node2.png" alt=""><img src="about/img/node3.png" alt=""><img src="about/img/node4.png" alt=""><img src="about/img/node5.png" alt=""></div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__in">
+    <span><b>2027 고성교육 5대 기본방향</b> · 고성의 아이들과 지역을 위한 다섯 가지 약속<br>강원특별자치도고성교육지원청</span>
+    <img src="assets/slogan.png" alt="변화하는 학교 희망주는 고성교육">
+  </div>
+</footer>
+
+<script>
+(function(){
+  var nav=document.getElementById('nav'),bar=document.getElementById('bar'),rail=document.getElementById('rail');
+  var chs=[].slice.call(document.querySelectorAll('.ch')),five=document.getElementById('five');
+  function onScroll(){
+    var y=window.scrollY,h=document.documentElement.scrollHeight-window.innerHeight;
+    nav.classList.toggle('is-scrolled',y>8);
+    bar.style.setProperty('--p',h>0?Math.min(1,y/h):0);
+    var r=five.getBoundingClientRect(),mid=window.innerHeight/2;
+    rail.classList.toggle('is-on',r.top<mid&&r.bottom>mid);
+    chs.forEach(function(c,i){var b=c.getBoundingClientRect();rail.children[i].classList.toggle('is-now',b.top<=mid&&b.bottom>mid)});
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});window.addEventListener('resize',onScroll);onScroll();
+  var els=[].slice.call(document.querySelectorAll('[data-reveal]'));
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('is-in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px',threshold:.08});
+    els.forEach(function(e){io.observe(e)});
+  }else els.forEach(function(e){e.classList.add('is-in')});
+  [].forEach.call(document.querySelectorAll('.notes>li'),function(li){
+    var pin=document.querySelector('.pin[data-pin="'+li.dataset.note+'"]');
+    function on(v){li.classList.toggle('is-on',v);if(pin)pin.classList.toggle('is-on',v)}
+    li.addEventListener('mouseenter',function(){on(true)});li.addEventListener('mouseleave',function(){on(false)});
+    li.addEventListener('click',function(){on(true);setTimeout(function(){on(false)},1600)});
+  });
+})();
+</script>
+</body>
+</html>
