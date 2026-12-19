@@ -7,9 +7,11 @@
 
 ## 포스터 내려받기
 
-[B안 포스터 HTML 열기](https://ngryun.github.io/goseong-2027-poster/output/goseong-2027-B6-19-coast.html) · [B안 HTML 소스](output/goseong-2027-B6-19-coast.html) · [소개 페이지 HTML 소스](index.html)
+- [A안 포스터 HTML 열기](https://ngryun.github.io/goseong-2027-poster/output/goseong-2027-A-v14.html) · [A안 HTML 소스](output/goseong-2027-A-v14.html)
+- [B안 포스터 HTML 열기](https://ngryun.github.io/goseong-2027-poster/output/goseong-2027-B6-19-coast.html) · [B안 HTML 소스](output/goseong-2027-B6-19-coast.html)
+- [소개 페이지 HTML 소스](index.html)
 
-B안 HTML에는 다섯 풍경과 ‘아이’ 캐릭터, 포스터에 쓰인 글꼴이 들어 있습니다. 이 파일 하나로 인터넷 연결 없이 열어 보거나 A3 한 장으로 인쇄할 수 있습니다. 문구를 바꾸려면 텍스트 편집기에서 `<main>` 안의 내용을 수정하세요.
+두 포스터 모두 그림과 글꼴을 HTML 한 파일에 담았습니다. 인터넷 연결 없이 열거나 A3 한 장으로 인쇄할 수 있습니다. 문구를 바꾸려면 텍스트 편집기로 `<main>` 안의 내용을 수정하세요. A안 하단의 각 설명은 `<text>` 요소에 한 줄씩 담겨 있습니다. 문구를 바꾼 뒤에는 인쇄 미리보기에서 글자가 겹치지 않는지 확인하세요.
 
 B안 ‘아이’ 캐릭터 내려받기 · [배경 투명 PNG (1,440 × 1,560px)](output/goseong-2027-B6-18-green-symbol.png) · [벡터 SVG](collection/marks/goseong-2027-B6-18-green-symbol.svg)
 
