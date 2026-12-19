@@ -202,6 +202,10 @@ h2{font:700 clamp(28px,4.2vw,52px)/1.3 var(--serif);letter-spacing:-.04em}
 .ch__photo{grid-area:1/1}
 .ch__photo{position:relative;border:var(--b);border-radius:var(--r);background:var(--ct);box-shadow:10px 10px 0 var(--c);overflow:hidden}
 .ch__photo img{width:100%;aspect-ratio:4/3;object-fit:cover}
+#ch2 .ch__fig{align-self:center}
+#ch2 .ch__photo img{aspect-ratio:auto 1920/1075}
+/* 왼쪽의 해와 물에 비친 빛을 가리지 않도록 그림을 오른쪽에 둔다. */
+#ch2 .ch__node{justify-self:end;margin:0 -10px -16px 0;max-width:25%}
 #ch3 .ch__photo img{aspect-ratio:auto 600/391}
 #ch3 .ch__node{max-width:26%}
 .ch__photo--art{display:grid;place-items:center;aspect-ratio:4/3;background:
@@ -665,9 +669,9 @@ if(new URLSearchParams(location.search).get('poster')==='b') document.documentEl
       <blockquote class="ch__official"><b>기본방향</b>모든 학생이 자신의 꿈과 소질을 발견하고, 지역과 연계한 진로체험으로 저마다의 빛나는 길을 열어 갑니다.</blockquote>
     </header>
     <figure class="ch__fig" data-reveal style="--d:.1s">
-      <div class="ch__photo"><img src="about/img/ph_cheonggan.jpg" alt="소나무 사이로 올려다본 청간정. 돌기둥 위에 올린 붉은 누각에 ‘淸澗亭’ 현판이 걸려 있다." loading="lazy"></div>
+      <div class="ch__photo"><img src="about/img/ph_cheonggan_sunrise.jpg" width="1920" height="1075" alt="청간정 처마와 오른쪽 기둥 너머로 동해 수평선 위에 해가 떠오르고, 물결을 따라 금빛이 길게 비친다." loading="lazy"></div>
       <img class="ch__node" src="about/img/node2.png" data-scene="2" alt="포스터 속 청간정과 해돋이 그림" loading="lazy">
-      <figcaption><b>청간정.</b> 사진 강원특별자치도·한국문화정보원, 공공누리 제1유형.</figcaption>
+      <figcaption><b>청간정 처마 아래서 바라본 동해의 해돋이.</b> 사진 고성군청, 2018년. <a href="https://www.kogl.or.kr/info/licenseType2.do">공공누리 제2유형</a>.</figcaption>
     </figure>
     <div class="ch__body" data-reveal>
       <h4>왜 이 풍경인가</h4>
@@ -1035,7 +1039,7 @@ if(new URLSearchParams(location.search).get('poster')==='b') document.documentEl
       <div class="src__box" data-reveal style="--d:.08s">
         <h3>사진과 그림</h3>
         <ul id="credits">
-          <li><b>청간정</b> 강원특별자치도·한국문화정보원, <a href="https://www.kogl.or.kr/recommend/recommendDivView.do?division=img&amp;recommendIdx=8771">「유형문화재 제32호 청간정」</a>, 2018, 공공누리 제1유형</li>
+          <li><b>청간정의 해돋이</b> 고성군청, <a href="https://www.gwgs.go.kr/prog/photodb/10673/view.do?mno=sub01_01&amp;cateNo=50">고성군 미디어홍보관 「청간정」</a>, 2018년 7월 25일. <a href="https://www.gwgs.go.kr/uloads_clone/201807/1920_PDB_201902140505263724.JPG">사진 원본</a> · <a href="https://www.kogl.or.kr/info/licenseType2.do">공공누리 제2유형(출처 표시·상업적 이용 금지)</a></li>
           <li><b>화진포 일대의 혹고니</b> © Kim, Hyun-tae, 2004년 1월 3일. <a href="https://www.inaturalist.org/observations/2435232">iNaturalist 관찰 기록</a> · <a href="https://inaturalist-open-data.s3.amazonaws.com/photos/2714519/original.jpg">사진 원본</a> · <a href="https://creativecommons.org/licenses/by/4.0/deed.ko">CC BY 4.0</a></li>
           <li><b>부채바위의 파도</b> 고성군 환경과·고성군 문화관광 제공, 강원특별자치도 자연생태과 <a href="https://state.gwd.go.kr/portal/briefing/pressRelease?seq=7052">보도자료 「12월 지질·생태명소」</a>(2025.11.28) 붙임 사진, 공공누리 제1유형</li>
           <li><b>통일전망대에서 본 북녘</b> 한국관광공사 테마상품팀 IR 스튜디오, <a href="https://conlab.visitkorea.or.kr/TAP/#/hubTourSearchPhotoDetail?langDiv=KOR&amp;contentId=ADzpYa">한국관광공사 한국관광콘텐츠랩</a>, 2019, 공공누리 제1유형</li>
