@@ -227,12 +227,8 @@ h2{font:700 clamp(28px,4.2vw,52px)/1.3 var(--serif);letter-spacing:-.04em}
 .activity{margin:24px 0}
 .activity figcaption{font-size:13px;line-height:1.55;color:#526983;margin:10px 0}
 .activity figcaption b{color:#1b4260}
-.scene-link{display:flex;align-items:center;gap:14px;color:var(--ci);padding:14px 0;text-decoration:none;border-block:1px solid var(--rule);margin:18px 0;line-height:1.45}
-.scene-link>svg{width:29px;height:29px;flex-shrink:0}
-.scene-link b{font-size:17px}
-.scene-link small{display:block;margin-top:4px;font-size:13px;color:var(--muted);text-wrap:balance}
-.scene-link>span:last-child{margin-left:auto;font-size:21px}
-.scene-link:hover b{text-decoration:underline;text-underline-offset:4px}
+.scene-link{display:table;margin-top:10px;padding:4px 0;font-weight:700;font-size:14px;color:var(--ci);text-underline-offset:4px}
+.scene-link:hover{text-decoration-thickness:2px}
 .ch__facts{grid-area:facts}
 .ch__facts ul{border:var(--b);border-radius:var(--r);background:var(--white)}
 .ch__facts li{padding:18px 22px;font-size:15.5px;line-height:1.75;color:var(--ink2)}
@@ -719,11 +715,12 @@ if(new URLSearchParams(location.search).get('poster')==='b') document.documentEl
     <div class="ch__body" data-reveal>
       <h4>왜 이 풍경인가</h4>
       <p>2018년 가을, 죽왕초등학교 전교생이 송지호 둘레길을 걸었습니다. 아이들은 걸으며 느낀 것을 분필로 길바닥에 남겼습니다. <b>같은 호수가 어떤 아이에게는 그림이 되고, 어떤 아이에게는 시가 되었습니다.</b><sup class="r"><a href="#s31">31</a></sup></p>
-      <a id="lake-pic" class="scene-link" href="https://www.nocutnews.co.kr/news/5071692#:~:text=%EC%86%A1%EC%A7%80%ED%98%B8%20%EB%91%98%EB%A0%88%EA%B8%B8%20%EB%B0%94%EB%8B%A5%EC%97%90%20%EB%B6%84%ED%95%84%20%EA%B7%B8%EB%A6%BC%EA%B3%BC%20%EC%8B%9C%EB%A1%9C%20%EB%82%98%ED%83%80%EB%83%88%EB%8B%A4" target="_blank" rel="noopener noreferrer">
-        <svg aria-hidden="true" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6"><rect x="2" y="4" width="20" height="16" rx="3"/><circle cx="8" cy="10" r="2"/><path d="m3 18 5-4 3 2 5-6 6 6"/></svg>
-        <span><b>둘레길에 남긴 분필 그림과 시</b><small>2018. 10. 12. · 죽왕초 제공 · 강원CBS 기사에서 사진 보기</small></span>
-        <span aria-hidden="true">↗</span>
-      </a>
+      <figure id="lake-pic" class="activity">
+        <img class="story-pic" src="about/img/ph_songji_walk.jpg" width="1920" height="1280" loading="lazy" alt="구름과 산이 비친 송지호 옆 나무 데크에서 분홍 옷을 입은 아이가 어른과 손을 잡고 걷습니다.">
+        <figcaption><b>2022년 10월 8일, 송지호.</b> 산소길 걷기대회에 나온 아이가 어른의 손을 잡고 호숫가를 걷습니다.<br>사진 <a href="https://www.gwgs.go.kr/prog/photodb/13440/view.do?mno=sub01_01&amp;cateNo=50">고성군청</a> · <a href="https://www.kogl.or.kr/info/licenseType4.do">공공누리 제4유형</a>
+          <a class="scene-link" href="https://www.nocutnews.co.kr/news/5071692#:~:text=%EC%86%A1%EC%A7%80%ED%98%B8%20%EB%91%98%EB%A0%88%EA%B8%B8%20%EB%B0%94%EB%8B%A5%EC%97%90%20%EB%B6%84%ED%95%84%20%EA%B7%B8%EB%A6%BC%EA%B3%BC%20%EC%8B%9C%EB%A1%9C%20%EB%82%98%ED%83%80%EB%83%88%EB%8B%A4" target="_blank" rel="noopener noreferrer">2018년 죽왕초 아이들의 분필 그림과 시 보기 <span aria-hidden="true">↗</span></a>
+        </figcaption>
+      </figure>
       <p>화진포와 송지호는 모래톱이 바다의 일부를 감싸면서 생긴 호수입니다. 산에서 내려온 민물과 바다에서 들어온 짠물이 섞여, 민물 생물과 바다 생물이 함께 삽니다.<sup class="r"><a href="#s6">6</a> <a href="#s9">9</a> <a href="#s10">10</a></sup> 겨울이면 먼 길을 날아온 고니도 이곳에서 쉬어 갑니다.</p>
       <p>그날의 둘레길에는 그림을 그릴 자리도, 시를 쓸 자리도 있었습니다. <mark>학교에도 저마다의 방식으로 배울 자리가 있기를 바랍니다.</mark></p>
     </div>
@@ -763,11 +760,12 @@ if(new URLSearchParams(location.search).get('poster')==='b') document.documentEl
       <p>거성초등학교 아이들이 방파제에서 쓰레기를 줍고 있었습니다. 곁에서 낚시를 하던 한 어른이 아이들에게 말을 건넸습니다.</p>
       <p><b>“어른들이 버리는 것을 우리 아이들이 치우는구나. 미안하다, 얘들아.”</b><sup class="r"><a href="#s32">32</a></sup></p>
       <p>거성초는 동해안을 따라 다른 학교에도 함께 해변을 청소하자고 제안했습니다. 2022년 여름, 강원도 동해안 7번 국도 주변의 학교 30곳이 이 활동에 참여하고 있었습니다.<sup class="r"><a href="#s32">32</a></sup></p>
-      <a id="wave-pic" class="scene-link" href="https://soraknews.co.kr/detail.php?number=22685" target="_blank" rel="noopener noreferrer">
-        <svg aria-hidden="true" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6"><rect x="2" y="4" width="20" height="16" rx="3"/><circle cx="8" cy="10" r="2"/><path d="m3 18 5-4 3 2 5-6 6 6"/></svg>
-        <span><b>거진해변에서 피켓을 든 거성초 아이들</b><small>2022. 6. 16. · 해변 정화 활동을 마친 뒤 · 설악신문 사진 보기</small></span>
-        <span aria-hidden="true">↗</span>
-      </a>
+      <figure id="wave-pic" class="activity">
+        <img class="story-pic" src="about/img/ph_students_beach.jpg" width="1920" height="1280" loading="lazy" alt="송지호 해변에서 고성고 학생 두 명이 집게와 장갑 낀 손으로 모래에 섞인 쓰레기를 줍습니다.">
+        <figcaption><b>2023년 5월, 송지호 해변.</b> 고성고등학교 학생들이 파도가 밀려오는 모래밭에서 쓰레기를 줍습니다.<br>사진 <a href="https://www.gwgs.go.kr/prog/photodb/13736/view.do?mno=sub01_01&amp;cateNo=10">고성군청</a> · <a href="https://www.kogl.or.kr/info/licenseType4.do">공공누리 제4유형</a>
+          <a class="scene-link" href="https://soraknews.co.kr/detail.php?number=22685" target="_blank" rel="noopener noreferrer">2022년 거성초 해변 정화 활동 사진 보기 <span aria-hidden="true">↗</span></a>
+        </figcaption>
+      </figure>
       <p>파도는 모래를 옮기며 해안선을 조금씩 바꿉니다.<sup class="r"><a href="#s11">11</a></sup> <mark>아이들이 시작한 일이 이웃 학교까지 물결처럼 번졌습니다.</mark></p>
     </div>
     <div class="ch__facts" data-reveal style="--d:.1s">
@@ -1078,6 +1076,8 @@ if(new URLSearchParams(location.search).get('poster')==='b') document.documentEl
           <li><b>송지호</b> 한국관광공사, <a href="https://www.kogl.or.kr/recommend/recommendDivView.do?recommendIdx=2397&amp;division=img">「송지호」</a>, 2016, 공공누리 제1유형</li>
           <li><b>서낭바위와 부채바위</b> 고성군 환경과·고성군 문화관광 제공, 강원특별자치도 자연생태과 <a href="https://state.gwd.go.kr/portal/briefing/pressRelease?seq=7052">보도자료 「12월 지질·생태명소」</a>(2025.11.28) 붙임 1 사진, 공공누리 제1유형</li>
           <li><b>왕곡마을의 한옥과 소나무</b> 국가유산청 <a href="https://www.heritage.go.kr/heri/cul/imgHeritage.do?ccimId=7201733&amp;ccbaKdcd=18&amp;ccbaAsno=0002350000000&amp;ccbaCtcd=32">국가유산포털 「고성 왕곡마을」</a>, 2022년 9월 19일 촬영. <a href="https://www.heritage.go.kr/unisearch/images/imp_folklore_material/2023030713181100.jpg">사진 원본</a> · <a href="https://www.kogl.or.kr/info/licenseType1.do">공공누리 제1유형(출처 표시)</a></li>
+          <li><b>송지호 산소길을 걷는 아이와 어른</b> 고성군청, <a href="https://www.gwgs.go.kr/prog/photodb/13440/view.do?mno=sub01_01&amp;cateNo=50">고성군 미디어홍보관 「2022 고성군민 송지호 산소길 걷기대회」 06</a>, 2022년 10월 8일. <a href="https://www.gwgs.go.kr/uloads_clone/202210/1920_PDB_202305071020409954.jpg">사진 원본</a> · <a href="https://www.kogl.or.kr/info/licenseType4.do">공공누리 제4유형(출처 표시·상업적 이용 금지·변경 금지)</a></li>
+          <li><b>송지호 해변에서 쓰레기를 줍는 고성고 학생들</b> 고성군청, <a href="https://www.gwgs.go.kr/prog/photodb/13736/view.do?mno=sub01_01&amp;cateNo=10">고성군 미디어홍보관 「고성고등학교 비치코밍 체험 행사」 09</a>, 2023년 5월. <a href="https://www.gwgs.go.kr/uloads_clone/202305/1920_PDB_202401061206428415.jpg">사진 원본</a> · <a href="https://www.kogl.or.kr/info/licenseType4.do">공공누리 제4유형(출처 표시·상업적 이용 금지·변경 금지)</a></li>
           <li><b>왕곡마을 어린이날 활쏘기 체험</b> 고성군청, <a href="https://www.gwgs.go.kr/prog/photodb/11265/view.do?mno=sub01_01&amp;cateNo=50">고성군 미디어홍보관 「왕곡마을 전통민속 상설체험」 02</a>, 2019년 5월 5일. <a href="https://www.gwgs.go.kr/uloads_clone/201905/1920_PDB_201907170845368361.jpg">사진 원본</a> · <a href="https://www.kogl.or.kr/info/licenseType4.do">공공누리 제4유형(출처 표시·상업적 이용 금지·변경 금지)</a></li>
           <!--CREDITS-->
         </ul>
