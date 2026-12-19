@@ -11,12 +11,12 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:url" content="https://ngryun.github.io/goseong-2027-poster/">
-<meta property="og:title" content="다섯 풍경, 다섯 약속 — 2027 고성교육 5대 기본방향 포스터 이야기">
+<meta property="og:title" content="다섯 풍경, 다섯 약속 — 2027 고성교육 5대 기본방향 포스터 이야기" data-b="다섯 풍경, 다섯 약속 — 2027 고성교육 5대 기본방향 포스터 B안">
 <meta property="og:description" content="포스터가 왜 고성의 바위와 해돋이, 호수와 파도, 마을을 그렸는지 적어 둔 해설 페이지입니다. 포스터 파일도 내려받을 수 있습니다.">
-<meta property="og:image" content="https://ngryun.github.io/goseong-2027-poster/about/img/og_v14.jpg">
+<meta property="og:image" content="https://ngryun.github.io/goseong-2027-poster/about/img/og_v14.jpg" data-b="https://ngryun.github.io/goseong-2027-poster/about/img/og_b6-19.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="2027 고성교육 5대 기본방향 포스터">
+<meta property="og:image:alt" content="2027 고성교육 5대 기본방향 포스터" data-b="소나무와 해돋이 사이에 놓인 고성교육 포스터 B안. ‘아이’가 하트를 안고 있다.">
 <meta name="twitter:card" content="summary_large_image">
 <style>
 @font-face{font-family:"Pretendard";font-weight:400;font-display:swap;src:url("about/fonts/Pretendard-Regular.woff2") format("woff2")}
@@ -94,7 +94,11 @@ sup.r a:hover{color:var(--c1)}
 .poster-view{width:min(100%,460px);justify-self:center}
 .poster-switch{display:none}
 .js .poster-switch{display:flex;gap:4px;width:fit-content;padding:4px;border:var(--b);border-radius:99px;background:white}
-.poster-view .poster-switch{margin:0 auto 24px}
+.poster-tools{display:none}
+.js .poster-tools{display:flex;justify-content:center;align-items:center;gap:12px;margin-bottom:24px}
+.poster-open{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:var(--b);border-radius:99px;height:46px;padding:0 15px;background:#fff;color:var(--ink);font:700 15px/1 var(--sans);cursor:zoom-in}
+.poster-open:hover{background:var(--band)}
+.poster-open svg{width:19px;height:19px}
 .poster-switch button{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-width:105px;min-height:40px;padding:0 18px;border:0;border-radius:99px;background:transparent;color:var(--ink);font:700 16px/1 var(--sans);cursor:pointer;transition:background-color .16s,color .16s}
 .poster-switch button:hover{background:var(--band)}
 .poster-switch button[aria-pressed="true"]{background:var(--ink);color:#fff}
@@ -112,6 +116,29 @@ sup.r a:hover{color:var(--c1)}
 [data-poster="b"] .poster a.hot{left:var(--bx);top:var(--by);width:25%;height:16%;border-radius:12px}
 .poster a.hot:hover,.poster a.hot:focus-visible{outline:4px solid var(--c);outline-offset:3px;background:rgba(255,255,255,.14)}
 [data-poster="b"] img[data-scene]{aspect-ratio:1;object-fit:contain;border:1px solid #cee5f0;border-radius:50%;background:#f5fafd}
+@media(max-width:410px){
+  .js .poster-tools{gap:8px}
+  .poster-tools .poster-switch button{min-width:0;padding:0 11px;gap:5px;font-size:15px}
+  .poster-tools .poster-switch svg{width:18px}
+  .poster-open{padding:0 11px;font-size:14px}
+}
+
+/* 크게 보기 */
+html:has(.viewer[open]){overflow:hidden}
+.viewer{display:none;position:fixed;inset:0;width:100%;height:100%;height:100dvh;max-width:100%;max-height:100%;border:0;padding:0;margin:0;background:var(--band);color:var(--ink)}
+.viewer[open]{display:flex;flex-direction:column}
+.viewer::backdrop{background:var(--ink)}
+.viewer__bar{display:flex;align-items:center;gap:4px;flex:none;padding:calc(env(safe-area-inset-top) + 8px) max(12px,env(safe-area-inset-right)) 8px max(16px,env(safe-area-inset-left));background:white;border-bottom:1px solid var(--rule)}
+.viewer__bar strong{margin-right:auto;font-size:16px}
+.viewer__bar button{min-width:44px;height:44px;border:0;border-radius:var(--r);background:var(--bg);color:inherit;cursor:pointer;font:700 15px/1 var(--sans)}
+.viewer__bar button:hover{background:var(--band)}
+.viewer__bar button:disabled{color:#9bacbf;cursor:default}
+.viewer__bar svg{display:block;margin:auto;width:20px;height:20px;fill:none;stroke:currentColor;stroke-linecap:round;stroke-width:2}
+.viewer__bar .viewer__close{margin-left:8px;color:white;background:var(--ink)}
+.viewer__pan{display:flex;flex:1;overflow:auto;overscroll-behavior:contain;margin:0 env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+.viewer__pan img{flex:none;margin:auto;max-width:none;aspect-ratio:297/420;object-fit:contain;background:white;cursor:zoom-in;transition-property:none}
+.viewer__pan img.is-zoomed{cursor:zoom-out}
+.viewer__hint{position:absolute;bottom:calc(16px + env(safe-area-inset-bottom));width:100%;text-align:center;color:var(--ink2);font-size:14px;pointer-events:none}
 
 /* 비전·지표 표 */
 .vision{margin-top:clamp(40px,6vw,72px);width:100%;border:var(--b);border-collapse:collapse;background:var(--white)}
@@ -429,7 +456,7 @@ h2{font:700 clamp(28px,4.2vw,52px)/1.3 var(--serif);letter-spacing:-.04em}
   *,*::before,*::after{animation-duration:.001s!important;animation-delay:0s!important;transition-duration:.001s!important;transition-delay:0s!important}
 }
 @media print{
-  .nav,.rail,.js .poster-switch{display:none}
+  .nav,.rail,.js .poster-switch,.js .poster-tools,.viewer[open]{display:none}
   .js [data-reveal]{opacity:1;transform:none}
   .btn--ghost,.toast{display:none}
   .stage__head *,.stage__img img{opacity:1!important;transform:none!important}
@@ -476,7 +503,7 @@ if(new URLSearchParams(location.search).get('poster')==='b') document.documentEl
       <div>
         <p class="eyebrow"><b>2027</b>고성교육 5대 기본방향 · 포스터 이야기</p>
         <h1>다섯 가지 약속을<br>고성의 <em>다섯 풍경</em>에<br>담았습니다.</h1>
-        <p class="hero__sub">학력, 진로, 포용, 미래, 공동체. 고성교육이 2027년에 지키려는 다섯 방향을 <b>아이들이 직접 걸어 본</b> 바위와 정자, 호수와 파도, 마을에 하나씩 얹었습니다. 이 페이지는 왜 그 풍경이어야 했는지를 적어 둔 기록입니다.</p>
+        <p class="hero__sub">학력, 진로, 포용, 미래, 공동체. 고성교육의 다섯 약속을 <b>아이들이 길에서 만난 풍경</b>에 담았습니다. 바위와 정자, 호수와 파도, 마을이 어떻게 다섯 약속과 이어지는지 소개합니다.</p>
         <div class="hero__cta">
           <a class="btn btn--primary" href="#five">다섯 풍경 보기 <span aria-hidden="true">↓</span></a>
           <a class="btn btn--line" href="#read">포스터 읽는 법</a>
@@ -490,19 +517,24 @@ if(new URLSearchParams(location.search).get('poster')==='b') document.documentEl
         </div>
       </div>
       <div class="poster-view">
-        <div class="poster-switch" role="group" aria-label="포스터 시안 선택">
-          <button type="button" data-choose="a" aria-pressed="true" aria-controls="hero-poster">
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-              <circle cx="12" cy="4.5" r="3.7" fill="#477be2"/><circle cx="19.5" cy="10" r="3.7" fill="#ee941c"/>
-              <circle cx="16.5" cy="19" r="3.7" fill="#eb5654"/><circle cx="7.5" cy="19" r="3.7" fill="#18a6c9"/>
-              <circle cx="4.5" cy="10" r="3.7" fill="#75ad41"/>
-            </svg>A안
-          </button>
-          <button type="button" data-choose="b" aria-pressed="false" aria-controls="hero-poster">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.9" aria-hidden="true">
-              <path d="M2 14h20M5 14a7 7 0 0 1 14 0M5 17.5h14M9 21h6"/>
-              <path fill="currentColor" stroke="none" d="M7.5 14a4.5 4.5 0 0 1 9 0Z"/>
-            </svg>B안
+        <div class="poster-tools">
+          <div class="poster-switch" role="group" aria-label="포스터 시안 선택">
+            <button type="button" data-choose="a" aria-pressed="true" aria-controls="hero-poster">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="4.5" r="3.7" fill="#477be2"/><circle cx="19.5" cy="10" r="3.7" fill="#ee941c"/>
+                <circle cx="16.5" cy="19" r="3.7" fill="#eb5654"/><circle cx="7.5" cy="19" r="3.7" fill="#18a6c9"/>
+                <circle cx="4.5" cy="10" r="3.7" fill="#75ad41"/>
+              </svg>A안
+            </button>
+            <button type="button" data-choose="b" aria-pressed="false" aria-controls="hero-poster">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.9" aria-hidden="true">
+                <path d="M2 14h20M5 14a7 7 0 0 1 14 0M5 17.5h14M9 21h6"/>
+                <path fill="currentColor" stroke="none" d="M7.5 14a4.5 4.5 0 0 1 9 0Z"/>
+              </svg>B안
+            </button>
+          </div>
+          <button type="button" class="poster-open" aria-haspopup="dialog" aria-controls="viewer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10h6M10 7v6"/></svg>크게 보기
           </button>
         </div>
         <div class="poster" id="hero-poster">
@@ -552,13 +584,13 @@ if(new URLSearchParams(location.search).get('poster')==='b') document.documentEl
         <div class="card__art card__art--stack"><img src="about/img/node1.png" data-scene="1" alt=""><img src="about/img/node2.png" data-scene="2" alt=""><img src="about/img/node3.png" data-scene="3" alt=""><img src="about/img/node4.png" data-scene="4" alt=""><img src="about/img/node5.png" data-scene="5" alt=""></div>
         <p class="card__no">둘째</p>
         <h3>아이들이 이미 걸어 본 길입니다</h3>
-        <p>고성의 학교들은 <b>「두근두근 고성여행 · 사제동행 고성여행」</b>으로 선생님과 함께 여섯 코스를 걷습니다.<sup class="r"><a href="#s19">19</a></sup> 포스터의 풍경은 그 여섯 코스에서 골랐습니다. 처음 보는 그림이 아니라 다녀온 곳의 그림입니다.</p>
+        <p>고성의 아이들은 <b>「두근두근 고성여행 · 사제동행 고성여행」</b>에서 선생님과 함께 여섯 코스를 걷습니다.<sup class="r"><a href="#s19">19</a></sup> 포스터 속 서낭바위와 청간정, 화진포와 송지호, 왕곡마을은 그 길에서 만나는 곳입니다.</p>
       </article>
       <article class="card" data-reveal style="--d:.16s">
         <div class="card__art"><img src="about/img/v14.jpg" data-thumbnail alt="" style="max-height:120px;border:1.5px solid #10254d;border-radius:3px"></div>
         <p class="card__no">셋째</p>
-        <h3>지어낸 상징이 아니라 있는 곳입니다</h3>
-        <p>국가지질공원의 지질명소, 관동팔경의 정자, 동해안에서 가장 큰 석호, 국가민속문화유산 마을. 다섯 풍경은 모두 <b>기록과 지정으로 확인되는 실제 장소</b>입니다. 비유가 헐거워지지 않도록 사실부터 확인하고 연결했습니다.</p>
+        <h3>파도도 하나의 풍경입니다</h3>
+        <p>서낭바위의 깎인 면에도, 호수와 바다를 가르는 모래톱에도 <b>동해의 파도</b>가 남긴 흔적이 있습니다. 오늘도 해안의 모습을 조금씩 바꾸는 파도에 ‘변화를 이끄는 미래교육’의 뜻을 담았습니다.</p>
       </article>
     </div>
 
@@ -708,7 +740,7 @@ if(new URLSearchParams(location.search).get('poster')==='b') document.documentEl
     </figure>
     <div class="ch__body" data-reveal>
       <h4>왜 이 풍경인가</h4>
-      <p>다섯 가운데 이것만 장소가 아닙니다. 고성 바닷가 어디에나 있는 힘입니다. 그리고 앞의 풍경들을 만든 것이 바로 이 힘입니다. 파도는 서낭바위를 깎았고, 모래를 날라 해변을 쌓았습니다. 그 모래톱이 자라 만의 입구를 막으면서 화진포와 송지호가 생겼습니다. 국가지질공원은 화진포를 “파도가 사로잡은 호수”라고 소개합니다.<sup class="r"><a href="#s6">6</a></sup></p>
+      <p>고성의 바닷가를 따라 걷다 보면 곳곳에서 파도가 빚은 지형을 만납니다. 파도는 서낭바위를 깎았습니다. 파도가 실어 온 모래는 해변에 쌓여 모래톱이 되었습니다. 모래톱이 자라 만의 입구를 막으면서 화진포와 송지호가 생겼습니다. 국가지질공원은 화진포를 “파도가 사로잡은 호수”라고 소개합니다.<sup class="r"><a href="#s6">6</a></sup></p>
       <p>해안선은 멈춘 적이 없습니다. 지금과 비슷한 해안선이 자리 잡은 것이 약 3천 년 전이고, 석호는 지금도 조금씩 모습을 바꾸고 있습니다.<sup class="r"><a href="#s6">6</a> <a href="#s11">11</a></sup> <mark>변화는 부수는 일이 아니라 빚는 일</mark>이라는 것을 이 해안이 보여 줍니다. AI와 디지털이 세상을 바꾸는 때에 아이들이 물결에 떠밀리지 않고 스스로 물결이 되기를 바라는 마음을 ‘변화를 이끄는 미래교육’에 담았습니다.</p>
     </div>
     <div class="ch__facts" data-reveal style="--d:.1s">
@@ -849,7 +881,7 @@ if(new URLSearchParams(location.search).get('poster')==='b') document.documentEl
         <li data-note="4" data-reveal><b>4</b><div><h3>바위에서 시작해 시계 방향으로</h3><p>맨 위 서낭바위에서 오른쪽 청간정으로, 호수와 파도를 지나 왕곡마을로 이어집니다. 반원 위의 01부터 05까지는 읽는 순서입니다. 번호와 이름은 방향마다 다른 색으로 적어 멀리서도 다섯 방향이 갈립니다.</p></div></li>
         <li data-note="5" data-reveal><b>5</b><div><h3>풍경 아래에 이어지는 약속</h3><p>청간정 옆으로 떠오르는 해 아래에 ‘꿈이 빛나는 진로교육’이 있습니다. 다섯 풍경마다 방향의 이름과 그 약속을 어떻게 지킬지 함께 적었습니다.</p></div></li>
         <li data-note="6" data-reveal><b>6</b><div><h3>하트를 꼭 안은 아이</h3><p>아이의 윤곽은 다섯 풍경과 같은 파랑으로 그렸습니다. 미소와 같은 연두색을 띤 새싹은 아이의 성장을, 두 손으로 꼭 안은 산호색 하트는 아이를 아끼는 마음을 뜻합니다.</p></div></li>
-        <li data-note="7" data-reveal><b>7</b><div><h3>장소와 한 줄의 비유</h3><p>미래교육 아래에는 ‘동해의 파도’와 ‘해안을 새로 빚어 가는 파도처럼’이 나란히 이어집니다. 다섯 약속마다 고성의 어느 풍경에서 생각을 얻었는지 읽을 수 있습니다.</p></div></li>
+        <li data-note="7" data-reveal><b>7</b><div><h3>풍경과 한 줄의 비유</h3><p>미래교육 아래에는 ‘동해의 파도’와 ‘해안을 새로 빚어 가는 파도처럼’이 나란히 이어집니다. 다섯 약속마다 고성의 어느 풍경에서 생각을 얻었는지 읽을 수 있습니다.</p></div></li>
         <li data-note="8" data-reveal><b>8</b><div><h3>소나무와 해돋이 사이의 이름</h3><p>왼쪽에는 겹겹이 이어진 산등성이와 소나무 한 그루를, 오른쪽에는 동해 위로 떠오르는 주황빛 해와 갈매기 두 마리를 그렸습니다. 두 풍경 사이에 강원특별자치도고성교육지원청의 이름을 놓았습니다.</p></div></li>
       </ol>
     </div>
@@ -1052,6 +1084,17 @@ if(new URLSearchParams(location.search).get('poster')==='b') document.documentEl
   </div>
 </footer>
 <p class="toast" id="toast" role="status" aria-live="polite"></p>
+<dialog id="viewer" class="viewer" aria-labelledby="viewer-title">
+  <div class="viewer__bar">
+    <strong id="viewer-title">포스터</strong>
+    <button type="button" aria-label="축소" id="zoom-out"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg></button>
+    <button type="button" aria-label="전체 보기" id="zoom-fit">전체</button>
+    <button type="button" aria-label="확대" id="zoom-in"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></button>
+    <button type="button" aria-label="닫기" class="viewer__close" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+  </div>
+  <div class="viewer__pan" tabindex="0" role="region" aria-label="포스터 보기"></div>
+  <p class="viewer__hint" hidden>자세히 볼 부분을 누르면 확대됩니다.</p>
+</dialog>
 
 <script>
 (function(){
@@ -1071,11 +1114,23 @@ if(new URLSearchParams(location.search).get('poster')==='b') document.documentEl
       a:{file:link.getAttribute('href'),name:link.download,size:size.textContent},
       b:{file:link.dataset.bFile,name:link.dataset.bName,size:link.dataset.bSize}};
   });
-  function posterUrl(href){
-    var url=new URL(href);
-    if(root.dataset.poster==='b')url.searchParams.set('poster','b');
-    else url.searchParams.delete('poster');
-    return url.href;
+  // 쿼리만 다른 주소는 정적 호스팅에서 같은 미리보기를 반환하므로 B안을 별도 주소로 공유한다.
+  var canon=document.querySelector('link[rel="canonical"]');
+  var base=canon.href;
+  var social=document.querySelectorAll('meta[data-b]');
+  social.forEach(function(meta){meta.dataset.a=meta.content});
+  function syncAddress(version){
+    var path=version==='b'?'b.html':'./';
+    canon.href=new URL(path,base).href;
+    document.querySelector('meta[property="og:url"]').content=canon.href;
+    social.forEach(function(meta){meta.content=meta.dataset[version]});
+    document.title=document.querySelector('meta[property="og:title"]').content;
+    if(location.protocol==='file:')return;
+    var url=new URL(path,location.href);
+    url.search=location.search;
+    url.searchParams.delete('poster');
+    url.hash=location.hash;
+    if(url.href!==location.href) history.replaceState(history.state,'',url.href);
   }
   function selectPoster(version){
     root.dataset.poster=version;
@@ -1091,6 +1146,7 @@ if(new URLSearchParams(location.search).get('poster')==='b') document.documentEl
       item.link.download=selected.name;
       item.size.textContent=selected.size;
     });
+    syncAddress(version);
   }
   selectPoster(root.dataset.poster);
   choices.forEach(function(button){
@@ -1101,15 +1157,53 @@ if(new URLSearchParams(location.search).get('poster')==='b') document.documentEl
       selectPoster(button.dataset.choose);
       var shift=button.getBoundingClientRect().top-previousTop;
       if(Math.abs(shift)>1) window.scrollBy({top:shift,behavior:'instant'});
-      // Local file previews may disallow changing the query string.
-      if(location.protocol!=='file:') history.replaceState(history.state,'',posterUrl(location.href));
       onScroll();
     });
   });
   window.addEventListener('popstate',function(){
-    selectPoster(new URLSearchParams(location.search).get('poster')==='b'?'b':'a');
+    selectPoster(location.pathname.endsWith('/b.html')||new URLSearchParams(location.search).get('poster')==='b'?'b':'a');
     onScroll();
   });
+
+  /* 크게 볼 때만 선택한 포스터의 내려받기용 PNG를 불러온다. */
+  var viewer=document.getElementById('viewer'),pan=viewer.querySelector('.viewer__pan');
+  var plus=document.getElementById('zoom-in'),minus=document.getElementById('zoom-out');
+  var sheet=new Image(),zoom=0;
+  function setZoom(level,point){
+    var box=sheet.getBoundingClientRect(),frame=pan.getBoundingClientRect();
+    var x=point?point.clientX:frame.left+frame.width/2;
+    var y=point?point.clientY:frame.top+frame.height/2;
+    var cx=box.width?(x-box.left)/box.width:0.5;
+    var cy=box.height?(y-box.top)/box.height:0.5;
+    var fit=Math.floor(Math.min(frame.width,frame.height*297/420));
+    zoom=Math.max(0,Math.min(level,4));
+    sheet.style.width=fit*Math.pow(1.7,zoom)+'px';
+    sheet.classList.toggle('is-zoomed',zoom>0);
+    viewer.querySelector('.viewer__hint').hidden=zoom>0||frame.height-sheet.offsetHeight<108;
+    minus.disabled=zoom===0;
+    plus.disabled=zoom===4;
+    pan.scrollLeft=cx*sheet.offsetWidth-pan.clientWidth/2;
+    pan.scrollTop=cy*sheet.offsetHeight-pan.clientHeight/2;
+  }
+  document.querySelector('.poster-open').addEventListener('click',function(){
+    var preview=document.querySelector('#hero-poster img[data-version="'+root.dataset.poster+'"]');
+    var png=document.querySelector('.dl__item[data-b-file$=".png"]').href;
+    if(!viewer.showModal){location.href=png;return}
+    document.getElementById('viewer-title').textContent=root.dataset.poster.toUpperCase()+'안 포스터';
+    sheet.alt=preview.alt;
+    sheet.onerror=function(){sheet.onerror=null;sheet.src=preview.src};
+    sheet.src=png;
+    pan.appendChild(sheet);
+    viewer.showModal();
+    setZoom(0);
+  });
+  plus.addEventListener('click',function(){setZoom(zoom+1)});
+  minus.addEventListener('click',function(){setZoom(zoom-1)});
+  document.getElementById('zoom-fit').addEventListener('click',function(){setZoom(0)});
+  sheet.addEventListener('click',function(event){setZoom(zoom?0:2,event)});
+  viewer.querySelector('.viewer__close').addEventListener('click',function(){viewer.close()});
+  window.addEventListener('resize',function(){if(viewer.open)setZoom(zoom)});
+
   function onScroll(){
     var y=window.scrollY,h=document.documentElement.scrollHeight-window.innerHeight;
     nav.classList.toggle('is-scrolled',y>8);
@@ -1133,7 +1227,6 @@ if(new URLSearchParams(location.search).get('poster')==='b') document.documentEl
   /* 공유: 휴대폰은 공유 창, PC는 주소 복사 */
   var toast=document.getElementById('toast'),tt;
   function say(m,ms){toast.textContent=m;toast.classList.add('is-on');clearTimeout(tt);tt=setTimeout(function(){toast.classList.remove('is-on')},ms||2400)}
-  var canon=document.querySelector('link[rel="canonical"]');
   function oldCopy(t){var a=document.createElement('textarea'),r=false;a.value=t;a.setAttribute('readonly','');a.style.cssText='position:fixed;top:0;opacity:0';document.body.appendChild(a);a.select();try{r=document.execCommand('copy')}catch(e){}document.body.removeChild(a);return r}
   function copy(t){
     if(navigator.clipboard&&window.isSecureContext)return navigator.clipboard.writeText(t).catch(function(){if(!oldCopy(t))throw new Error('copy')});
@@ -1142,7 +1235,7 @@ if(new URLSearchParams(location.search).get('poster')==='b') document.documentEl
   function copyLink(shareUrl){copy(shareUrl).then(function(){say('주소를 복사했습니다. 메신저에 붙여 넣어 보내세요.')},function(){say('이 주소를 보내 주세요. '+shareUrl,7000)})}
   var touch=window.matchMedia&&matchMedia('(pointer:coarse)').matches;
   [].forEach.call(document.querySelectorAll('[data-share]'),function(b){b.addEventListener('click',function(){
-    var shareUrl=posterUrl(canon?canon.href:location.href.split('#')[0]);
+    var shareUrl=canon.href;
     if(navigator.share&&touch){navigator.share({title:document.title,text:'2027 고성교육 5대 기본방향 포스터를 풀어 쓴 페이지입니다.',url:shareUrl}).catch(function(e){if(!e||e.name!=='AbortError')copyLink(shareUrl)});return}
     copyLink(shareUrl);
   })});
