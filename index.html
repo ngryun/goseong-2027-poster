@@ -76,51 +76,52 @@ sup.r a:hover{color:var(--c1)}
 .hero{position:relative;padding:clamp(36px,5vw,72px) 0 clamp(56px,7vw,96px);overflow:clip}
 .hero::before{content:"";position:absolute;inset:auto 0 0;height:46%;background:
   radial-gradient(120% 90% at 50% 120%,#cfe2f6 0,rgba(207,226,246,0) 60%);pointer-events:none}
-.hero__grid{position:relative;display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:clamp(28px,5vw,72px);align-items:center}
+.hero__grid{position:relative;display:grid;grid-template-columns:minmax(0,.96fr) minmax(0,1.04fr);gap:30px clamp(28px,4vw,52px);align-items:start}
+.hero__intro{align-self:end}
 .eyebrow{display:inline-flex;align-items:center;gap:12px;font-size:14px;font-weight:700;letter-spacing:.04em;color:var(--ink2)}
-.eyebrow b{padding:4px 12px;border-radius:99px;background:var(--ink);color:#fff;letter-spacing:.06em}
-.hero h1{margin-top:20px;font:700 clamp(36px,5.3vw,70px)/1.2 var(--serif);letter-spacing:-.045em}
+.eyebrow b{padding:4px 12px;border-radius:99px;background:var(--ink);color:#fff;letter-spacing:.06em;white-space:nowrap}
+.hero h1{margin-top:20px;font:700 clamp(36px,4.95vw,64px)/1.2 var(--serif);letter-spacing:-.045em}
 .hero h1 em{font-style:normal;background:linear-gradient(transparent 62%,#ffe27a 62%,#ffe27a 92%,transparent 92%) no-repeat 0 0/0% 100%;animation:marker .9s .7s cubic-bezier(.3,.7,.2,1) forwards}
 @keyframes marker{to{background-size:100% 100%}}
 .hero__sub{max-width:31em;margin-top:26px;font-size:clamp(16.5px,1.5vw,19px);line-height:1.85;color:var(--ink2)}
 .hero__sub b{color:var(--ink)}
-.hero__cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
+.hero__cta{display:flex;flex-wrap:wrap;gap:14px}
 .hero__five{display:flex;flex-wrap:wrap;gap:8px;margin-top:30px}
-.hero__five a{display:inline-flex;align-items:center;gap:8px;padding:6px 14px 6px 8px;border:1.5px solid var(--c);border-radius:99px;background:var(--white);color:var(--ci);font-size:14px;font-weight:700;text-decoration:none;transition:background-color .15s,color .15s}
+.hero__five a{display:inline-flex;align-items:center;gap:7px;padding:6px 12px 6px 7px;border:1.5px solid var(--c);border-radius:99px;background:var(--white);color:var(--ci);font-size:14px;font-weight:700;text-decoration:none;transition:background-color .15s,color .15s}
 .hero__five a i{display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--c);color:#fff;font:700 11.5px/1 var(--sans);font-style:normal}
 .hero__five a:hover{background:var(--c);color:#fff}
 .hero__five a:hover i{background:#fff;color:var(--ci)}
 [data-poster="a"] [data-version="b"],[data-poster="b"] [data-version="a"]{display:none!important}
-.poster-view{width:min(100%,460px);justify-self:center}
-.poster-switch{display:none}
-.js .poster-switch{display:flex;gap:4px;width:fit-content;padding:4px;border:var(--b);border-radius:99px;background:white}
-.poster-tools{display:none}
-.js .poster-tools{display:flex;justify-content:center;align-items:center;gap:12px;margin-bottom:24px}
-.poster-open{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:var(--b);border-radius:99px;height:46px;padding:0 15px;background:#fff;color:var(--ink);font:700 15px/1 var(--sans);cursor:zoom-in}
-.poster-open:hover{background:var(--band)}
-.poster-open svg{width:19px;height:19px}
-.poster-switch button{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-width:105px;min-height:40px;padding:0 18px;border:0;border-radius:99px;background:transparent;color:var(--ink);font:700 16px/1 var(--sans);cursor:pointer;transition:background-color .16s,color .16s}
-.poster-switch button:hover{background:var(--band)}
-.poster-switch button[aria-pressed="true"]{background:var(--ink);color:#fff}
-.poster-switch svg{width:22px;height:22px}
-.poster-switch [data-choose="b"] svg{color:#0074b5}
-.poster-switch [data-choose="b"][aria-pressed="true"] svg{color:#a9e0fb}
-@media (min-width:901px){
-  .hero{padding-top:clamp(24px,2.2vw,36px)}
-  .poster-view{width:min(100%,460px,max(370px,(100svh - 208px) * 297 / 420));margin-bottom:-12px}
-}
-.poster{position:relative;width:100%;border:var(--b);border-radius:6px;background:#fff;box-shadow:12px 12px 0 var(--ink);transform:rotate(1.6deg);transition:transform .5s cubic-bezier(.2,.7,.2,1),box-shadow .5s}
-.poster:hover{transform:none;box-shadow:8px 8px 0 var(--ink)}
-.poster img{width:100%;aspect-ratio:297/420;object-fit:contain;border-radius:4px}
-.poster a.hot{position:absolute;left:var(--ax);top:var(--ay);width:19.5%;aspect-ratio:1;border-radius:50%;translate:-50% -50%;outline:0 solid var(--c);transition:outline-width .2s,background-color .2s}
+/* 두 포스터는 항상 보이고 선택한 안의 해설과 내려받기 파일이 바뀐다. */
+.poster-view{grid-area:1/2/3/3;width:100%;place-self:center}
+.poster-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,1.6vw,24px);width:100%}
+.poster-choice{display:block;grid-row:1;min-width:0;padding:0;border:0;border-radius:6px;overflow:hidden;background:var(--white);color:var(--ink);font:700 16px/1 var(--sans);box-shadow:0 0 0 1px #b5c8df,0 5px 16px #10254d12;cursor:pointer;transition:box-shadow .2s}
+.poster-choice[data-choose="a"]{grid-column:1}
+.poster-choice[data-choose="b"]{grid-column:2}
+.poster-choice img{width:100%;aspect-ratio:297/420;object-fit:contain}
+.poster-choice span{display:flex;gap:8px;align-items:center;justify-content:center;min-height:44px;box-shadow:inset 0 1px 0 var(--rule)}
+.poster-choice span::before{content:"";width:16px;height:16px;border-radius:50%;border:1.5px solid #8195ae}
+.poster-choice:hover{box-shadow:0 0 0 2px var(--c1),0 5px 16px #10254d1c}
+.poster-choice[aria-pressed="true"]{background:var(--ink);color:var(--white);box-shadow:0 0 0 3px var(--ink),0 6px 18px #10254d21}
+.poster-choice[aria-pressed="true"] span{box-shadow:none}
+.poster-choice[aria-pressed="true"] span::before{border:0;background:#ffe27a url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='m4 8 2.7 2.7L12 5.5' stroke='%2310254d' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E") center/contain no-repeat}
+.poster-choice:focus-visible{outline:3px solid var(--c1);outline-offset:6px}
+.poster-tools{display:flex;justify-content:center;align-items:center;gap:18px;margin-top:24px}
+.poster-open,.poster-download{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:0 14px;border:var(--b);border-radius:99px;background:white;color:var(--ink);font:700 15px/1 var(--sans);text-decoration:none}
+.poster-open{display:none;cursor:zoom-in}
+.js .poster-open{display:inline-flex}
+.poster-open:hover,.poster-download:hover{background:var(--band)}
+.poster-open svg,.poster-download svg{width:18px;height:18px}
+/* 선택한 포스터 위에서만 다섯 풍경을 누를 수 있게 한다. */
+.poster{position:relative;grid-area:1/1;align-self:start;width:100%;aspect-ratio:297/420;pointer-events:none}
+[data-poster="b"] .poster{grid-column:2}
+.poster a.hot{position:absolute;pointer-events:auto;left:var(--ax);top:var(--ay);width:19.5%;aspect-ratio:1;border-radius:50%;translate:-50% -50%;outline:0 solid var(--c);transition:outline-width .2s,background-color .2s}
 [data-poster="b"] .poster a.hot{left:var(--bx);top:var(--by);width:25%;height:16%;border-radius:12px}
 .poster a.hot:hover,.poster a.hot:focus-visible{outline:4px solid var(--c);outline-offset:3px;background:rgba(255,255,255,.14)}
 [data-poster="b"] img[data-scene]{aspect-ratio:1;object-fit:contain;border:1px solid #cee5f0;border-radius:50%;background:#f5fafd}
 @media(max-width:410px){
-  .js .poster-tools{gap:8px}
-  .poster-tools .poster-switch button{min-width:0;padding:0 11px;gap:5px;font-size:15px}
-  .poster-tools .poster-switch svg{width:18px}
-  .poster-open{padding:0 11px;font-size:14px}
+  .poster-tools{gap:10px}
+  .poster-open,.poster-download{font-size:14px;padding:0 10px}
 }
 
 /* 크게 보기 */
@@ -260,8 +261,7 @@ h2{font:700 clamp(28px,4.2vw,52px)/1.3 var(--serif);letter-spacing:-.04em}
 /* 4 읽는 법 */
 .read{display:grid;grid-template-columns:minmax(0,.86fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:start}
 .read__poster{position:sticky;top:96px;border:var(--b);border-radius:6px;background:#fff;box-shadow:10px 10px 0 var(--ink)}
-[data-poster="b"] .poster,[data-poster="b"] .read__poster{border:1px solid #c3d6e5;box-shadow:0 3px 5px #1439550b,0 8px 21px #1439550e}
-[data-poster="b"] .poster{transform:none}
+[data-poster="b"] .read__poster{border:1px solid #c3d6e5;box-shadow:0 3px 5px #1439550b,0 8px 21px #1439550e}
 [data-poster="b"] .read__poster img{border-radius:5px}
 .pin{position:absolute;display:grid;place-items:center;width:30px;height:30px;border:2px solid #fff;border-radius:50%;background:var(--ink);color:#fff;font:700 13px/1 var(--sans);translate:-50% -50%;box-shadow:0 4px 10px rgba(16,37,77,.4);transition:transform .2s,background-color .2s}
 .pin.is-on{background:#e0504f;transform:scale(1.35)}
@@ -368,17 +368,15 @@ h2{font:700 clamp(28px,4.2vw,52px)/1.3 var(--serif);letter-spacing:-.04em}
 .final{position:relative;padding:clamp(80px,11vw,150px) 0;border-top:var(--b);background:var(--c1);color:#fff;overflow:hidden}
 .final::before{content:"";position:absolute;inset:auto 0 0;height:60%;background:
   radial-gradient(60% 100% at 20% 100%,rgba(255,255,255,.16),transparent 70%),radial-gradient(60% 100% at 80% 110%,rgba(255,255,255,.12),transparent 70%)}
-.final__in{position:relative;display:grid;justify-items:start;gap:22px}
-.final h2{font-size:clamp(30px,5.2vw,68px);line-height:1.25}
+.final__in{position:relative;display:grid;grid-template-columns:minmax(0,1.24fr) minmax(0,1fr);justify-items:start;gap:22px}
+.final h2{font-size:clamp(27px,4.2vw,54px);line-height:1.25}
 .final p{max-width:34em;font-size:clamp(16.5px,1.6vw,19px);color:#dbe6ff}
 .final .btn{box-shadow:5px 5px 0 var(--ink)}
 .final .btn:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 var(--ink)}
-.dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:22px;align-items:center;width:min(100%,560px);margin-top:12px;padding:18px 18px 14px;border:var(--b);border-radius:var(--r);background:var(--white);color:var(--ink);box-shadow:5px 5px 0 var(--ink)}
-.dl__thumb{width:112px;border:1px solid var(--rule);border-radius:3px;box-shadow:0 8px 16px rgba(16,37,77,.18)}
-.dl__head{display:flex;align-items:center;justify-content:space-between;gap:6px 10px;flex-wrap:wrap;margin-bottom:9px}
-.dl__title{font:700 19px/1.3 var(--sans);letter-spacing:-.02em}
-.dl .poster-switch{gap:2px;padding:2px}
-.dl .poster-switch button{min-height:32px;min-width:52px;padding:0 10px;font-size:14px}
+.dl{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.04fr) minmax(0,1fr);gap:clamp(28px,4vw,56px);align-items:center;width:100%;margin-top:12px;padding:clamp(24px,3vw,40px);border:var(--b);border-radius:var(--r);background:white;color:var(--ink);box-shadow:5px 5px 0 var(--ink)}
+.dl__head{display:flex;align-items:center;justify-content:space-between;gap:6px 10px;flex-wrap:wrap;margin-bottom:14px}
+.dl__title{font:700 clamp(19px,2vw,24px)/1.3 var(--sans);letter-spacing:-.03em}
+.dl .poster-open{min-height:38px;font-size:14px;padding:0 12px}
 .dl__item{display:flex;align-items:center;gap:12px;padding:10px 6px;border-top:1px solid var(--rule);color:var(--ink);text-decoration:none;transition:background-color .15s}
 .dl__item:hover{background:var(--band)}
 .dl__name{flex:1;min-width:0;font-size:16px;font-weight:700;line-height:1.35}
@@ -391,8 +389,9 @@ h2{font:700 clamp(28px,4.2vw,52px)/1.3 var(--serif);letter-spacing:-.04em}
 .final .btn--ghost:hover{background:#fff;color:var(--ink);transform:none;box-shadow:none}
 .toast{position:fixed;left:50%;bottom:calc(28px + env(safe-area-inset-bottom));z-index:90;max-width:calc(100% - 40px);padding:12px 20px;border-radius:99px;background:var(--ink);color:#fff;font-size:14.5px;font-weight:700;line-height:1.4;text-align:center;opacity:0;transform:translate(-50%,10px);pointer-events:none;transition:opacity .25s,transform .25s}
 .toast.is-on{opacity:1;transform:translate(-50%,0);pointer-events:auto;user-select:all}
-.final__nodes{position:absolute;right:2%;top:50%;display:flex;translate:0 -50%;opacity:.95}
-.final__nodes img{width:clamp(70px,9vw,120px);margin-left:-22px;filter:drop-shadow(0 10px 18px rgba(0,0,0,.3))}
+.final__nodes{grid-area:1/2/3/3;align-self:center;justify-self:end;display:flex;width:100%;max-width:500px;opacity:.95}
+.final__nodes img{width:23%;filter:drop-shadow(0 10px 18px rgba(0,0,0,.3))}
+.final__nodes img+img{margin-left:-4%}
 .foot{padding:34px 0 40px;border-top:var(--b);background:var(--white);color:var(--muted);font-size:13.5px;line-height:1.7}
 .foot__in{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px 24px}
 .foot b{color:var(--ink)}
@@ -408,7 +407,8 @@ h2{font:700 clamp(28px,4.2vw,52px)/1.3 var(--serif);letter-spacing:-.04em}
   .read__poster{position:relative;top:0;max-width:460px;justify-self:center}
   .wide-only{display:none}
   .rail{display:none}
-  .final__nodes{position:static;translate:none;margin:8px 0 0 22px}
+  .final__in{grid-template-columns:minmax(0,1fr)}
+  .final__nodes{grid-area:auto;justify-self:start;margin-top:8px}
 }
 @media (min-width:981px){
   .stage__paper{background:linear-gradient(#eecb9b,#efcda1 25%,#ecd1af 45%,#e5caad 65%,#e7cbb1 85%,#f0d6b5)}
@@ -422,7 +422,8 @@ h2{font:700 clamp(28px,4.2vw,52px)/1.3 var(--serif);letter-spacing:-.04em}
 }
 @media (max-width:900px){
   .hero__grid{grid-template-columns:minmax(0,1fr)}
-  .poster-view{margin-top:12px;width:min(100%,400px)}
+  .poster-view{grid-area:auto;width:min(100%,580px)}
+  .hero__cta,.hero__five{justify-content:center}
   .ch__grid,.ch:nth-of-type(even) .ch__grid{grid-template-columns:minmax(0,1fr);grid-template-areas:"head" "fig" "body" "facts" "foot"}
   .ch__node,.ch:nth-of-type(even) .ch__node{justify-self:end;margin:0 -10px -16px 0}
   .courses ol{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -440,15 +441,24 @@ h2{font:700 clamp(28px,4.2vw,52px)/1.3 var(--serif);letter-spacing:-.04em}
   .verses__head{grid-template-columns:minmax(0,1fr)}
   .src__box ol{columns:1}
 }
+@media (max-width:760px){
+  .final__in{max-width:560px}
+  .dl{grid-template-columns:minmax(0,1fr);gap:24px;padding:22px 18px 10px}
+  .dl__head{margin-bottom:10px}
+  .dl__item{gap:8px;padding:11px 2px}
+}
 @media (max-width:640px){
+  .hero h1{font-size:min(36px,10vw)}
+  .hero__sub{font-size:clamp(15px,4.3vw,16.5px);margin-top:18px}
+  .eyebrow{font-size:min(14px,3.8vw);gap:8px}
+  .hero__cta .btn{font-size:15px;padding:0 4vw;min-height:48px}
+  .poster-tools{margin-top:18px}
   .pin{width:24px;height:24px;font-size:11px}
-  .dl{grid-template-columns:52px minmax(0,1fr);gap:0 14px;padding:16px 14px 8px}
-  .dl__body{display:contents}
-  .dl__thumb{width:52px}
-  .dl__head{align-self:center;margin:0}
-  .dl__title{font-size:18px}
-  .dl__item{grid-column:1/-1;padding:11px 2px}
-  .dl__item:first-of-type{margin-top:14px}
+  .twin{flex-wrap:wrap;justify-content:center;gap:8px;padding:12px 8px}
+  .twin img{width:min(20vw,74px)}
+  .twin span{width:100%;text-align:center}
+  .dl .poster-open{font-size:13px;min-height:36px;padding:0 10px}
+  .dl__name small{font-size:13px}
   body{font-size:16px}
   .vision th{width:64px;letter-spacing:0;text-indent:0;font-size:13px}
   .vision td{padding:16px 16px}
@@ -458,14 +468,19 @@ h2{font:700 clamp(28px,4.2vw,52px)/1.3 var(--serif);letter-spacing:-.04em}
   .figures{grid-template-columns:minmax(0,1fr)}
   .figures>div+div{border-left:0;border-top:1.5px solid #eef3fb}
   .years li{grid-template-columns:64px minmax(0,1fr)}
-  .poster{box-shadow:7px 7px 0 var(--ink)}
+}
+@media (max-width:350px){
+  .dl__title{font-size:17px}
+  .dl .poster-open{padding:0 7px;gap:4px}
+  .dl__item{gap:6px}
+  .dl__name small{font-size:12px}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   *,*::before,*::after{animation-duration:.001s!important;animation-delay:0s!important;transition-duration:.001s!important;transition-delay:0s!important}
 }
 @media print{
-  .nav,.rail,.js .poster-switch,.js .poster-tools,.viewer[open]{display:none}
+  .nav,.rail,.poster-tools,.js .poster-open,.viewer[open]{display:none}
   .js [data-reveal]{opacity:1;transform:none}
   .btn--ghost,.toast{display:none}
   .stage__head *,.stage__img img{opacity:1!important;transform:none!important}
@@ -509,10 +524,38 @@ if(new URLSearchParams(location.search).get('poster')==='b') document.documentEl
 <section class="hero">
   <div class="wrap">
     <div class="hero__grid">
-      <div>
+      <div class="hero__intro">
         <p class="eyebrow"><b>2027</b>고성교육 5대 기본방향 · 포스터 이야기</p>
         <h1>다섯 가지 약속을<br>고성의 <em>다섯 풍경</em>에<br>담았습니다.</h1>
-        <p class="hero__sub">첫 번째 그림의 바위 위에 소나무가 보이나요?<br><b>마음이 가는 풍경을 눌러 보세요.</b> 그 풍경에 담긴 고성교육의 약속을 들려드립니다.</p>
+        <p class="hero__sub">첫 번째 그림의 바위 위에 소나무가 보이나요?<br><b>포스터를 고른 뒤 풍경을 눌러 보세요.</b><br>그곳에 담긴 고성교육의 약속을 들려드립니다.</p>
+      </div>
+      <div class="poster-view">
+        <div class="poster-pair" id="hero-poster" role="group" aria-label="포스터 시안 선택">
+          <button type="button" class="poster-choice" data-choose="a" aria-pressed="true" aria-label="A안 선택, 다섯 색 원" aria-controls="download-files">
+            <img src="about/img/poster.jpg" width="1400" height="1979" alt="2027 고성교육 5대 기본방향 A안. 다섯 색의 원이 고성교육 상징 ‘아이’를 둘러싸고, 원마다 고성의 풍경이 그려져 있다.">
+            <span>A안</span>
+          </button>
+          <button type="button" class="poster-choice" data-choose="b" aria-pressed="false" aria-label="B안 선택, 하트를 안은 아이" aria-controls="download-files">
+            <img src="output/goseong-2027-B6-19-coast-preview.png" width="905" height="1280" alt="2027 고성교육 5대 기본방향 B안. 하트를 안고 웃는 ‘아이’ 둘레에 파란색으로 그린 다섯 풍경과 교육 방향이 있다. 맨 아래에는 소나무와 동해의 해돋이 사이에 교육지원청 이름이 있다.">
+            <span>B안</span>
+          </button>
+          <div class="poster">
+            <a class="hot c1" href="#ch1" style="--ax:50%;--ay:29.2%;--bx:50%;--by:32.1%" aria-label="01 학력, 서낭바위 이야기로"></a>
+            <a class="hot c2" href="#ch2" style="--ax:71.2%;--ay:40.1%;--bx:81.65%;--by:45.1%" aria-label="02 진로교육, 청간정 이야기로"></a>
+            <a class="hot c3" href="#ch3" style="--ax:63.1%;--ay:57.7%;--bx:70.05%;--by:72.7%" aria-label="03 포용교육, 화진포 이야기로"></a>
+            <a class="hot c4" href="#ch4" style="--ax:36.9%;--ay:57.7%;--bx:29.95%;--by:72.7%" aria-label="04 미래교육, 파도 이야기로"></a>
+            <a class="hot c5" href="#ch5" style="--ax:28.8%;--ay:40.1%;--bx:18.35%;--by:45.1%" aria-label="05 교육공동체, 왕곡마을 이야기로"></a>
+          </div>
+        </div>
+        <div class="poster-tools">
+          <button type="button" class="poster-open" aria-haspopup="dialog" aria-controls="viewer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10h6M10 7v6"/></svg><span><span data-version="a">A안</span><span data-version="b">B안</span> 크게 보기</span>
+          </button>
+          <a class="poster-download" href="#download"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12M7 11l5 5 5-5M5 20h14"/></svg>내려받기</a>
+        </div>
+        <noscript><a class="btn btn--line" href="output/goseong-2027-B6-19-coast.png">B안 보기</a></noscript>
+      </div>
+      <div>
         <div class="hero__cta">
           <a class="btn btn--primary" href="#five">다섯 풍경 보기 <span aria-hidden="true">↓</span></a>
           <a class="btn btn--line" href="#read">포스터 읽는 법</a>
@@ -524,38 +567,6 @@ if(new URLSearchParams(location.search).get('poster')==='b') document.documentEl
           <a class="c4" href="#ch4"><i>04</i>미래교육</a>
           <a class="c5" href="#ch5"><i>05</i>교육공동체</a>
         </div>
-      </div>
-      <div class="poster-view">
-        <div class="poster-tools">
-          <div class="poster-switch" role="group" aria-label="포스터 시안 선택">
-            <button type="button" data-choose="a" aria-pressed="true" aria-controls="hero-poster">
-              <svg viewBox="0 0 24 24" aria-hidden="true">
-                <circle cx="12" cy="4.5" r="3.7" fill="#477be2"/><circle cx="19.5" cy="10" r="3.7" fill="#ee941c"/>
-                <circle cx="16.5" cy="19" r="3.7" fill="#eb5654"/><circle cx="7.5" cy="19" r="3.7" fill="#18a6c9"/>
-                <circle cx="4.5" cy="10" r="3.7" fill="#75ad41"/>
-              </svg>A안
-            </button>
-            <button type="button" data-choose="b" aria-pressed="false" aria-controls="hero-poster">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.9" aria-hidden="true">
-                <path d="M2 14h20M5 14a7 7 0 0 1 14 0M5 17.5h14M9 21h6"/>
-                <path fill="currentColor" stroke="none" d="M7.5 14a4.5 4.5 0 0 1 9 0Z"/>
-              </svg>B안
-            </button>
-          </div>
-          <button type="button" class="poster-open" aria-haspopup="dialog" aria-controls="viewer">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10h6M10 7v6"/></svg>크게 보기
-          </button>
-        </div>
-        <div class="poster" id="hero-poster">
-          <img data-version="a" src="about/img/poster.jpg" width="1400" height="1979" alt="2027 고성교육 5대 기본방향 A안. 다섯 색의 원이 고성교육 상징 ‘아이’를 둘러싸고, 원마다 고성의 풍경이 그려져 있다.">
-          <img data-version="b" src="output/goseong-2027-B6-19-coast-preview.png" width="905" height="1280" alt="2027 고성교육 5대 기본방향 B안. 하트를 안고 웃는 ‘아이’ 둘레에 파란색으로 그린 다섯 풍경과 교육 방향이 있다. 맨 아래에는 소나무와 동해의 해돋이 사이에 교육지원청 이름이 있다.">
-          <a class="hot c1" href="#ch1" style="--ax:50%;--ay:29.2%;--bx:50%;--by:32.1%" aria-label="01 학력, 서낭바위 이야기로"></a>
-          <a class="hot c2" href="#ch2" style="--ax:71.2%;--ay:40.1%;--bx:81.65%;--by:45.1%" aria-label="02 진로교육, 청간정 이야기로"></a>
-          <a class="hot c3" href="#ch3" style="--ax:63.1%;--ay:57.7%;--bx:70.05%;--by:72.7%" aria-label="03 포용교육, 화진포 이야기로"></a>
-          <a class="hot c4" href="#ch4" style="--ax:36.9%;--ay:57.7%;--bx:29.95%;--by:72.7%" aria-label="04 미래교육, 파도 이야기로"></a>
-          <a class="hot c5" href="#ch5" style="--ax:28.8%;--ay:40.1%;--bx:18.35%;--by:45.1%" aria-label="05 교육공동체, 왕곡마을 이야기로"></a>
-        </div>
-        <noscript><a class="btn btn--line" href="output/goseong-2027-B6-19-coast.png">B안 보기</a></noscript>
       </div>
     </div>
 
@@ -654,6 +665,10 @@ if(new URLSearchParams(location.search).get('poster')==='b') document.documentEl
         <li><b>교실 밖의 교실</b>한 학술지 논문은 이 일대를 초·중등학생이 화강암과 풍화 과정을 직접 보고 배우기 좋은 야외 학습장으로 평가했습니다.<sup class="r"><a href="#s16">16</a></sup></li>
         <li><b>가족과 함께 걷는 지질공원</b>고성교육지원청은 2022년 가족 지질공원 탐사 코스에 운봉산 주상절리, 능파대, 서낭바위를 함께 담았습니다.<sup class="r"><a href="#s22">22</a></sup></li>
       </ul>
+      <figure id="rock-pic" class="activity">
+        <img class="story-pic" src="about/img/ph_songji_sand.jpg" width="1920" height="1279" loading="lazy" alt="소나무가 우거진 바위 해안 앞에서 두 아이가 빨간 양동이와 작은 삽으로 모래놀이를 합니다.">
+        <figcaption><b>2018년 7월 25일, 송지호해변.</b> 서낭바위가 있는 해변에서 두 아이가 파도에 젖은 모래를 파고 있습니다.<br>사진 <a href="https://www.gwgs.go.kr/prog/photodb/10648/view.do?mno=sub01_01&amp;cateNo=50">고성군청</a> · <a href="https://www.kogl.or.kr/info/licenseType2.do">공공누리 제2유형</a></figcaption>
+      </figure>
     </div>
     <dl class="ch__foot" data-reveal>
       <dt>걸어 본 길</dt><dd><span class="chip">1코스 서낭바위 · 능파대</span><span class="chip">4코스 운봉산 주상절리</span></dd>
@@ -680,6 +695,10 @@ if(new URLSearchParams(location.search).get('poster')==='b') document.documentEl
     <div class="ch__body" data-reveal>
       <h4>왜 이 풍경인가</h4>
       <p>청간정은 설악산에서 내려온 청간천이 동해와 만나는 언덕 위의 정자로, 관동팔경 가운데 하나입니다.<sup class="r"><a href="#s7">7</a></sup> 동쪽이 바다로 트여 있어 난간에 서면 수평선이 눈높이에 옵니다. 거진항 위의 해맞이봉은 이름부터 ‘해를 맞는 봉우리’입니다.</p>
+      <figure id="sun-pic" class="activity">
+        <img class="story-pic" src="about/img/ph_cheonggan_play.jpg" width="1920" height="1243" loading="lazy" alt="청간해수욕장의 넓적한 바위 사이로 아이들이 알록달록한 튜브를 타고 물놀이를 합니다.">
+        <figcaption><b>2020년 7월 18일, 청간해수욕장.</b> 바위 너머로 파도가 부서지고, 안쪽의 잔잔한 물에서는 아이들이 튜브를 타고 놉니다.<br>사진 <a href="https://www.gwgs.go.kr/prog/photodb/12089/view.do?mno=sub01_01&amp;cateNo=30">고성군청</a> · <a href="https://www.kogl.or.kr/info/licenseType4.do">공공누리 제4유형</a></figcaption>
+      </figure>
       <p>해는 누구에게나 뜨지만, 보려면 그 자리에 올라서야 합니다. 진로교육을 그런 일로 읽었습니다. <mark>아이가 자기 꿈과 소질을 알아볼 수 있는 자리까지 함께 올라가 주는 일.</mark> 해가 뜨면 물 위에 긴 빛의 길이 놓입니다. 포스터의 수평선 아래 가로선들은 ‘저마다의 빛나는 길’을 그린 것입니다.</p>
     </div>
     <div class="ch__facts" data-reveal style="--d:.1s">
@@ -1067,6 +1086,8 @@ if(new URLSearchParams(location.search).get('poster')==='b') document.documentEl
       <div class="src__box" data-reveal style="--d:.08s">
         <h3>사진과 그림</h3>
         <ul id="credits">
+          <li><b>송지호해변에서 모래놀이하는 아이들</b> 고성군청, <a href="https://www.gwgs.go.kr/prog/photodb/10648/view.do?mno=sub01_01&amp;cateNo=50">고성군 미디어홍보관 「송지호해변」 IMG_9432</a>, 2018년 7월 25일. <a href="https://www.gwgs.go.kr/uloads_clone/201807/1920_PDB_201902140335164878.JPG">사진 원본</a> · <a href="https://www.kogl.or.kr/info/licenseType2.do">공공누리 제2유형(출처 표시·상업적 이용 금지)</a></li>
+          <li><b>청간해수욕장에서 물놀이하는 아이들</b> 고성군청, <a href="https://www.gwgs.go.kr/prog/photodb/12089/view.do?mno=sub01_01&amp;cateNo=30">고성군 미디어홍보관 「청간해수욕장」 05</a>, 2020년 7월 18일. <a href="https://www.gwgs.go.kr/uloads_clone/202007/1920_PDB_202010170136410734.jpg">사진 원본</a> · <a href="https://www.kogl.or.kr/info/licenseType4.do">공공누리 제4유형(출처 표시·상업적 이용 금지·변경 금지)</a></li>
           <li><b>부채바위 위의 소나무</b> 고성군청, <a href="https://www.gwgs.go.kr/prog/photodb/10643/view.do?mno=sub01_01&amp;cateNo=50">고성군 미디어홍보관 「송지호 서낭바위」</a>, 2016년 4월 24일. <a href="https://www.gwgs.go.kr/uloads_clone/201604/1920_PDB_201902140324476730.jpg">사진 원본</a> · <a href="https://www.kogl.or.kr/info/licenseType2.do">공공누리 제2유형(출처 표시·상업적 이용 금지)</a></li>
           <li><b>청간정의 해돋이</b> 고성군청, <a href="https://www.gwgs.go.kr/prog/photodb/10673/view.do?mno=sub01_01&amp;cateNo=50">고성군 미디어홍보관 「청간정」</a>, 2018년 7월 25일. <a href="https://www.gwgs.go.kr/uloads_clone/201807/1920_PDB_201902140505263724.JPG">사진 원본</a> · <a href="https://www.kogl.or.kr/info/licenseType2.do">공공누리 제2유형(출처 표시·상업적 이용 금지)</a></li>
           <li><b>화진포 일대의 혹고니</b> © Kim, Hyun-tae, 2004년 1월 3일. <a href="https://www.inaturalist.org/observations/2435232">iNaturalist 관찰 기록</a> · <a href="https://inaturalist-open-data.s3.amazonaws.com/photos/2714519/original.jpg">사진 원본</a> · <a href="https://creativecommons.org/licenses/by/4.0/deed.ko">CC BY 4.0</a></li>
@@ -1091,15 +1112,23 @@ if(new URLSearchParams(location.search).get('poster')==='b') document.documentEl
   <div class="wrap final__in" data-reveal>
     <h2>모래를 살피던 아이가 자라<br>다시 청간해변을 걷는다면</h2>
     <p>함께 걷던 아이가 모래 한 줌을 내밉니다. 어른은 걸음을 멈추고 아이 곁에 쪼그려 앉습니다. 두 사람은 한참 동안 손바닥 위의 모래알을 들여다봅니다.<br><br>고성에서 배운 마음이 그렇게 다음 아이에게 건너가기를 바랍니다.</p>
-    <div class="dl">
-      <img class="dl__thumb" src="about/img/v14.jpg" data-thumbnail width="420" height="593" alt="" loading="lazy">
-      <div class="dl__body">
+    <div class="dl" id="download">
+      <div class="poster-pair" role="group" aria-label="내려받을 포스터 선택">
+          <button type="button" class="poster-choice" data-choose="a" aria-pressed="true" aria-label="A안 선택, 다섯 색 원" aria-controls="download-files">
+            <img src="about/img/poster.jpg" width="1400" height="1979" alt="" loading="lazy">
+            <span>A안</span>
+          </button>
+          <button type="button" class="poster-choice" data-choose="b" aria-pressed="false" aria-label="B안 선택, 하트를 안은 아이" aria-controls="download-files">
+            <img src="output/goseong-2027-B6-19-coast-preview.png" width="905" height="1280" alt="" loading="lazy">
+            <span>B안</span>
+          </button>
+      </div>
+      <div class="dl__body" id="download-files">
         <div class="dl__head">
-          <h3 class="dl__title">포스터 내려받기</h3>
-          <div class="poster-switch" role="group" aria-label="내려받을 포스터 선택">
-            <button type="button" data-choose="a" aria-pressed="true">A안</button>
-            <button type="button" data-choose="b" aria-pressed="false">B안</button>
-          </div>
+          <h3 class="dl__title" aria-live="polite" aria-atomic="true"><span data-version="a">A안</span><span data-version="b">B안</span> 포스터 내려받기</h3>
+          <button type="button" class="poster-open" aria-haspopup="dialog" aria-controls="viewer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10h6M10 7v6"/></svg>크게 보기
+          </button>
         </div>
         <a class="dl__item" data-b-file="output/pdf/goseong-2027-B6-19-coast.pdf" data-b-name="2027_고성교육_5대기본방향_포스터_B안_A3.pdf" data-b-size="0.1MB" href="2027_고성교육_5대기본방향_포스터_v14_비전강조_A3.pdf" download="2027_고성교육_5대기본방향_포스터_A3.pdf"><span class="dl__name">A3 PDF<small>사무실 프린터로 뽑을 때</small></span><span class="dl__size">0.4MB</span><span class="dl__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12"/><path d="m7 11 5 5 5-5"/><path d="M5 20h14"/></svg></span></a>
         <a class="dl__item" data-b-file="output/pdf/goseong-2027-B6-19-coast-bleed3mm.pdf" data-b-name="2027_고성교육_5대기본방향_포스터_B안_A3_인쇄용_도련3mm.pdf" data-b-size="0.1MB" href="2027_고성교육_5대기본방향_포스터_v14_비전강조_A3_인쇄용_도련3mm.pdf" download="2027_고성교육_5대기본방향_포스터_A3_인쇄용_도련3mm.pdf"><span class="dl__name">인쇄소용 PDF<small>인쇄소에 맡길 때 (사방 3mm 여유)</small></span><span class="dl__size">0.4MB</span><span class="dl__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12"/><path d="m7 11 5 5 5-5"/><path d="M5 20h14"/></svg></span></a>
@@ -1140,7 +1169,7 @@ if(new URLSearchParams(location.search).get('poster')==='b') document.documentEl
   /* 처음 화면과 내려받기에서 같은 시안을 선택한다. */
   var root=document.documentElement,choices=document.querySelectorAll('[data-choose]');
   var scenes=['01-rock','02-sun','03-lake','04-wave','05-village'];
-  var previewB=document.querySelector('#hero-poster [data-version="b"]').getAttribute('src');
+  var previewB=document.querySelector('#hero-poster [data-choose="b"] img').getAttribute('src');
   var pictures=Array.from(document.querySelectorAll('img[data-scene],img[data-thumbnail]'),function(img){
     var scene=img.dataset.scene;
     return {img:img,a:img.getAttribute('src'),b:scene?'collection/marks/'+scenes[scene-1]+'.svg':previewB};
@@ -1198,6 +1227,8 @@ if(new URLSearchParams(location.search).get('poster')==='b') document.documentEl
     });
   });
   window.addEventListener('popstate',function(){
+    // 로컬 파일에서는 페이지 안의 링크를 따라가도 선택한 안을 유지한다.
+    if(location.protocol==='file:')return;
     selectPoster(location.pathname.endsWith('/b.html')||new URLSearchParams(location.search).get('poster')==='b'?'b':'a');
     onScroll();
   });
@@ -1222,8 +1253,8 @@ if(new URLSearchParams(location.search).get('poster')==='b') document.documentEl
     pan.scrollLeft=cx*sheet.offsetWidth-pan.clientWidth/2;
     pan.scrollTop=cy*sheet.offsetHeight-pan.clientHeight/2;
   }
-  document.querySelector('.poster-open').addEventListener('click',function(){
-    var preview=document.querySelector('#hero-poster img[data-version="'+root.dataset.poster+'"]');
+  function openPoster(){
+    var preview=document.querySelector('#hero-poster [data-choose="'+root.dataset.poster+'"] img');
     var png=document.querySelector('.dl__item[data-b-file$=".png"]').href;
     if(!viewer.showModal){location.href=png;return}
     document.getElementById('viewer-title').textContent=root.dataset.poster.toUpperCase()+'안 포스터';
@@ -1233,6 +1264,9 @@ if(new URLSearchParams(location.search).get('poster')==='b') document.documentEl
     pan.appendChild(sheet);
     viewer.showModal();
     setZoom(0);
+  }
+  document.querySelectorAll('.poster-open').forEach(function(button){
+    button.addEventListener('click',openPoster);
   });
   plus.addEventListener('click',function(){setZoom(zoom+1)});
   minus.addEventListener('click',function(){setZoom(zoom-1)});
