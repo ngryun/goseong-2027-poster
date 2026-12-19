@@ -1026,6 +1026,7 @@ if(new URLSearchParams(location.search).get('poster')==='b') document.documentEl
         <a class="dl__item" data-b-file="output/pdf/goseong-2027-B6-5.pdf" data-b-name="2027_고성교육_5대기본방향_포스터_B안_A3.pdf" data-b-size="0.2MB" href="2027_고성교육_5대기본방향_포스터_v14_비전강조_A3.pdf" download="2027_고성교육_5대기본방향_포스터_A3.pdf"><span class="dl__name">A3 PDF<small>사무실 프린터로 뽑을 때</small></span><span class="dl__size">0.4MB</span><span class="dl__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12"/><path d="m7 11 5 5 5-5"/><path d="M5 20h14"/></svg></span></a>
         <a class="dl__item" data-b-file="output/pdf/goseong-2027-B6-5-bleed3mm.pdf" data-b-name="2027_고성교육_5대기본방향_포스터_B안_A3_인쇄용_도련3mm.pdf" data-b-size="0.2MB" href="2027_고성교육_5대기본방향_포스터_v14_비전강조_A3_인쇄용_도련3mm.pdf" download="2027_고성교육_5대기본방향_포스터_A3_인쇄용_도련3mm.pdf"><span class="dl__name">인쇄소용 PDF<small>인쇄소에 맡길 때 (사방 3mm 여유)</small></span><span class="dl__size">0.4MB</span><span class="dl__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12"/><path d="m7 11 5 5 5-5"/><path d="M5 20h14"/></svg></span></a>
         <a class="dl__item" data-b-file="output/goseong-2027-B6-5.png" data-b-name="2027_고성교육_5대기본방향_포스터_B안.png" data-b-size="0.7MB" href="2027_고성교육_5대기본방향_포스터_v14_비전강조.png" download="2027_고성교육_5대기본방향_포스터.png"><span class="dl__name">그림 파일 PNG<small>화면, 게시글, 발표 자료에 넣을 때</small></span><span class="dl__size">1.1MB</span><span class="dl__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12"/><path d="m7 11 5 5 5-5"/><path d="M5 20h14"/></svg></span></a>
+        <a class="dl__item" data-version="b" href="output/goseong-2027-B6-5.html" download="2027_고성교육_5대기본방향_포스터_B안.html"><span class="dl__name">포스터 HTML<small>오프라인에서 열거나 문구를 수정할 때</small></span><span class="dl__size">0.2MB</span><span class="dl__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12"/><path d="m7 11 5 5 5-5"/><path d="M5 20h14"/></svg></span></a>
       </div>
     </div>
     <button class="btn btn--ghost" type="button" data-share><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3"/><path d="m7 8 5-5 5 5"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg>이 페이지 공유하기</button>
@@ -1054,7 +1055,7 @@ if(new URLSearchParams(location.search).get('poster')==='b') document.documentEl
     var scene=img.dataset.scene;
     return {img:img,a:img.getAttribute('src'),b:scene?'collection/marks/'+scenes[scene-1]+'.svg':previewB};
   });
-  var downloads=Array.from(document.querySelectorAll('.dl__item'),function(link){
+  var downloads=Array.from(document.querySelectorAll('.dl__item[data-b-file]'),function(link){
     var size=link.querySelector('.dl__size');
     return {link:link,size:size,
       a:{file:link.getAttribute('href'),name:link.download,size:size.textContent},
