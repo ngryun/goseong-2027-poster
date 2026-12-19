@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 116" id="color" color="#0074b5" fill="currentColor">
+  <style>
+    svg:target{color:#0b97bb}
+    #solid:target{color:#dc534f}
+    #brand:target{color:#113377}
+    #brand:target .birds{stroke:#dc534f}
+  </style>
+  <title>동해의 파도</title>
+  <g id="solid">
+    <g id="brand">
+      <path d="M8 93C56 89 53 25 112 18Q146 14 156 45Q135 32 118 45C95 64 124 99 164 88Q206 75 232 95Q197 88 175 97C117 115 86 83 95 52Q99 37 117 30C75 37 82 93 22 98Z"/>
+      <path d="M39 100C68 90 74 69 89 51Q75 89 111 102ZM122 49C138 34 159 49 150 62Q145 50 134 55C119 65 144 85 171 77Q209 65 232 88Q210 72 171 83C132 95 102 68 122 49Z"/>
+      <path d="M8 85Q30 81 43 60Q60 32 83 24Q65 35 50 61Q33 85 8 87Z"/>
+      <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="3.3">
+        <path d="M10 106H230M54 113H130"/>
+        <path class="birds" d="M166 27Q178 26 184 35Q189 24 200 22M196 44Q205 43 210 50Q214 42 222 41"/>
+      </g>
+    </g>
+  </g>
+</svg>

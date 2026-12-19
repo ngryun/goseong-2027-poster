@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 116" id="color" color="#0074b5" fill="currentColor">
+  <style>
+    svg:target{color:#5c9a33}
+    #solid:target{color:#8cb449}
+    #brand:target{color:#113377}
+    #brand:target .pine{fill:#8cb449}
+  </style>
+  <title>왕곡마을과 금강소나무</title>
+  <g id="solid">
+    <g id="brand">
+      <path class="pine" d="M193 102Q204 79 188 60L160 43L164 40L189 53L185 36L164 21H171L186 29L194 16H200L191 34L196 49L212 34H220L198 57Q211 81 207 102Z"/>
+      <path class="pine" d="M133 26Q135 16 147 17Q153 7 166 13Q175 1 189 9Q211 1 216 14Q224 14 228 22H192Q187 29 172 25L159 27ZM116 46Q118 38 130 38Q136 29 147 35Q160 30 168 43ZM198 40Q200 31 210 32Q220 23 230 37Z"/>
+      <g fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round">
+        <path d="M12 64Q34 65 45 44Q70 46 95 44Q104 65 128 64L116 74H24ZM24 74V102H116V74"/>
+        <path d="M127 70Q139 60 163 64Q182 66 185 80H124M170 80V102H124"/>
+      </g>
+      <path d="M31 68Q42 62 48 50H92Q99 62 110 68ZM29 78H55V98H29ZM60 78H80V98H60ZM85 78H111V98H85ZM123 84H139V98H123ZM143 84H165V98H143ZM129 75Q152 61 177 75Z"/>
+      <path d="M10 103H230M45 111H113M123 111H186" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="3"/>
+    </g>
+  </g>
+</svg>

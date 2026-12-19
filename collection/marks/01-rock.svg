@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 116" id="color" color="#0074b5" fill="currentColor">
+  <style>
+    svg:target{color:#2c55b8}
+    #solid:target{color:#113377}
+    #brand:target{color:#113377}
+    #brand:target .pine{fill:#8cb449}
+  </style>
+  <title>서낭바위 일대의 소나무와 바위</title>
+  <g id="solid">
+    <g id="brand">
+      <path class="pine" d="M81 43Q90 36 80 28Q70 27 64 18L68 17Q75 25 83 24L90 17H96L86 28Q92 31 89 36Q104 30 112 21L116 22Q111 33 94 37L89 43Z"/>
+      <path class="pine" d="M35 23Q36 15 48 15Q50 7 64 10Q72 0 85 7Q99 5 102 16H70Q64 22 51 21ZM99 24Q101 14 114 16Q119 9 129 15Q143 14 145 24Z"/>
+      <path d="M37 66L55 47L91 43L121 58L101 74L78 79L48 73ZM41 73L76 83L100 78L88 86L93 96L62 96L67 84L45 79Z"/>
+      <path d="M20 102L41 93L57 95L65 91L90 91L102 97L125 102Z"/>
+      <path d="M117 48L151 44L183 56L194 70L131 59ZM127 63L198 75L211 90L116 75ZM110 79L215 95L225 102H135L99 91Z"/>
+      <path d="M10 103H230M23 111H66M85 111H181" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>

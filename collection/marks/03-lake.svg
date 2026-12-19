@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 116" id="color" color="#0074b5" fill="currentColor">
+  <style>
+    svg:target{color:#e0504f}
+    #solid:target{color:#8cb449}
+    #brand:target{color:#113377}
+    #brand:target .hill{fill:#8cb449}
+  </style>
+  <title>화진포와 송지호의 고니</title>
+  <g id="solid">
+    <g id="brand">
+      <path class="hill" d="M9 37Q45 10 88 36Q121 57 147 37Q192 6 231 31L231 38Q198 22 164 41Q120 67 68 41Q43 28 9 45Z"/>
+      <path d="M9 51Q37 35 68 47L94 58Q50 50 24 63Q55 65 69 72Q44 68 9 72ZM231 44Q208 31 180 40L149 56Q188 47 213 56Q185 59 175 64Q200 61 231 68Z"/>
+      <path d="M58 85Q75 90 90 84Q86 75 78 74Q90 70 101 83Q109 83 104 74C91 57 110 52 114 67L109 65C105 58 101 62 107 70Q123 95 90 96Q67 96 58 85Z"/>
+      <path d="M126 81Q135 85 146 80Q141 74 136 73Q146 70 154 79Q163 80 156 72C146 55 163 54 166 66L161 64Q155 59 158 67Q176 90 146 90Q130 89 126 81Z"/>
+      <path d="M12 81H45M24 103H138M124 96H194M185 81H228M84 111H166" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="3"/>
+    </g>
+  </g>
+</svg>

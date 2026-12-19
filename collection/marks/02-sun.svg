@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 116" id="color" color="#0074b5" fill="currentColor">
+  <style>
+    svg:target{color:#e8850f}
+    #solid:target{color:#dc534f}
+    #brand:target{color:#113377}
+    #brand:target .sun{fill:#dc534f}
+    #brand:target .rim{stroke:#dc534f}
+  </style>
+  <title>청간정과 동해의 해돋이</title>
+  <g id="solid">
+    <g id="brand">
+      <g fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round">
+        <path d="M9 32Q35 34 44 11Q73 14 102 11Q111 34 137 32Q132 40 120 42H26Q14 40 9 32Z"/>
+        <path d="M26 42V79H120V42M21 79H125V85H21Z"/>
+        <path class="rim" d="M136 86a39 39 0 0 1 78 0"/>
+      </g>
+      <path d="M29 36Q41 31 47 17Q73 19 99 17Q105 31 117 36Z"/>
+      <path d="M30 45h86v5H30zM32 52h6v25h-6zm22 0h6v25h-6zm32 0h6v25h-6zm22 0h6v25h-6zM65 52h16v7H65z"/>
+      <path d="M25 64h34v4H25zm62 0h34v4H87zM40 70h5v7h-5zm8 0h4v7h-4zm46 0h5v7h-5zm8 0h4v7h-4z"/>
+      <path class="sun" d="M142 82a33.3 33.3 0 0 1 66 0Z"/>
+      <path d="M10 104L28 87H119L140 104Z"/>
+      <path d="M9 104H228M125 87H230M154 95H197M140 112H177M159 25Q169 25 175 33Q179 24 190 22" stroke="currentColor" stroke-linecap="round" stroke-width="3" fill="none"/>
+    </g>
+  </g>
+</svg>
