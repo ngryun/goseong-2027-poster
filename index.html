@@ -224,6 +224,9 @@ h2{font:700 clamp(28px,4.2vw,52px)/1.3 var(--serif);letter-spacing:-.04em}
 /* 4 읽는 법 */
 .read{display:grid;grid-template-columns:minmax(0,.86fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:start}
 .read__poster{position:sticky;top:96px;border:var(--b);border-radius:6px;background:#fff;box-shadow:10px 10px 0 var(--ink)}
+[data-poster="b"] .poster,[data-poster="b"] .read__poster{border:1px solid #c3d6e5;box-shadow:0 3px 5px #1439550b,0 8px 21px #1439550e}
+[data-poster="b"] .poster{transform:none}
+[data-poster="b"] .read__poster img{border-radius:5px}
 .pin{position:absolute;display:grid;place-items:center;width:30px;height:30px;border:2px solid #fff;border-radius:50%;background:var(--ink);color:#fff;font:700 13px/1 var(--sans);translate:-50% -50%;box-shadow:0 4px 10px rgba(16,37,77,.4);transition:transform .2s,background-color .2s}
 .pin.is-on{background:#e0504f;transform:scale(1.35)}
 .notes>li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:18px;padding:22px 0;border-top:var(--b);cursor:default}
@@ -504,14 +507,14 @@ if(new URLSearchParams(location.search).get('poster')==='b') document.documentEl
         </div>
         <div class="poster" id="hero-poster">
           <img data-version="a" src="about/img/poster.jpg" width="1400" height="1979" alt="2027 고성교육 5대 기본방향 A안. 다섯 색의 원이 고성교육 상징 ‘아이’를 둘러싸고, 원마다 고성의 풍경이 그려져 있다.">
-          <img data-version="b" src="output/goseong-2027-B6-18-green-preview.png" width="905" height="1280" alt="2027 고성교육 5대 기본방향 B안. ‘아이’ 두 글자로 그린 얼굴에 연두색 미소가 번지고, 아이는 두 손으로 하트를 안고 있다. 아이를 둘러싼 파란색 풍경 다섯 곳에 각각 다른 색으로 번호와 교육 방향을 적었다.">
+          <img data-version="b" src="output/goseong-2027-B6-19-coast-preview.png" width="905" height="1280" alt="2027 고성교육 5대 기본방향 B안. 하트를 안고 웃는 ‘아이’ 둘레에 파란색으로 그린 다섯 풍경과 교육 방향이 있다. 맨 아래에는 소나무와 동해의 해돋이 사이에 교육지원청 이름이 있다.">
           <a class="hot c1" href="#ch1" style="--ax:50%;--ay:29.2%;--bx:50%;--by:32.1%" aria-label="01 학력, 서낭바위 이야기로"></a>
           <a class="hot c2" href="#ch2" style="--ax:71.2%;--ay:40.1%;--bx:81.65%;--by:45.1%" aria-label="02 진로교육, 청간정 이야기로"></a>
           <a class="hot c3" href="#ch3" style="--ax:63.1%;--ay:57.7%;--bx:70.05%;--by:72.7%" aria-label="03 포용교육, 화진포 이야기로"></a>
           <a class="hot c4" href="#ch4" style="--ax:36.9%;--ay:57.7%;--bx:29.95%;--by:72.7%" aria-label="04 미래교육, 파도 이야기로"></a>
           <a class="hot c5" href="#ch5" style="--ax:28.8%;--ay:40.1%;--bx:18.35%;--by:45.1%" aria-label="05 교육공동체, 왕곡마을 이야기로"></a>
         </div>
-        <noscript><a class="btn btn--line" href="output/goseong-2027-B6-18-green.png">B안 보기</a></noscript>
+        <noscript><a class="btn btn--line" href="output/goseong-2027-B6-19-coast.png">B안 보기</a></noscript>
       </div>
     </div>
 
@@ -829,7 +832,7 @@ if(new URLSearchParams(location.search).get('poster')==='b') document.documentEl
     </div>
     <div class="read" data-version="b">
       <div class="read__poster" data-reveal>
-        <img src="output/goseong-2027-B6-18-green-preview.png" width="905" height="1280" alt="여덟 곳에 설명 번호를 붙인 B안 포스터" loading="lazy">
+        <img src="output/goseong-2027-B6-19-coast-preview.png" width="905" height="1280" alt="여덟 곳에 설명 번호를 붙인 B안 포스터" loading="lazy">
         <span class="pin" data-pin="1" style="left:15%;top:8%">1</span>
         <span class="pin" data-pin="2" style="left:4%;top:18%">2</span>
         <span class="pin" data-pin="3" style="left:96%;top:18%">3</span>
@@ -837,7 +840,7 @@ if(new URLSearchParams(location.search).get('poster')==='b') document.documentEl
         <span class="pin" data-pin="5" style="left:95%;top:44.1%">5</span>
         <span class="pin" data-pin="6" style="left:63.5%;top:55%">6</span>
         <span class="pin" data-pin="7" style="left:12%;top:85.1%">7</span>
-        <span class="pin" data-pin="8" style="left:72%;top:95.5%">8</span>
+        <span class="pin" data-pin="8" style="left:50%;top:90.3%">8</span>
       </div>
       <ol class="notes">
         <li data-note="1" data-reveal><b>1</b><div><h3>제목과 풍경을 잇는 파랑</h3><p>다섯 풍경은 모두 ‘고성교육 5대 기본방향’과 같은 파랑으로 그렸습니다. 흰 바탕 위에 한 색으로 이어 그려 다섯 그림이 한 벌로 보입니다.</p></div></li>
@@ -847,7 +850,7 @@ if(new URLSearchParams(location.search).get('poster')==='b') document.documentEl
         <li data-note="5" data-reveal><b>5</b><div><h3>풍경 아래에 이어지는 약속</h3><p>청간정 옆으로 떠오르는 해 아래에 ‘꿈이 빛나는 진로교육’이 있습니다. 다섯 풍경마다 방향의 이름과 그 약속을 어떻게 지킬지 함께 적었습니다.</p></div></li>
         <li data-note="6" data-reveal><b>6</b><div><h3>하트를 꼭 안은 아이</h3><p>아이의 윤곽은 다섯 풍경과 같은 파랑으로 그렸습니다. 미소와 같은 연두색을 띤 새싹은 아이의 성장을, 두 손으로 꼭 안은 산호색 하트는 아이를 아끼는 마음을 뜻합니다.</p></div></li>
         <li data-note="7" data-reveal><b>7</b><div><h3>장소와 한 줄의 비유</h3><p>미래교육 아래에는 ‘동해의 파도’와 ‘해안을 새로 빚어 가는 파도처럼’이 나란히 이어집니다. 다섯 약속마다 고성의 어느 풍경에서 생각을 얻었는지 읽을 수 있습니다.</p></div></li>
-        <li data-note="8" data-reveal><b>8</b><div><h3>산과 바다 사이의 이름</h3><p>왼쪽에는 산등성이를, 오른쪽에는 수평선 위로 떠오르는 해를 그렸습니다. 두 풍경 사이에 강원특별자치도고성교육지원청의 이름을 놓았습니다.</p></div></li>
+        <li data-note="8" data-reveal><b>8</b><div><h3>소나무와 해돋이 사이의 이름</h3><p>왼쪽에는 겹겹이 이어진 산등성이와 소나무 한 그루를, 오른쪽에는 동해 위로 떠오르는 주황빛 해와 갈매기 두 마리를 그렸습니다. 두 풍경 사이에 강원특별자치도고성교육지원청의 이름을 놓았습니다.</p></div></li>
       </ol>
     </div>
   </div>
@@ -1029,11 +1032,11 @@ if(new URLSearchParams(location.search).get('poster')==='b') document.documentEl
             <button type="button" data-choose="b" aria-pressed="false">B안</button>
           </div>
         </div>
-        <a class="dl__item" data-b-file="output/pdf/goseong-2027-B6-18-green.pdf" data-b-name="2027_고성교육_5대기본방향_포스터_B안_A3.pdf" data-b-size="0.1MB" href="2027_고성교육_5대기본방향_포스터_v14_비전강조_A3.pdf" download="2027_고성교육_5대기본방향_포스터_A3.pdf"><span class="dl__name">A3 PDF<small>사무실 프린터로 뽑을 때</small></span><span class="dl__size">0.4MB</span><span class="dl__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12"/><path d="m7 11 5 5 5-5"/><path d="M5 20h14"/></svg></span></a>
-        <a class="dl__item" data-b-file="output/pdf/goseong-2027-B6-18-green-bleed3mm.pdf" data-b-name="2027_고성교육_5대기본방향_포스터_B안_A3_인쇄용_도련3mm.pdf" data-b-size="0.1MB" href="2027_고성교육_5대기본방향_포스터_v14_비전강조_A3_인쇄용_도련3mm.pdf" download="2027_고성교육_5대기본방향_포스터_A3_인쇄용_도련3mm.pdf"><span class="dl__name">인쇄소용 PDF<small>인쇄소에 맡길 때 (사방 3mm 여유)</small></span><span class="dl__size">0.4MB</span><span class="dl__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12"/><path d="m7 11 5 5 5-5"/><path d="M5 20h14"/></svg></span></a>
-        <a class="dl__item" data-b-file="output/goseong-2027-B6-18-green.png" data-b-name="2027_고성교육_5대기본방향_포스터_B안.png" data-b-size="0.7MB" href="2027_고성교육_5대기본방향_포스터_v14_비전강조.png" download="2027_고성교육_5대기본방향_포스터.png"><span class="dl__name"><span data-version="a">그림 파일 PNG</span><span data-version="b">포스터 PNG</span><small>화면, 게시글, 발표 자료에 넣을 때</small></span><span class="dl__size">1.1MB</span><span class="dl__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12"/><path d="m7 11 5 5 5-5"/><path d="M5 20h14"/></svg></span></a>
+        <a class="dl__item" data-b-file="output/pdf/goseong-2027-B6-19-coast.pdf" data-b-name="2027_고성교육_5대기본방향_포스터_B안_A3.pdf" data-b-size="0.1MB" href="2027_고성교육_5대기본방향_포스터_v14_비전강조_A3.pdf" download="2027_고성교육_5대기본방향_포스터_A3.pdf"><span class="dl__name">A3 PDF<small>사무실 프린터로 뽑을 때</small></span><span class="dl__size">0.4MB</span><span class="dl__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12"/><path d="m7 11 5 5 5-5"/><path d="M5 20h14"/></svg></span></a>
+        <a class="dl__item" data-b-file="output/pdf/goseong-2027-B6-19-coast-bleed3mm.pdf" data-b-name="2027_고성교육_5대기본방향_포스터_B안_A3_인쇄용_도련3mm.pdf" data-b-size="0.1MB" href="2027_고성교육_5대기본방향_포스터_v14_비전강조_A3_인쇄용_도련3mm.pdf" download="2027_고성교육_5대기본방향_포스터_A3_인쇄용_도련3mm.pdf"><span class="dl__name">인쇄소용 PDF<small>인쇄소에 맡길 때 (사방 3mm 여유)</small></span><span class="dl__size">0.4MB</span><span class="dl__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12"/><path d="m7 11 5 5 5-5"/><path d="M5 20h14"/></svg></span></a>
+        <a class="dl__item" data-b-file="output/goseong-2027-B6-19-coast.png" data-b-name="2027_고성교육_5대기본방향_포스터_B안.png" data-b-size="0.7MB" href="2027_고성교육_5대기본방향_포스터_v14_비전강조.png" download="2027_고성교육_5대기본방향_포스터.png"><span class="dl__name"><span data-version="a">그림 파일 PNG</span><span data-version="b">포스터 PNG</span><small>화면, 게시글, 발표 자료에 넣을 때</small></span><span class="dl__size">1.1MB</span><span class="dl__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12"/><path d="m7 11 5 5 5-5"/><path d="M5 20h14"/></svg></span></a>
         <a class="dl__item" data-version="b" href="output/goseong-2027-B6-18-green-symbol.png" download="2027_고성교육_아이_캐릭터_투명.png"><span class="dl__name">캐릭터 투명 PNG<small>‘아이’ 캐릭터만 · 1,440 × 1,560px</small></span><span class="dl__size">0.1MB</span><span class="dl__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12"/><path d="m7 11 5 5 5-5"/><path d="M5 20h14"/></svg></span></a>
-        <a class="dl__item" data-version="b" href="output/goseong-2027-B6-18-green.html" download="2027_고성교육_5대기본방향_포스터_B안.html"><span class="dl__name">포스터 HTML<small>오프라인에서 열거나 문구를 수정할 때</small></span><span class="dl__size">0.1MB</span><span class="dl__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12"/><path d="m7 11 5 5 5-5"/><path d="M5 20h14"/></svg></span></a>
+        <a class="dl__item" data-version="b" href="output/goseong-2027-B6-19-coast.html" download="2027_고성교육_5대기본방향_포스터_B안.html"><span class="dl__name">포스터 HTML<small>오프라인에서 열거나 문구를 수정할 때</small></span><span class="dl__size">0.1MB</span><span class="dl__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12"/><path d="m7 11 5 5 5-5"/><path d="M5 20h14"/></svg></span></a>
       </div>
     </div>
     <button class="btn btn--ghost" type="button" data-share><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3"/><path d="m7 8 5-5 5 5"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg>이 페이지 공유하기</button>
