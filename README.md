@@ -20,6 +20,7 @@ B안 ‘아이’ 캐릭터 내려받기 · [배경 투명 PNG (1,440 × 1,560px
 
 ## 사진과 그림
 
+- [서낭바위 일대의 부채바위와 소나무](https://www.gwgs.go.kr/prog/photodb/10643/view.do?mno=sub01_01&cateNo=50)는 고성군청이 2016년 4월 24일 촬영한 사진으로, [공공누리 제2유형](https://www.kogl.or.kr/info/licenseType2.do)(출처 표시·상업적 이용 금지)입니다.
 - [청간정에서 바라본 해돋이](https://www.gwgs.go.kr/prog/photodb/10673/view.do?mno=sub01_01&cateNo=50)는 고성군청이 2018년 7월 25일 촬영한 사진으로, [공공누리 제2유형](https://www.kogl.or.kr/info/licenseType2.do)(출처 표시·상업적 이용 금지)입니다.
 - 화진포 일대의 [혹고니 사진](https://www.inaturalist.org/observations/2435232)은 © Kim, Hyun-tae, 2004년 1월 3일 촬영, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ko)입니다.
 - [공현진의 파도와 갈매기](https://www.gwgs.go.kr/prog/photodb/12506/view.do?mno=sub01_01&cateNo=30)는 고성군청이 2021년 1월 30일 촬영한 사진으로, [공공누리 제4유형](https://www.kogl.or.kr/info/licenseType4.do)(출처 표시·상업적 이용 금지·변경 금지)입니다.

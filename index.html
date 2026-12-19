@@ -201,19 +201,15 @@ h2{font:700 clamp(28px,4.2vw,52px)/1.3 var(--serif);letter-spacing:-.04em}
 .ch__fig{grid-area:fig;display:grid}
 .ch__photo{grid-area:1/1}
 .ch__photo{position:relative;border:var(--b);border-radius:var(--r);background:var(--ct);box-shadow:10px 10px 0 var(--c);overflow:hidden}
-.ch__photo img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.ch__photo img{width:100%}
 #ch2 .ch__fig{align-self:center}
-#ch2 .ch__photo img{aspect-ratio:auto 1920/1075}
 /* 왼쪽의 해와 물에 비친 빛을 가리지 않도록 그림을 오른쪽에 둔다. */
 #ch2 .ch__node{justify-self:end;margin:0 -10px -16px 0;max-width:25%}
-#ch3 .ch__photo img{aspect-ratio:auto 600/391}
-#ch4 .ch__photo img,#ch5 .ch__photo img{aspect-ratio:auto 3/2}
-#ch3 .ch__node,#ch4 .ch__node,#ch5 .ch__node{max-width:26%}
 .ch__photo--art{display:grid;place-items:center;aspect-ratio:4/3;background:
   radial-gradient(90% 70% at 50% 110%,rgba(255,255,255,.9),rgba(255,255,255,0) 70%),var(--ct)}
 .ch__photo--art img{width:62%;aspect-ratio:1;object-fit:contain;filter:drop-shadow(0 16px 24px rgba(16,37,77,.25))}
-.ch__node{position:relative;grid-area:1/1;align-self:end;justify-self:end;margin:0 -18px -16px 0;width:clamp(96px,13vw,150px);filter:drop-shadow(0 10px 16px rgba(16,37,77,.3));transition:transform .5s cubic-bezier(.2,1.2,.3,1)}
-.ch:nth-of-type(even) .ch__node,.ch .ch__node--left{justify-self:start;margin:0 0 -16px -18px}
+.ch__node{position:relative;grid-area:1/1;align-self:end;justify-self:end;margin:0 -18px -16px 0;width:clamp(96px,13vw,150px);max-width:26%;filter:drop-shadow(0 10px 16px rgba(16,37,77,.3));transition:transform .5s cubic-bezier(.2,1.2,.3,1)}
+.ch:nth-of-type(even) .ch__node{justify-self:start;margin:0 0 -16px -18px}
 .ch__fig:hover .ch__node{transform:scale(1.08) rotate(-3deg)}
 .ch__fig figcaption{margin-top:26px;font-size:13px;line-height:1.6;color:var(--muted)}
 .ch__fig figcaption b{color:var(--ink2)}
@@ -629,10 +625,10 @@ if(new URLSearchParams(location.search).get('poster')==='b') document.documentEl
     </header>
     <figure class="ch__fig" data-reveal style="--d:.1s">
       <!--PHOTO1-->
-      <div class="ch__photo"><img src="about/img/ph_seonang.jpg" alt="서낭바위 일대의 부채바위. 허리가 잘록한 바위 꼭대기에 작은 소나무 한 그루가 자라고, 뒤로 동해가 보인다."></div>
-      <img class="ch__node ch__node--left" src="about/img/node1.png" data-scene="1" alt="포스터 속 서낭바위 그림" loading="lazy">
+      <div class="ch__photo"><img src="about/img/ph_seonang_pine.jpg" width="1920" height="1278" alt="서낭바위 일대의 부채바위. 허리가 잘록한 바위 꼭대기에서 소나무 한 그루가 왼쪽으로 가지를 뻗고, 뒤로 푸른 동해가 보인다." loading="lazy"></div>
+      <img class="ch__node" src="about/img/node1.png" data-scene="1" alt="포스터 속 부채바위의 소나무와 서낭바위 그림" loading="lazy">
       <!--/PHOTO1-->
-      <figcaption><!--CAP1--><b>서낭바위 일대의 부채바위.</b> 잘록한 바위 꼭대기에 소나무 한 그루가 자랍니다. 사진 손명권, ⓒ한국관광콘텐츠랩, 공공누리 제1유형.<!--/CAP1--></figcaption>
+      <figcaption><!--CAP1--><b>서낭바위 일대.</b> 부채바위 꼭대기에 소나무 한 그루가 자랍니다. 사진 고성군청, <a href="https://www.kogl.or.kr/info/licenseType2.do">공공누리 제2유형</a>.<!--/CAP1--></figcaption>
     </figure>
     <div class="ch__body" data-reveal>
       <h4>왜 이 풍경인가</h4>
@@ -1040,6 +1036,7 @@ if(new URLSearchParams(location.search).get('poster')==='b') document.documentEl
       <div class="src__box" data-reveal style="--d:.08s">
         <h3>사진과 그림</h3>
         <ul id="credits">
+          <li><b>부채바위 위의 소나무</b> 고성군청, <a href="https://www.gwgs.go.kr/prog/photodb/10643/view.do?mno=sub01_01&amp;cateNo=50">고성군 미디어홍보관 「송지호 서낭바위」</a>, 2016년 4월 24일. <a href="https://www.gwgs.go.kr/uloads_clone/201604/1920_PDB_201902140324476730.jpg">사진 원본</a> · <a href="https://www.kogl.or.kr/info/licenseType2.do">공공누리 제2유형(출처 표시·상업적 이용 금지)</a></li>
           <li><b>청간정의 해돋이</b> 고성군청, <a href="https://www.gwgs.go.kr/prog/photodb/10673/view.do?mno=sub01_01&amp;cateNo=50">고성군 미디어홍보관 「청간정」</a>, 2018년 7월 25일. <a href="https://www.gwgs.go.kr/uloads_clone/201807/1920_PDB_201902140505263724.JPG">사진 원본</a> · <a href="https://www.kogl.or.kr/info/licenseType2.do">공공누리 제2유형(출처 표시·상업적 이용 금지)</a></li>
           <li><b>화진포 일대의 혹고니</b> © Kim, Hyun-tae, 2004년 1월 3일. <a href="https://www.inaturalist.org/observations/2435232">iNaturalist 관찰 기록</a> · <a href="https://inaturalist-open-data.s3.amazonaws.com/photos/2714519/original.jpg">사진 원본</a> · <a href="https://creativecommons.org/licenses/by/4.0/deed.ko">CC BY 4.0</a></li>
           <li><b>공현진의 파도와 갈매기</b> 고성군청, <a href="https://www.gwgs.go.kr/prog/photodb/12506/view.do?mno=sub01_01&amp;cateNo=30">고성군 미디어홍보관 「공현진 갈매기」 02</a>, 2021년 1월 30일. <a href="https://www.gwgs.go.kr/uloads_clone/202101/1920_PDB_202106150114333471.jpg">사진 원본</a> · <a href="https://www.kogl.or.kr/info/licenseType4.do">공공누리 제4유형(출처 표시·상업적 이용 금지·변경 금지)</a></li>
@@ -1047,7 +1044,6 @@ if(new URLSearchParams(location.search).get('poster')==='b') document.documentEl
           <li><b>〈청간정〉</b> 《금강사군첩》, <a href="https://commons.wikimedia.org/wiki/File:%EA%B9%80%ED%99%8D%EB%8F%84_%EA%B8%88%EA%B0%95%EC%82%AC%EA%B5%B0%EC%B2%A9_-_%EC%B2%AD%EA%B0%84%EC%A0%95.jpg">위키미디어 공용</a>, 퍼블릭 도메인</li>
           <li><b>송지호</b> 한국관광공사, <a href="https://www.kogl.or.kr/recommend/recommendDivView.do?recommendIdx=2397&amp;division=img">「송지호」</a>, 2016, 공공누리 제1유형</li>
           <li><b>서낭바위와 부채바위</b> 고성군 환경과·고성군 문화관광 제공, 강원특별자치도 자연생태과 <a href="https://state.gwd.go.kr/portal/briefing/pressRelease?seq=7052">보도자료 「12월 지질·생태명소」</a>(2025.11.28) 붙임 1 사진, 공공누리 제1유형</li>
-          <li><b>소나무를 인 부채바위</b> 손명권, <a href="https://conlab.visitkorea.or.kr/TAP/#/hubTourSearchPhotoDetail?langDiv=KOR&amp;contentId=bs2VEi">한국관광공사 한국관광콘텐츠랩</a>, 2025, 공공누리 제1유형</li>
           <li><b>왕곡마을의 한옥과 소나무</b> 국가유산청 <a href="https://www.heritage.go.kr/heri/cul/imgHeritage.do?ccimId=7201733&amp;ccbaKdcd=18&amp;ccbaAsno=0002350000000&amp;ccbaCtcd=32">국가유산포털 「고성 왕곡마을」</a>, 2022년 9월 19일 촬영. <a href="https://www.heritage.go.kr/unisearch/images/imp_folklore_material/2023030713181100.jpg">사진 원본</a> · <a href="https://www.kogl.or.kr/info/licenseType1.do">공공누리 제1유형(출처 표시)</a></li>
           <!--CREDITS-->
         </ul>
