@@ -20,6 +20,30 @@ B안 ‘아이’ 캐릭터 내려받기 · [배경 투명 PNG (1,440 × 1,560px
 | A안 | [A3 PDF](2027_고성교육_5대기본방향_포스터_v14_비전강조_A3.pdf) | [인쇄소용 PDF](2027_고성교육_5대기본방향_포스터_v14_비전강조_A3_인쇄용_도련3mm.pdf) | [PNG](2027_고성교육_5대기본방향_포스터_v14_비전강조.png) |
 | B안 | [A3 PDF](output/pdf/goseong-2027-B6-20-coast.pdf) | [인쇄소용 PDF](output/pdf/goseong-2027-B6-20-coast-bleed3mm.pdf) | [PNG](output/goseong-2027-B6-20-coast.png) |
 
+## 포스터 시안 둘러보기
+
+[시안 갤러리](gallery.html)에서 B6-5와 B6-4를 비교할 수 있습니다. B6-5는 다섯 방향의 제목 위 문구를 모두 ‘배움이 단단한’과 같은 굵기와 크기(20px), 짙은 파랑(#075581)으로 통일했습니다. 제목과 본문 위치는 그대로 유지했습니다.
+
+아래에서 A1과 A2의 고성교육 BI 배치, B3와 B4의 지표 색상, B1과 B2의 다섯 색, 이전 단색 및 컬러 시안도 펼쳐 볼 수 있습니다. 포스터를 누르면 확대되고, 방향키로 넘기거나 Esc로 닫을 수 있습니다.
+
+- [B6-5 다섯 방향의 문구 강조 A3 PDF](output/pdf/goseong-2027-B6-5.pdf) · [고해상도 PNG](output/goseong-2027-B6-5.png) · [미리보기](output/goseong-2027-B6-5-preview.png) · [다섯 문구 확대](output/goseong-2027-B6-5-detail.png)
+- [B6-4 배움이 단단한 학력 A3 PDF](output/pdf/goseong-2027-B6-4.pdf) · [고해상도 PNG](output/goseong-2027-B6-4.png) · [미리보기](output/goseong-2027-B6-4-preview.png) · [문구 수정 전후](output/goseong-2027-B6-4-detail.png)
+- [B6-3 옅은 반원 A3 PDF](output/pdf/goseong-2027-B6-3.pdf) · [고해상도 PNG](output/goseong-2027-B6-3.png) · [미리보기](output/goseong-2027-B6-3-preview.png) · [반원 수정 전후](output/goseong-2027-B6-3-detail.png)
+- [B6-2 하단 수정안 A3 PDF](output/pdf/goseong-2027-B6-2.pdf) · [고해상도 PNG](output/goseong-2027-B6-2.png) · [미리보기](output/goseong-2027-B6-2-preview.png) · [하단 확대](output/goseong-2027-B6-2-footer.png)
+- [B6 비전과 다섯 풍경 A3 PDF](output/pdf/goseong-2027-B6.pdf) · [고해상도 PNG](output/goseong-2027-B6.png) · [미리보기](output/goseong-2027-B6-preview.png) · [B5와 나란히 보기](output/goseong-2027-B5-B6-preview.png)
+- [v14 원안과 B5 단색안 비교 A3 가로 PDF](output/pdf/goseong-2027-v14-B5.pdf) · [나란히 보기](output/goseong-2027-v14-B5-preview.png) · [고해상도 비교 PNG](output/goseong-2027-v14-B5.png)
+- [B5 단색 포스터와 지표 BI A3 PDF](output/pdf/goseong-2027-B5.pdf) · [고해상도 PNG](output/goseong-2027-B5.png) · [미리보기](output/goseong-2027-B5-preview.png)
+- [B3 · B4 나란히 보기](output/goseong-2027-B3-B4-preview.png)
+- [B3 풍경에 두 가지 색 A3 PDF](output/pdf/goseong-2027-B3.pdf) · [고해상도 PNG](output/goseong-2027-B3.png) · [미리보기](output/goseong-2027-B3-preview.png)
+- [B4 한 풍경에 한 색 A3 PDF](output/pdf/goseong-2027-B4.pdf) · [고해상도 PNG](output/goseong-2027-B4.png) · [미리보기](output/goseong-2027-B4-preview.png)
+- [A1 고성교육 및 지표 BI 적용 포스터 A3 PDF](output/pdf/goseong-2027-A1-BI.pdf) · [고해상도 PNG](output/goseong-2027-A1-BI.png) · [미리보기](output/goseong-2027-A1-BI-preview.png)
+- [B1 · B2 A3 검토용 PDF](output/pdf/goseong-2027-B.pdf) · [나란히 보기](output/goseong-2027-B-preview.png) · [B1 PNG](output/goseong-2027-B-1.png) · [B2 PNG](output/goseong-2027-B-2.png)
+- [단색 시안 3종 A3 검토용 PDF](output/pdf/goseong-2027-blue.pdf) · [한눈에 보기](output/goseong-2027-blue.png)
+- [이전 컬러 시안 6종과 원본을 담은 A3 검토용 PDF](output/pdf/goseong-2027.pdf)
+- [풍경 SVG](collection/marks/) · [컬러 삽화와 생성 프롬프트](collection/art/prompts.md)
+
+다섯 방향의 공통 문구는 `collection/posters.js`에 있습니다. 단색 시안과 A1~A2, B1~B6의 구성과 서식은 `collection/blue.js`와 `collection/blue.css`에서 수정합니다. 다섯 풍경 SVG의 기본색은 파랑입니다. 파일 경로 끝에 `#color`를 붙이면 방향별 다섯 색, `#brand`는 B3, `#solid`는 B4의 색으로 바뀝니다. ‘아이’는 원래 색상을 유지했습니다. 컬러 시안 03은 아래 공공 사진을 사용하고 01, 02, 04, 05, 06은 새로 그린 삽화입니다.
+
 ## 사진과 그림
 
 - [서낭바위 일대의 부채바위와 소나무](https://www.gwgs.go.kr/prog/photodb/10643/view.do?mno=sub01_01&cateNo=50)는 고성군청이 2016년 4월 24일 촬영한 사진으로, [공공누리 제2유형](https://www.kogl.or.kr/info/licenseType2.do)(출처 표시·상업적 이용 금지)입니다.

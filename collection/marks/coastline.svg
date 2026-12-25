@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 124" fill="#0074b5">
+  <title>고성의 산과 동해의 일출</title>
+  <g fill="none" stroke="#0074b5" stroke-linecap="round">
+    <path d="M0 65H282M718 65H1000" stroke-width="1.8"/>
+    <path d="M55 75H139M157 75H235M770 75H905M937 75H1000M796 84H856M0 85H88" stroke-width="1.6"/>
+    <path d="M796 60a34 34 0 0 1 68 0" stroke-width="2.4"/>
+    <path d="M876 16q10 -2 17 7 6 -12 21 -13M907 34q8 -2 14 4 6 -9 16 -9" stroke-width="2.8"/>
+  </g>
+  <path d="M802 60a28 28 0 0 1 56 0Z"/>
+  <path d="M0 26Q49 42 83 30C104 23 131 40 155 38S196 57 253 64H0Z" opacity=".14"/>
+  <path d="M0 13C40 18 59 46 93 44S143 60 179 64H0Z" opacity=".42"/>
+  <path d="M0 34Q36 36 59 49T116 64H0Z"/>
+  <path d="M1000 36C961 35 948 54 916 53L870 64H1000Z" opacity=".34"/>
+  <path d="M1000 47Q977 45 949 55T906 64H1000Z"/>
+  <path d="M0 93Q119 89 206 105C306 124 453 98 562 97S789 129 1000 81V124H0Z" opacity=".13"/>
+  <path d="M0 97C191 133 292 95 445 109S676 127 822 109Q917 96 1000 109V124H0Z" opacity=".34"/>
+  <path d="M0 117Q69 105 199 117T459 118C626 103 796 143 1000 102V124H0Z"/>
+</svg>

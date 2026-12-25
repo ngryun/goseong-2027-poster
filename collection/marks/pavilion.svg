@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 120" fill="#0074b5">
+  <title>바다 위 청간정</title>
+  <!-- 용마루에서 추녀 끝까지 이어지는 이중선 -->
+  <g fill="none" stroke="#0074b5" stroke-width="3" stroke-linejoin="round">
+    <path d="M82 34Q119 39 132 8Q180 12 228 8Q241 39 278 34Q273 44 254 48H106Q87 44 82 34Z"/>
+    <path d="M105 48V91M255 48V91M99 91H261V98H99ZM91 98H269"/>
+  </g>
+  <path d="M103 39Q124 36 135 14Q180 17 225 14Q236 36 257 39L251 43H109Z"/>
+  <path d="M109 51h142v5H109zM112 58h7v30h-7zm32 0h7v30h-7zm65 0h7v30h-7zm32 0h7v30h-7z"/>
+  <path d="M121 59h21v4h-21zm97 0h21v4h-21zm-55-1h34v10h-34z"/>
+  <path d="M104 74h46v3h-46zm106 0h46v3h-46zM120 80h5v8h-5zm8 0h5v8h-5zm8 0h5v8h-5zm83 0h5v8h-5zm8 0h5v8h-5zm8 0h5v8h-5z"/>
+  <path d="M152 87h56v4h-56zM158 81h44v3h-44z"/>
+  <g fill="none" stroke="#0074b5" stroke-width="3" stroke-linecap="round">
+    <path d="M8 98H98M262 98H352M46 106H146M214 106H314M143 114H217"/>
+    <path d="M20 65Q33 64 40 74Q44 63 57 61M61 52Q69 51 75 58Q78 50 87 49"/>
+    <path d="M277 98a29 29 0 0 1 58 0"/>
+  </g>
+  <path d="M283 93a23.5 23.5 0 0 1 46 0Z"/>
+</svg>

@@ -1,0 +1,191 @@
+@font-face{font-family:Body;src:url("../about/fonts/Pretendard-Regular.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Body;src:url("../about/fonts/Pretendard-Bold.woff2") format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:Book;src:url("../about/fonts/NotoSerifKR-Bold.woff2") format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:Power;src:url("../assets/fonts/power.ttf") format("truetype");font-weight:400;font-display:swap}
+
+/* A3 (297 × 420 mm). All designs use the same 1000-unit page width. */
+.paper-frame{display:block;width:100%;aspect-ratio:297/420;overflow:hidden;position:relative;background:white}
+.sheet{
+  --blue:#164fb1;--black:#102848;--green:#236028;--serif:Book,serif;--display:Power,Body,sans-serif;
+  position:absolute;inset:0 auto auto 0;width:1000px;height:1414.141414px;overflow:hidden;
+  transform-origin:0 0;transform:scale(var(--scale,1));color:var(--black);background:#fff;
+  font:400 20px/1.4 Body,sans-serif;letter-spacing:-.035em;word-break:keep-all;
+  font-synthesis:none;text-align:left;isolation:isolate;
+}
+.sheet *{box-sizing:border-box;margin:0;padding:0}
+.sheet img,.sheet svg{display:block}
+.sheet .art,.sheet.original img{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+.sheet .sign{position:absolute;bottom:0;width:100%;height:91px;display:flex;justify-content:space-between;align-items:center;padding:0 49px;background:#fff;color:#0d254f}
+.sheet .sign>img{width:160px}
+.sheet .sign div{display:flex;align-items:center;font:400 21px/1 var(--display);letter-spacing:-.025em}
+.sheet .sign div img{width:93px;height:42px;object-fit:contain;object-position:left center;padding-right:16px;border-right:1px solid #9fadc0;margin-right:15px}
+.sheet .n1{--tone:#164eaa;--pop:#8ec9ff}
+.sheet .n2{--tone:#ab4702;--pop:#ffcb6a}
+.sheet .n3{--tone:#ac2953;--pop:#ffa0b4}
+.sheet .n4{--tone:#006573;--pop:#6de9f5}
+.sheet .n5{--tone:#236124;--pop:#bce580}
+.sheet h2{font:400 74px/1.1 var(--display);letter-spacing:-.045em}
+.sheet h2 span{color:var(--blue)}
+.sheet .eyebrow,.sheet .aims,.sheet .aims div,.sheet .line,.sheet .place{display:flex;align-items:center}
+.sheet .eyebrow{font-size:20px;letter-spacing:-.02em;font-weight:700;gap:14px}
+.sheet .eyebrow b{font-size:26px;letter-spacing:.025em;line-height:1}
+.sheet .aims{font-size:24px;letter-spacing:-.045em;font-weight:700;gap:45px;justify-content:center}
+.sheet .aims b{margin-right:12px;font-size:16px;color:var(--blue);letter-spacing:.08em}
+.sheet i{font:400 25px/1 var(--display);color:var(--tone);letter-spacing:0}
+.sheet .topic small{display:block;font-size:20px;font-weight:700;letter-spacing:-.03em}
+.sheet .topic strong{display:block;font:400 37px/1 var(--display);color:var(--tone);letter-spacing:-.04em}
+.sheet .place{font-size:17px;letter-spacing:-.025em;line-height:1.25;gap:11px}
+.sheet .place b{color:var(--tone)}
+.sheet .place span{color:#465466}
+.sheet .line .topic{display:flex;align-items:baseline;gap:10px}
+.sheet .line i{margin-right:15px}
+.sheet .field p{line-height:1.45;text-wrap:balance}
+:is(.paper,.islands) header{display:flex;flex-direction:column;align-items:center;height:222px;justify-content:center;gap:16px}
+:is(.paper,.islands) .eyebrow{color:#415572}
+:is(.paper,.islands) .eyebrow b{color:var(--blue)}
+:is(.paper,.islands) .eyebrow:after,:is(.paper,.islands) .eyebrow:before{content:"";width:74px;height:1px;background:#9ab1c5}
+:is(.paper,.islands) .aims div+div{border-left:1px solid #afbfcd;padding-left:28px}
+:is(.paper,.islands) .aims{gap:28px}
+
+/* 겹겹이 펼친 풍경 */
+.paper .cutouts{position:relative;height:1101px}
+.paper .field{display:flex;align-items:center;height:20%;padding:0 39px 0 460px}
+.paper .directions{height:100%}
+.paper .copy{width:100%}
+.paper .topic small{font-size:22px;color:var(--tone)}
+.paper .topic strong{font-size:42px}
+.paper .line i{font-size:24px;padding-right:13px;border-right:1.5px solid currentColor}
+.paper .field p{font-size:21px;line-height:1.39;margin:11px 0;color:#182435}
+.paper .place span{color:#354151}
+.paper .n1,.paper .n2{padding-top:8px}
+
+/* 아이 곁의 다섯 풍경 */
+.islands .walk{height:1101px;position:relative}
+.islands .walk svg{position:absolute;inset:0}
+.islands .field{position:absolute;width:300px;text-align:center}
+.islands .n1{left:350px;top:1px}
+.islands .n2{right:26px;top:204px}
+.islands .n3{right:144px;top:654px}
+.islands .n4{left:144px;top:654px}
+.islands .n5{left:26px;top:204px}
+.islands .kids{position:absolute;width:244px;top:459px;left:378px}
+.islands .insignia{position:absolute;width:104px;left:61px;top:-49px;z-index:1}
+.islands .spot{height:188px;width:222px;position:relative;overflow:hidden;margin:auto}
+.islands .spot img{position:absolute;max-width:none}
+.islands .spot1 img{top:-30px;left:-3px;width:706px}
+.islands .spot1{height:205px}
+.islands .spot2 img{top:-42px;left:-233px;width:710px}
+.islands .spot3 img{top:-46px;right:0;width:660px}
+.islands .spot4 img{top:-262px;left:0;width:714px}
+.islands .spot5 img{top:-210px;left:-195px;width:624px}
+.islands .spot6 img{top:-254px;right:0;width:680px}
+.islands .line{justify-content:center;margin:11px auto 10px}
+.islands .line i{font-size:18px;margin-right:8px}
+.islands .line .topic{gap:7px;align-items:center}
+.islands .topic small{font-size:17px}
+.islands .topic strong{font-size:31px}
+.islands .n5 .topic strong{font-size:28px}
+.islands .field p{font-size:18px;line-height:1.45;letter-spacing:-.035em;text-wrap:balance}
+.islands .place{flex-direction:column;gap:3px;margin-top:13px;font-size:16.5px}
+.islands .place b{font-size:17px}
+.islands .sign{border-top:1px solid #c8d5dd}
+
+/* 한 폭의 해안선 */
+.coast{background:#fff9e9;--black:#102e3c}
+.coast header{height:188px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:17px}
+.coast .eyebrow{letter-spacing:.025em}
+.coast .eyebrow b{color:#b53610;font:700 25px/1 var(--serif)}
+.coast h2{font-size:78px}
+.coast h2 span{color:#c94112}
+.coast .panorama{width:100%;height:500px}
+.coast .aims{height:84px;background:#123a38;color:#fffceb;font:700 24px var(--serif);gap:56px}
+.coast .aims b{color:#ffbe76;font:700 17px Body,sans-serif}
+.coast .directions{padding:15px 53px 0}
+.coast .field{display:grid;align-items:center;grid-template-columns:75px 217px 1fr;height:107px}
+.coast .field+.field{border-top:1px solid #c5c3a7}
+.coast i{font:700 36px/1 var(--serif);letter-spacing:-.045em}
+.coast .topic small{font-size:18px;margin-bottom:5px}
+.coast .topic strong{font-size:36px}
+.coast .field p{font-size:19.5px;line-height:1.37;letter-spacing:-.035em}
+.coast .place{margin-top:6px;font-size:16px}
+.coast .sign{background:transparent;border-top:2px solid #163933;height:81px}
+
+/* 관동의 아침 */
+.ink{--black:#202e32;--seal:#973416}
+.ink .art{height:100%}
+.ink header{padding:57px 0 0 66px}
+.ink .eyebrow{font:700 21px var(--serif);gap:16px}
+.ink .eyebrow b{background:var(--seal);color:#fff5e4;padding:7px 12px;font:700 22px/1 var(--serif);letter-spacing:.04em}
+.ink h2{font:700 67px/1.32 var(--serif);letter-spacing:-.065em;margin:11px 0 22px}
+.ink h2 span{color:#21435a}
+.ink .aims{align-items:flex-start;flex-direction:column;gap:4px;font:700 25px/1.45 var(--serif)}
+.ink .aims b{color:var(--seal);margin-right:18px;font:700 17px Body,sans-serif}
+.ink .directions{position:absolute;left:66px;top:309px}
+.ink .field{width:467px;height:174px}
+.ink .line .topic{gap:13px}
+.ink .line i{color:var(--seal);font:700 23px/1 var(--serif)}
+.ink .topic small{font:700 21px var(--serif)}
+.ink .topic strong{font:700 38px/1.2 var(--serif);color:#193748}
+.ink .field p{font:400 19.5px/1.47 Body,sans-serif;letter-spacing:-.035em;margin:11px 0}
+.ink .place{font-size:16.5px;gap:11px}
+.ink .place b{color:var(--seal)}
+.ink .place span{color:#40433c}
+.ink .sign{background:#fff7e8;height:87px}
+
+/* 고성의 다섯 얼굴 */
+.photos{--black:#132543;background:#f5f6ef}
+.photos .directions{display:grid;grid-template-columns:repeat(3,292px);grid-auto-rows:585px;gap:40px 23px;padding:45px 39px 0}
+.photos header{color:#132d93;padding:3px 0 0 5px}
+.photos .date{font:400 34px/1 var(--display);letter-spacing:.02em}
+.photos h2{font-size:73px;margin-top:26px;line-height:1.07;letter-spacing:-.055em}
+.photos h2 span{display:block;color:inherit}
+.photos header p{font-size:22px;line-height:1.35;font-weight:700;margin:18px 0 31px}
+.photos .aims{display:block;border-top:2px solid #132d93;padding-top:15px}
+.photos .aims div{display:block;font-size:20px;line-height:1.25;letter-spacing:-.04em;margin-bottom:17px}
+.photos .aims b{color:#566077;display:block;margin-bottom:6px;font-size:15px}
+.photos .landmark{position:relative;width:100%;height:371px;isolation:isolate;background:var(--tone)}
+.photos .landmark:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 29%,#06132711 44%,#02162dcd 78%,#011121 106%);z-index:-1}
+.photos .scene{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.photos .n1 .scene{object-position:39% center}
+.photos .n1 .landmark{clip-path:polygon(0 19%,29% 6%,70% 0,91% 9%,100% 32%,100% 100%,0 100%)}
+.photos .n2 .landmark{border-radius:50% 50% 0 0 / 39% 39% 0 0;overflow:hidden}
+.photos .n3 .landmark{border-radius:50% / 33%;overflow:hidden}
+.photos .n3 .topic{padding-bottom:18px}
+.photos .n4 .landmark{clip-path:path('M0 121C38 35 102 -12 197 8C164 13 153 40 174 57C206 85 261 27 292 22V371H0Z')}
+.photos .n4 .scene{object-position:56% center}
+.photos .n5 .landmark{clip-path:polygon(0 23%,50% 0,100% 23%,100% 100%,0 100%)}
+.photos .topic{position:absolute;inset:auto 0 30px;color:white;text-align:center}
+.photos .topic small{color:var(--pop);font-size:21px}
+.photos .topic strong{color:white;font-size:44px;margin-top:7px}
+.photos .caption{margin:25px 0 18px;display:flex;align-items:center;gap:13px}
+.photos i{font-size:37px;line-height:1}
+.photos .place{display:block;font-size:16px;line-height:1.35}
+.photos .place b{display:block;font-size:18px;letter-spacing:-.025em}
+.photos .field p{font-size:20px;line-height:1.47;letter-spacing:-.032em;text-wrap:pretty}
+.photos .credits{position:absolute;bottom:108px;width:100%;text-align:center;font-size:13px;color:#404c5f;letter-spacing:-.018em}
+.photos .sign{background:transparent;border-top:2px solid #132d93}
+
+/* 동해의 별자리 */
+.night{color:#fffcec;background:#040b23}
+.night .art{height:1326px}
+.night header{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:17px;height:235px}
+.night .eyebrow{letter-spacing:.045em;font-size:19px;color:#ffe3a0}
+.night .eyebrow b{font:700 24px/1 var(--serif)}
+.night h2{font:700 74px/1.3 var(--serif);letter-spacing:-.055em}
+.night h2 span{color:#ffe3a0}
+.night .aims{font-weight:400;font-size:23px}
+.night .aims b{color:#ffe3a0}
+.night .sky{position:absolute;inset:0;z-index:-1}
+.night .spark{fill:var(--pop);filter:drop-shadow(0 0 8px var(--pop))}
+.night .field{position:absolute;width:392px;left:52px}
+.night .field:nth-child(even){left:556px}
+.night .field:nth-child(odd){text-align:right}
+.night .field:nth-child(odd) :is(.line,.place){justify-content:flex-end}
+.night .n1{top:252px}.night .n2{top:400px}.night .n3{top:548px}.night .n4{top:696px}.night .n5{top:844px}
+.night .line{align-items:baseline}
+.night .line i,.night .topic strong,.night .place b{color:var(--pop)}
+.night .line i{font:700 23px/1 var(--serif)}
+.night .topic strong{font:700 37px/1.3 var(--serif)}
+.night .field p{font-size:19.8px;line-height:1.45;margin:10px 0;color:#f0f4ff}
+.night .place{font-size:16px}
+.night .place span{color:#ccd6f1}
