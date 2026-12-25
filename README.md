@@ -20,6 +20,13 @@ B안 ‘아이’ 캐릭터 내려받기 · [배경 투명 PNG (1,440 × 1,560px
 | A안 | [A3 PDF](2027_고성교육_5대기본방향_포스터_v15_아이강조_A3.pdf) | [인쇄소용 PDF](2027_고성교육_5대기본방향_포스터_v15_아이강조_A3_인쇄용_도련3mm.pdf) | [PNG](2027_고성교육_5대기본방향_포스터_v15_아이강조.png) |
 | B안 | [A3 PDF](output/pdf/goseong-2027-B6-20-coast.pdf) | [인쇄소용 PDF](output/pdf/goseong-2027-B6-20-coast-bleed3mm.pdf) | [PNG](output/goseong-2027-B6-20-coast.png) |
 
+## 책자 본문용 그림
+
+2027 주요업무계획 책자의 ‘고성교육 기본 방향’ 쪽에 넣는 그림입니다(가로 152 × 세로 186mm). 쪽 제목은 책자의 공통 양식이 맡으므로 포스터의 제목과 기관 이름을 뺐습니다. B안의 짜임과 선 그림에 A안의 다섯 색을 입혔고, 풍경 아래에 방향의 이름과 설명, 장소와 비유를 한 묶음으로 적었습니다. 소개 페이지의 [책자에 넣을 때](https://ngryun.github.io/goseong-2027-poster/#booklet)에서도 볼 수 있습니다.
+
+- [본문용 PDF](output/pdf/goseong-2027-A-insert-v3.pdf) · [600dpi PNG](output/goseong-2027-A-insert-v3.png) · [배치 예시](output/goseong-2027-A-insert-v3-placement.png) · [HTML 소스](output/goseong-2027-A-insert-v3.html)
+- 처음 만든 카드형(A안의 원과 설명 카드): [PDF](output/pdf/goseong-2027-A-insert.pdf) · [PNG](output/goseong-2027-A-insert.png) · [HTML 소스](output/goseong-2027-A-insert.html)
+
 ## 포스터 시안 둘러보기
 
 [시안 갤러리](gallery.html)에서 B6-5와 B6-4를 비교할 수 있습니다. B6-5는 다섯 방향의 제목 위 문구를 모두 ‘배움이 단단한’과 같은 굵기와 크기(20px), 짙은 파랑(#075581)으로 통일했습니다. 제목과 본문 위치는 그대로 유지했습니다.
