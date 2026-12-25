@@ -2,13 +2,13 @@
 
 2027 고성교육 5대 기본방향과 고성의 다섯 풍경을 소개하는 페이지입니다. 첫 화면의 포스터 위나 내려받기 영역에서 시안을 선택하면 그림과 해설, 내려받는 파일이 함께 바뀝니다.
 
-- [A안 보기](https://ngryun.github.io/goseong-2027-poster/) · 다섯 색의 원에 풍경을 담고, 한가운데에 고성교육 상징 ‘아이’를 테두리 없이 크게 놓았습니다. 처음 열면 이 안이 보입니다(v15). 가운데에 고리가 있던 v14는 [시안 갤러리](https://ngryun.github.io/goseong-2027-poster/gallery.html)에 원안으로 남아 있습니다.
-- [B안 보기](https://ngryun.github.io/goseong-2027-poster/?poster=b) · 하트를 안은 ‘아이’를 다섯 풍경 한가운데에 놓았습니다. 고성교육 슬로건의 ‘희망’ 아래 연두색 곡선이 아이의 미소가 됩니다. 하단에는 소나무와 동해의 해돋이 사이에 교육지원청 이름을 넣었습니다. 지표 글씨를 키운 판입니다(B6-20 Coast).
+- [A안 보기](https://ngryun.github.io/goseong-2027-poster/) · 다섯 색의 원에 풍경을 담고, 한가운데에 고성교육 상징 ‘아이’를 테두리 없이 크게 놓았습니다. 처음 열면 이 안이 보입니다(v17). 원 안 풍경에 옅은 해와 먼 산, 바다를 겹치고 비전·지표 표지를 남색 테두리로 바꾸었으며, 아래쪽 다섯 카드는 위쪽 색 띠를 걷어 내고 글자 굵기와 여백을 다듬은 판입니다. 가운데에 고리가 있던 v14는 [시안 갤러리](https://ngryun.github.io/goseong-2027-poster/gallery.html)에 원안으로 남아 있습니다.
+- [B안 보기](https://ngryun.github.io/goseong-2027-poster/?poster=b) · 하트를 안은 ‘아이’를 다섯 풍경 한가운데에 놓았습니다. 고성교육 슬로건의 ‘희망’ 아래 연두색 곡선이 아이의 미소가 됩니다. 하단에는 소나무와 동해의 해돋이 사이에 교육지원청 이름을 넣었습니다. 반원 속 선 그림 뒤에 옅은 하늘과 먼 산, 바다를 겹치고 번호와 이름을 방향마다 다른 색으로 적은 판입니다(B6-21 Coast).
 
 ## 포스터 내려받기
 
-- [A안 포스터 HTML 열기](https://ngryun.github.io/goseong-2027-poster/output/goseong-2027-A-v15.html) · [A안 HTML 소스](output/goseong-2027-A-v15.html)
-- [B안 포스터 HTML 열기](https://ngryun.github.io/goseong-2027-poster/output/goseong-2027-B6-20-coast.html) · [B안 HTML 소스](output/goseong-2027-B6-20-coast.html)
+- [A안 포스터 HTML 열기](https://ngryun.github.io/goseong-2027-poster/output/goseong-2027-A-v17.html) · [A안 HTML 소스](output/goseong-2027-A-v17.html)
+- [B안 포스터 HTML 열기](https://ngryun.github.io/goseong-2027-poster/output/goseong-2027-B6-21-coast.html) · [B안 HTML 소스](output/goseong-2027-B6-21-coast.html)
 - [소개 페이지 HTML 소스](index.html)
 
 두 포스터 모두 그림과 글꼴을 HTML 한 파일에 담았습니다. 인터넷 연결 없이 열거나 A3 한 장으로 인쇄할 수 있습니다. 문구를 바꾸려면 텍스트 편집기로 `<main>` 안의 내용을 수정하세요. A안 하단의 각 설명은 `<text>` 요소에 한 줄씩 담겨 있습니다. 문구를 바꾼 뒤에는 인쇄 미리보기에서 글자가 겹치지 않는지 확인하세요.
@@ -17,14 +17,14 @@ B안 ‘아이’ 캐릭터 내려받기 · [배경 투명 PNG (1,440 × 1,560px
 
 | 시안 | 사무실 출력 | 인쇄소용 PDF (사방 도련 3mm) | 고해상도 이미지 |
 | --- | --- | --- | --- |
-| A안 | [A3 PDF](2027_고성교육_5대기본방향_포스터_v15_아이강조_A3.pdf) | [인쇄소용 PDF](2027_고성교육_5대기본방향_포스터_v15_아이강조_A3_인쇄용_도련3mm.pdf) | [PNG](2027_고성교육_5대기본방향_포스터_v15_아이강조.png) |
-| B안 | [A3 PDF](output/pdf/goseong-2027-B6-20-coast.pdf) | [인쇄소용 PDF](output/pdf/goseong-2027-B6-20-coast-bleed3mm.pdf) | [PNG](output/goseong-2027-B6-20-coast.png) |
+| A안 | [A3 PDF](2027_고성교육_5대기본방향_포스터_v17_그림다듬기_A3.pdf) | [인쇄소용 PDF](2027_고성교육_5대기본방향_포스터_v17_그림다듬기_A3_인쇄용_도련3mm.pdf) | [PNG](2027_고성교육_5대기본방향_포스터_v17_그림다듬기.png) |
+| B안 | [A3 PDF](output/pdf/goseong-2027-B6-21-coast.pdf) | [인쇄소용 PDF](output/pdf/goseong-2027-B6-21-coast-bleed3mm.pdf) | [PNG](output/goseong-2027-B6-21-coast.png) |
 
 ## 책자 본문용 그림
 
-2027 주요업무계획 책자의 ‘고성교육 기본 방향’ 쪽에 넣는 그림입니다(가로 152 × 세로 186mm). 쪽 제목은 책자의 공통 양식이 맡으므로 포스터의 제목과 기관 이름을 뺐습니다. B안의 짜임과 선 그림에 A안의 다섯 색을 입혔고, 풍경 아래에 방향의 이름과 설명, 장소와 비유를 한 묶음으로 적었습니다. 소개 페이지의 [책자에 넣을 때](https://ngryun.github.io/goseong-2027-poster/#booklet)에서도 볼 수 있습니다.
+2027 주요업무계획 책자의 ‘고성교육 기본 방향’ 쪽에 넣는 그림입니다(가로 152 × 세로 186mm). 쪽 제목은 책자의 공통 양식이 맡으므로 포스터의 제목과 기관 이름을 뺐습니다. B안의 짜임과 선 그림에 A안의 다섯 색을 입혔고, 풍경 아래에 방향의 이름과 설명, 장소와 비유를 한 묶음으로 적었습니다. 선 그림 뒤에는 같은 색을 옅게 풀어 하늘과 해, 먼 산과 바다를 겹쳤습니다(v4). 소개 페이지의 [책자에 넣을 때](https://ngryun.github.io/goseong-2027-poster/#booklet)에서도 볼 수 있습니다.
 
-- [본문용 PDF](output/pdf/goseong-2027-A-insert-v3.pdf) · [600dpi PNG](output/goseong-2027-A-insert-v3.png) · [배치 예시](output/goseong-2027-A-insert-v3-placement.png) · [HTML 소스](output/goseong-2027-A-insert-v3.html)
+- [본문용 PDF](output/pdf/goseong-2027-A-insert-v4.pdf) · [600dpi PNG](output/goseong-2027-A-insert-v4.png) · [배치 예시](output/goseong-2027-A-insert-v4-placement.png) · [HTML 소스](output/goseong-2027-A-insert-v4.html)
 - 처음 만든 카드형(A안의 원과 설명 카드): [PDF](output/pdf/goseong-2027-A-insert.pdf) · [PNG](output/goseong-2027-A-insert.png) · [HTML 소스](output/goseong-2027-A-insert.html)
 
 ## 포스터 시안 둘러보기
