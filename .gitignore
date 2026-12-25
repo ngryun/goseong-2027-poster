@@ -1,0 +1,43 @@
+# 운영체제·편집기가 만드는 파일
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+
+# 이 컴퓨터에서만 쓰는 설정과 임시 파일
+.claude/
+__pycache__/
+*.tmp
+
+# 전달용 압축 파일과 이미지 생성 과정 자료
+output/*.zip
+output/imagegen/
+
+# 채택하지 않은 중간 시안
+# output/ 전체를 무시하지 않으므로 새 시안(B6-21 등)은 git status에 그대로 나타난다.
+output/goseong-2027-A1.png
+output/goseong-2027-A1-preview.png
+output/pdf/goseong-2027-A1.pdf
+output/goseong-2027-B6-[7-9]*
+output/goseong-2027-B6-1[0-3]*
+output/goseong-2027-B6-1[56]*
+output/goseong-2027-B6-18*
+!output/goseong-2027-B6-18-green*
+output/goseong-2027-B6-19-ridge*
+output/pdf/goseong-2027-B6-[7-9]*
+output/pdf/goseong-2027-B6-1[0-3]*
+output/pdf/goseong-2027-B6-1[56]*
+collection/marks/goseong-2027-B6-1[2356]*-symbol.svg
+collection/marks/goseong-2027-B6-18-symbol.svg
+
+# 검토용 비교·확대·화면 갈무리
+output/*-compare.png
+output/*-comparison.png
+output/pdf/*-comparison.pdf
+output/*-review.html
+output/*-symbol-preview.png
+output/goseong-2027-B6-14-detail.png
+output/goseong-2027-B6-14-symbol.png
+output/goseong-2027-preview.jpg
+output/intro-*.png
