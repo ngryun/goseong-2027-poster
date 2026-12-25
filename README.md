@@ -2,12 +2,12 @@
 
 2027 고성교육 5대 기본방향과 고성의 다섯 풍경을 소개하는 페이지입니다. 첫 화면의 포스터 위나 내려받기 영역에서 시안을 선택하면 그림과 해설, 내려받는 파일이 함께 바뀝니다.
 
-- [A안 보기](https://ngryun.github.io/goseong-2027-poster/) · 다섯 색의 원에 풍경을 담은 원안(v14)입니다. 처음 열면 이 안이 보입니다.
+- [A안 보기](https://ngryun.github.io/goseong-2027-poster/) · 다섯 색의 원에 풍경을 담고, 한가운데에 고성교육 상징 ‘아이’를 테두리 없이 크게 놓았습니다. 처음 열면 이 안이 보입니다(v15). 가운데에 고리가 있던 v14는 [시안 갤러리](https://ngryun.github.io/goseong-2027-poster/gallery.html)에 원안으로 남아 있습니다.
 - [B안 보기](https://ngryun.github.io/goseong-2027-poster/?poster=b) · 하트를 안은 ‘아이’를 다섯 풍경 한가운데에 놓았습니다. 고성교육 슬로건의 ‘희망’ 아래 연두색 곡선이 아이의 미소가 됩니다. 하단에는 소나무와 동해의 해돋이 사이에 교육지원청 이름을 넣었습니다. 지표 글씨를 키운 판입니다(B6-20 Coast).
 
 ## 포스터 내려받기
 
-- [A안 포스터 HTML 열기](https://ngryun.github.io/goseong-2027-poster/output/goseong-2027-A-v14.html) · [A안 HTML 소스](output/goseong-2027-A-v14.html)
+- [A안 포스터 HTML 열기](https://ngryun.github.io/goseong-2027-poster/output/goseong-2027-A-v15.html) · [A안 HTML 소스](output/goseong-2027-A-v15.html)
 - [B안 포스터 HTML 열기](https://ngryun.github.io/goseong-2027-poster/output/goseong-2027-B6-20-coast.html) · [B안 HTML 소스](output/goseong-2027-B6-20-coast.html)
 - [소개 페이지 HTML 소스](index.html)
 
@@ -17,7 +17,7 @@ B안 ‘아이’ 캐릭터 내려받기 · [배경 투명 PNG (1,440 × 1,560px
 
 | 시안 | 사무실 출력 | 인쇄소용 PDF (사방 도련 3mm) | 고해상도 이미지 |
 | --- | --- | --- | --- |
-| A안 | [A3 PDF](2027_고성교육_5대기본방향_포스터_v14_비전강조_A3.pdf) | [인쇄소용 PDF](2027_고성교육_5대기본방향_포스터_v14_비전강조_A3_인쇄용_도련3mm.pdf) | [PNG](2027_고성교육_5대기본방향_포스터_v14_비전강조.png) |
+| A안 | [A3 PDF](2027_고성교육_5대기본방향_포스터_v15_아이강조_A3.pdf) | [인쇄소용 PDF](2027_고성교육_5대기본방향_포스터_v15_아이강조_A3_인쇄용_도련3mm.pdf) | [PNG](2027_고성교육_5대기본방향_포스터_v15_아이강조.png) |
 | B안 | [A3 PDF](output/pdf/goseong-2027-B6-20-coast.pdf) | [인쇄소용 PDF](output/pdf/goseong-2027-B6-20-coast-bleed3mm.pdf) | [PNG](output/goseong-2027-B6-20-coast.png) |
 
 ## 포스터 시안 둘러보기
