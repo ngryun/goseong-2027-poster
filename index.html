@@ -411,6 +411,18 @@ h2{font:700 clamp(28px,4.2vw,52px)/1.3 var(--serif);letter-spacing:-.04em}
 .bk__notes p{margin-top:6px;font-size:15.5px;line-height:1.8;color:var(--ink2)}
 .bk__files{margin-top:28px;padding:20px 22px 8px;border:var(--b);border-radius:var(--r);background:var(--white)}
 .bk__files h3{margin-bottom:12px;font:700 19.5px/1.45 var(--sans);letter-spacing:-.02em}
+/* 책자 맞은편 쪽: 상징 ‘아이’ 설명 그림 */
+.bk__head{margin:clamp(64px,9vw,112px) 0 clamp(28px,4vw,44px);padding-top:clamp(36px,5vw,56px);border-top:1px solid var(--rule)}
+.bk__head h3{max-width:820px;font:700 clamp(23px,3vw,36px)/1.35 var(--serif);letter-spacing:-.035em}
+.bk__head p{max-width:36em;margin-top:16px;font-size:clamp(16px,1.4vw,18px);line-height:1.85;color:var(--ink2);text-wrap:pretty}
+.bk__head p b{color:var(--ink)}
+.bk__notes h4,.bk__files h4{font:700 19.5px/1.45 var(--sans);letter-spacing:-.02em;text-wrap:balance}
+.bk__files h4{margin-bottom:12px}
+.bk__page figcaption a{display:inline;cursor:pointer;color:inherit;text-decoration:underline;text-underline-offset:3px}
+@media (min-width:1081px){
+  .bk--flip{grid-template-columns:minmax(0,1fr) minmax(0,.86fr)}
+  .bk--flip .bk__page{order:2}
+}
 
 @media (max-width:1080px){
   .nav__links{display:none}
@@ -1018,6 +1030,29 @@ if(new URLSearchParams(location.search).get('poster')==='b') document.documentEl
           <a class="dl__item" href="output/pdf/goseong-2027-A-insert-v4.pdf" download="2027_고성교육_기본방향_책자_본문용_152x186mm.pdf"><span class="dl__name">본문용 PDF<small>편집·인쇄 업체에 넘길 때 · 152 × 186mm</small></span><span class="dl__size">0.1MB</span><span class="dl__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12"/><path d="m7 11 5 5 5-5"/><path d="M5 20h14"/></svg></span></a>
           <a class="dl__item" href="output/goseong-2027-A-insert-v4.png" download="2027_고성교육_기본방향_책자_본문용_600dpi.png"><span class="dl__name">그림 파일 PNG<small>문서에 바로 넣을 때 · 600dpi</small></span><span class="dl__size">0.7MB</span><span class="dl__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12"/><path d="m7 11 5 5 5-5"/><path d="M5 20h14"/></svg></span></a>
           <a class="dl__item" href="output/goseong-2027-A-insert-v4.html" download="2027_고성교육_기본방향_책자_본문용.html"><span class="dl__name">본문용 HTML<small>문구를 수정할 때</small></span><span class="dl__size">0.2MB</span><span class="dl__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12"/><path d="m7 11 5 5 5-5"/><path d="M5 20h14"/></svg></span></a>
+        </div>
+      </div>
+    </div>
+    <header class="bk__head" data-reveal>
+      <h3>맞은편 쪽에는 「아이」 이야기를 싣습니다</h3>
+      <p>기본 방향 그림과 마주 보는 쪽에는 고성교육 상징 ‘아이’를 풀이한 그림을 놓습니다. 크기는 같은 <b>가로&nbsp;152&nbsp;×&nbsp;세로&nbsp;186mm</b>이고, 맨 위 한 줄도 왼쪽의 비전·지표 줄과 같은 자리에 맞췄습니다.</p>
+    </header>
+    <div class="bk bk--flip">
+      <figure class="bk__page" data-reveal>
+        <a href="output/goseong-2027-symbol-insert-v1.png" target="_blank" rel="noopener" aria-label="상징 설명 그림 크게 보기 (새 창)"><img src="about/img/booklet_symbol_v1.jpg" width="1200" height="1697" alt="‘Ⅱ. 고성교육 기본 방향’이라는 제목 띠 아래에 상징 설명 그림을 놓은 책자 한 쪽. 가운데에 하트를 안은 ‘아이’ 캐릭터가 있고, 새싹과 고성교육 글자, 두 눈, 미소, 하트를 가리키는 풀이가 양옆에 놓여 있다. 그 아래에는 고성교육 상징 ‘아이’와 슬로건이 나란히 있다." loading="lazy"></a>
+        <figcaption><b>맞은편 쪽에 놓은 모습.</b> 제목 띠는 왼쪽 쪽의 것을 그대로 놓아 본 것입니다. 그림을 누르면 상징 설명 그림만 크게 볼 수 있고, 두 쪽을 나란히 놓은 모습은 <a href="output/goseong-2027-symbol-insert-v1-spread.png" target="_blank" rel="noopener">펼침면 예시</a>에서 볼 수 있습니다.</figcaption>
+      </figure>
+      <div>
+        <ul class="bk__notes">
+          <li data-reveal><h4>캐릭터의 다섯 군데를 짚었습니다</h4><p>하트를 안은 ‘아이’를 가운데에 크게 두고, 새싹과 머리 위 ‘고성교육’ 글자, 두 눈, 미소, 하트를 가는 줄로 이어 한 군데씩 풀이했습니다.</p></li>
+          <li data-reveal><h4>‘고성교육’ 네 글자는 산처럼 솟아 있습니다</h4><p>지원청 상징에서 ‘고성교육’ 글자는 ‘교’가 가장 높습니다. 설악산을 뜻하는 이 모양을 캐릭터 머리 위 글자에도 옮겼습니다.</p></li>
+          <li data-reveal><h4>바탕이 된 상징과 슬로건을 함께 실었습니다</h4><p>아래쪽에는 상징 「아이」와 슬로건의 웃는 입을 나란히 두고, 지원청이 밝힌 뜻을 그대로 옮겨 적었습니다.<sup class="r"><a href="#s1">1</a></sup></p></li>
+        </ul>
+        <div class="bk__files" data-reveal>
+          <h4>상징 설명 그림 내려받기</h4>
+          <a class="dl__item" href="output/pdf/goseong-2027-symbol-insert-v1.pdf" download="2027_고성교육_상징_아이_책자_본문용_152x186mm.pdf"><span class="dl__name">본문용 PDF<small>편집·인쇄 업체에 넘길 때 · 152 × 186mm</small></span><span class="dl__size">0.2MB</span><span class="dl__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12"/><path d="m7 11 5 5 5-5"/><path d="M5 20h14"/></svg></span></a>
+          <a class="dl__item" href="output/goseong-2027-symbol-insert-v1.png" download="2027_고성교육_상징_아이_책자_본문용_600dpi.png"><span class="dl__name">그림 파일 PNG<small>문서에 바로 넣을 때 · 600dpi</small></span><span class="dl__size">0.7MB</span><span class="dl__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12"/><path d="m7 11 5 5 5-5"/><path d="M5 20h14"/></svg></span></a>
+          <a class="dl__item" href="output/goseong-2027-symbol-insert-v1.html" download="2027_고성교육_상징_아이_책자_본문용.html"><span class="dl__name">본문용 HTML<small>문구를 수정할 때</small></span><span class="dl__size">0.2MB</span><span class="dl__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12"/><path d="m7 11 5 5 5-5"/><path d="M5 20h14"/></svg></span></a>
         </div>
       </div>
     </div>

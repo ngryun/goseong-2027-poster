@@ -25,6 +25,7 @@ B안 ‘아이’ 캐릭터 내려받기 · [배경 투명 PNG (1,440 × 1,560px
 2027 주요업무계획 책자의 ‘고성교육 기본 방향’ 쪽에 넣는 그림입니다(가로 152 × 세로 186mm). 쪽 제목은 책자의 공통 양식이 맡으므로 포스터의 제목과 기관 이름을 뺐습니다. B안의 짜임과 선 그림에 A안의 다섯 색을 입혔고, 풍경 아래에 방향의 이름과 설명, 장소와 비유를 한 묶음으로 적었습니다. 선 그림 뒤에는 같은 색을 옅게 풀어 하늘과 해, 먼 산과 바다를 겹쳤습니다(v4). 소개 페이지의 [책자에 넣을 때](https://ngryun.github.io/goseong-2027-poster/#booklet)에서도 볼 수 있습니다.
 
 - [본문용 PDF](output/pdf/goseong-2027-A-insert-v4.pdf) · [600dpi PNG](output/goseong-2027-A-insert-v4.png) · [배치 예시](output/goseong-2027-A-insert-v4-placement.png) · [HTML 소스](output/goseong-2027-A-insert-v4.html)
+- 맞은편 쪽에 놓는 상징 ‘아이’ 설명 그림(같은 크기). 캐릭터의 새싹, 산처럼 솟은 ‘고성교육’ 글자, 두 눈, 미소, 하트를 풀이하고, 바탕이 된 상징과 슬로건을 지원청 설명과 함께 실었습니다: [본문용 PDF](output/pdf/goseong-2027-symbol-insert-v1.pdf) · [600dpi PNG](output/goseong-2027-symbol-insert-v1.png) · [펼침면 배치 예시](output/goseong-2027-symbol-insert-v1-spread.png) · [HTML 소스](output/goseong-2027-symbol-insert-v1.html)
 - 처음 만든 카드형(A안의 원과 설명 카드): [PDF](output/pdf/goseong-2027-A-insert.pdf) · [PNG](output/goseong-2027-A-insert.png) · [HTML 소스](output/goseong-2027-A-insert.html)
 
 ## 포스터 시안 둘러보기
