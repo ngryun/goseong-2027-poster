@@ -22,12 +22,13 @@ B안 ‘아이’ 캐릭터 내려받기 · [배경 투명 PNG (1,440 × 1,560px
 
 ## 책자 본문용 그림
 
-2027 주요업무계획 책자의 ‘고성교육 기본 방향’ 쪽에 넣는 그림입니다(가로 152 × 세로 186mm). 쪽 제목은 책자의 공통 양식이 맡으므로 포스터의 제목과 기관 이름을 뺐습니다. B안의 짜임과 선 그림에 A안의 다섯 색을 입혔고, 풍경 아래에 방향의 이름과 설명, 장소와 비유를 한 묶음으로 적었습니다. 선 그림 뒤에는 같은 색을 옅게 풀어 하늘과 해, 먼 산과 바다를 겹쳤습니다(v4). 소개 페이지의 [책자에 넣을 때](https://ngryun.github.io/goseong-2027-poster/#booklet)에서도 볼 수 있습니다.
+2027 주요업무계획 책자의 ‘고성교육 기본 방향’ 쪽에 넣는 그림입니다(가로 152 × 세로 186mm). 쪽 제목은 책자의 공통 양식이 맡으므로 포스터의 제목과 기관 이름을 뺐습니다. 포스터 A안의 다섯 색 원을 그대로 줄여 옮기고, 원마다 그 아래에 설명과 장소, 비유를 한 묶음으로 적었습니다. 다섯 원은 포스터처럼 가는 고리로 이어 상징 ‘아이’를 둘러쌉니다(v5). 소개 페이지의 [책자에 넣을 때](https://ngryun.github.io/goseong-2027-poster/#booklet)에서도 볼 수 있습니다.
 
-- [본문용 PDF](output/pdf/goseong-2027-A-insert-v4.pdf) · [600dpi PNG](output/goseong-2027-A-insert-v4.png) · [배치 예시](output/goseong-2027-A-insert-v4-placement.png) · [HTML 소스](output/goseong-2027-A-insert-v4.html)
-- 맞은편 쪽에 놓는 상징 ‘아이’ 설명 그림(같은 크기). 지금은 두 가지 안을 함께 두었습니다.
-  - 1안(캐릭터가 주인공): 캐릭터의 새싹, 산처럼 솟은 ‘고성교육’ 글자, 두 눈, 미소, 하트를 풀이하고, 바탕이 된 상징과 슬로건을 지원청 설명과 함께 아래에 실었습니다. [본문용 PDF](output/pdf/goseong-2027-symbol-insert-v1.pdf) · [600dpi PNG](output/goseong-2027-symbol-insert-v1.png) · [펼침면 배치 예시](output/goseong-2027-symbol-insert-v1-spread.png) · [HTML 소스](output/goseong-2027-symbol-insert-v1.html)
-  - 2안(상징과 슬로건이 주인공): 지원청 상징 ‘아이’와 슬로건을 지원청 설명과 함께 크게 놓고, 캐릭터가 아래에서 말풍선으로 두 가지를 소개합니다. [본문용 PDF](output/pdf/goseong-2027-symbol-insert-v2.pdf) · [600dpi PNG](output/goseong-2027-symbol-insert-v2.png) · [펼침면 배치 예시](output/goseong-2027-symbol-insert-v2-spread.png) · [HTML 소스](output/goseong-2027-symbol-insert-v2.html)
+- [본문용 PDF](output/pdf/goseong-2027-A-insert-v5.pdf) · [600dpi PNG](output/goseong-2027-A-insert-v5.png) · [배치 예시](output/goseong-2027-A-insert-v5-placement.png) · [HTML 소스](output/goseong-2027-A-insert-v5.html)
+- 맞은편(오른쪽) 쪽에 놓는 상징 ‘아이’ 설명 그림(같은 크기, v3). 쪽 제목은 왼쪽 쪽에만 있으므로 제목 띠 없이 놓습니다. 위에는 지원청 상징 ‘아이’와 슬로건을 지원청 설명과 함께 싣고, 아래에는 캐릭터의 새싹, 산처럼 솟은 ‘고성교육’ 글자, 두 눈, 미소, 하트를 풀이했습니다. ‘설악산’ 풀이는 캐릭터 쪽에만 적었습니다. [본문용 PDF](output/pdf/goseong-2027-symbol-insert-v3.pdf) · [600dpi PNG](output/goseong-2027-symbol-insert-v3.png) · [펼침면 배치 예시](output/goseong-2027-symbol-insert-v3-spread.png) · [HTML 소스](output/goseong-2027-symbol-insert-v3.html)
+  - 앞선 1안(캐릭터가 위, 상징과 슬로건이 아래): [본문용 PDF](output/pdf/goseong-2027-symbol-insert-v1.pdf) · [600dpi PNG](output/goseong-2027-symbol-insert-v1.png) · [펼침면 배치 예시](output/goseong-2027-symbol-insert-v1-spread.png) · [HTML 소스](output/goseong-2027-symbol-insert-v1.html)
+  - 앞선 2안(상징과 슬로건을 크게, 캐릭터가 말풍선으로 소개): [본문용 PDF](output/pdf/goseong-2027-symbol-insert-v2.pdf) · [600dpi PNG](output/goseong-2027-symbol-insert-v2.png) · [펼침면 배치 예시](output/goseong-2027-symbol-insert-v2-spread.png) · [HTML 소스](output/goseong-2027-symbol-insert-v2.html)
+- 앞선 판(B안의 반원 선 그림에 A안의 다섯 색, v4): [PDF](output/pdf/goseong-2027-A-insert-v4.pdf) · [PNG](output/goseong-2027-A-insert-v4.png) · [HTML 소스](output/goseong-2027-A-insert-v4.html)
 - 처음 만든 카드형(A안의 원과 설명 카드): [PDF](output/pdf/goseong-2027-A-insert.pdf) · [PNG](output/goseong-2027-A-insert.png) · [HTML 소스](output/goseong-2027-A-insert.html)
 
 ## 포스터 시안 둘러보기
